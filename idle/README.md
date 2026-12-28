@@ -1,0 +1,57 @@
+# 奶蛙 · 四种待机 / Four idle options
+
+![客户端逐帧对比 / Six frames per idle cycle](choices.gif)
+
+**[抱肚 Hold](hold.png) · [向内 Inward](inward.png) · [交替 Alternate](alternate.png) · [向外 Outward](outward.png)**
+
+每个 PNG 都可以单独安装。这四套以 C 为基础，统一各动作的身体颜色，调整俯笑时小腿与脚踝的衔接。四套之间只改待机行的第 2 到第 5 格，其他动作和视线共用同一套素材。
+
+Each PNG is a complete V2 sheet based on C with consistent body colors and a smoother calf-to-ankle transition during the forward laugh. Only idle cells 2–5 vary between these four sheets.
+
+[安装指令 / Install](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet#安装指令) · [SHA-256](SHA256SUMS) · [75 张透明帧 / 75 transparent frames](frames/) · [许可 / License](../LICENSE-ASSETS.md)
+
+## 手掌与手腕 / Hands and wrists
+
+按画面左右判断。向内先上，右手逆时针、左手顺时针。交替时两手一上一下。向外先下，右手顺时针、左手逆时针。每套都加入眼睑过渡。Mac 待机六帧一圈，共 6.6 秒。
+
+Inward starts upward, with the screen-right hand moving counterclockwise. Alternating moves the hands up and down in opposition. Outward starts downward, with the screen-right hand moving clockwise and the left hand counterclockwise. Each six-frame loop includes a blink transition and lasts 6.6 seconds.
+
+![手部特写 / Hand detail](hands.gif)
+
+以下是 25 fps 的连续动作研究，双手转两圈。安装图只使用上方的六帧。
+
+The 25 fps study below shows two continuous circles. The installable sheets use the six frames above.
+
+![连续动画 / Continuous motion](smooth.gif)
+
+## 俯笑的脚踝 / Ankle alignment
+
+![调整前后 / Before and after](ankles.gif)
+
+## 九种动作的配色 / Colors across all nine actions
+
+![站立、原 C 与统一配色 / Idle, original C and matched](colors.gif)
+
+## 重新生成 / Rebuild
+
+在一个空目录运行下列命令。将 HD 指向本分支的本地目录，需要 C++17、Clang、FFmpeg、Python 3.11 和 Pillow。输出写入本分支的 idle 目录，建议使用独立副本。
+
+Run in a fresh directory with HD set to a checkout of this branch. Use Clang with C++17, FFmpeg, Python 3.11 and Pillow. Work on a copy because the commands regenerate the contents of idle.
+
+```bash
+HD=/path/to/hd-assets
+for i in 1 2 3 4 5 6 7 8 9; do
+  folder=$(find "$HD/client-keys" -type d -name "NW_A0${i}_*")
+  ffmpeg -v error -start_number 1 -i "$folder/%02d.png" \
+    -pix_fmt rgba -f rawvideo "$i.rgba"
+done
+mkdir unified
+clang++ -O2 -std=c++17 "$HD/idle/unify.cpp" -o unify
+./unify
+clang++ -O2 -std=c++17 "$HD/idle/contact.cpp" -o animate
+cd unified
+../animate | ffmpeg -y -v error -f rawvideo -pix_fmt rgba -s 1542x792 -framerate 25 -i - \
+  -filter_complex_threads 2 -filter_complex 'color=white:size=1542x792:rate=25[bg];[bg][0:v]overlay=shortest=1:format=rgb,scale=1152:592:flags=lanczos,split[a][b];[a]palettegen[p];[b][p]paletteuse=dither=bayer:bayer_scale=4' \
+  -loop 0 "$HD/idle/smooth.gif"
+python3 "$HD/idle/assemble.py"
+```

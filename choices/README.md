@@ -19,6 +19,8 @@ Pick each row independently. All columns use the same recorded Mac timing. C rem
 
 ## 自选组合 / Mix your own
 
+[统一配色与四种待机 / Color-matched editions and four idle motions](../idle/)
+
 在此目录用 Python 和 Pillow 运行。示例选用 C 的第 5、7、9 行，其余沿用 B。仅导出 PNG，保留原安装。  
 Run here with Python and Pillow. This example takes rows 5, 7 and 9 from C and the rest from B. It exports a new PNG without installing it.
 

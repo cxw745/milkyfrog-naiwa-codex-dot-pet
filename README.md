@@ -1,5 +1,11 @@
 # 奶蛙高清素材库 · MilkyFrog HD
 
+## 四种待机 · Four idle options
+
+![客户端六帧对比 · Six-frame comparison](idle/choices.gif)
+
+[抱肚 Hold](idle/hold.png) · [向内 Inward](idle/inward.png) · [交替 Alternate](idle/alternate.png) · [向外 Outward](idle/outward.png) · [手部特写、帧与源码 / Close-ups, frames and source](idle/)
+
 ## 九个动作，逐项对比 · Compare each action
 
 ![A 原定稿 · B 高清版 · C 高清重制](choices/choose-abc.gif)
