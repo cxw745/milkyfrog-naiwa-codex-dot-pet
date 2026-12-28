@@ -24,13 +24,13 @@ SPEC=[
  ('running','Working: thinking',[120]*5+[220]),
  ('review','Result: reclined laugh',[150]*5+[280]),
 ]
-BG='#f6f2e9'; INK='#35312e'; MUTED='#8d8274'; ACCENT='#e4ab38'
+BG='#ffffff'; INK='#35312e'; MUTED='#8d8274'; ACCENT='#e4ab38'
 def font(n):
  try:return ImageFont.truetype('DejaVuSans.ttf',n)
  except OSError:return ImageFont.load_default()
 def gif(frames,path,ds,loop=0):
  frames[0].save(path,save_all=True,append_images=frames[1:],duration=ds,loop=loop,disposal=2,optimize=True)
-def placed(im,wh=(240,250),scale=.98,shadow=False):
+def placed(im,wh=(480,500),scale=1.96,shadow=False):
  c=Image.new('RGB',wh,BG); im=im.resize((round(im.width*scale),round(im.height*scale)),Image.Resampling.LANCZOS)
  c.paste(im,((wh[0]-im.width)//2,(wh[1]-im.height)//2),im);return c
 for r,(key,label,ds) in enumerate(SPEC):
@@ -39,13 +39,13 @@ for r,(key,label,ds) in enumerate(SPEC):
  for c in range(8):
   exists=cell(r,c).getchannel('A').getbbox() is not None
   if exists != (c<len(ds) or (r==0 and c==6)): raise ValueError(f'Unexpected alpha cell r={r} c={c}')
-gaze=Image.new('RGB',(920,940),BG); d=ImageDraw.Draw(gaze)
-d.text((24,17),'MilkyFrog / 16 gaze directions',font=font(28),fill=INK)
+gaze=Image.new('RGB',(1380,1410),BG); d=ImageDraw.Draw(gaze)
+d.text((36,26),'MilkyFrog / 16 gaze directions',font=font(42),fill=INK)
 for i in range(16):
- im=cell(9+i//8,i%8).resize((176,191),Image.Resampling.LANCZOS)
+ im=cell(9+i//8,i%8).resize((264,286),Image.Resampling.LANCZOS)
  if not im.getchannel('A').getbbox():raise ValueError(f'Missing gaze {i}')
- x=(i%4)*230+27;y=(i//4)*218+53
- gaze.paste(im,(x,y),im);d.text((x+88,y+187),f'{i*22.5:g}°',font=font(16),fill=INK,anchor='mt')
+ x=(i%4)*345+40;y=(i//4)*327+79
+ gaze.paste(im,(x,y),im);d.text((x+132,y+280),f'{i*22.5:g}°',font=font(24),fill=INK,anchor='mt')
 gaze.save(DEST/'gaze-directions.png',optimize=True)
 gif([placed(cell(9+i//8,i%8)) for i in range(16)],DEST/'gaze-directions.gif',[180]*16)
 # Sequence actual state frames: wave, forward laugh, reclined laugh, thinking.
@@ -54,7 +54,7 @@ hero=[]; durations=[]
 for r in (3,4,8,7):
  for c,ms in enumerate(SPEC[r][2]):
   canvas=Image.new('RGB',(560,310),BG)
-  draw=ImageDraw.Draw(canvas); draw.rounded_rectangle((15,15,545,295),radius=24,fill='#fffaf0')
+  draw=ImageDraw.Draw(canvas); draw.rounded_rectangle((15,15,545,295),radius=24,fill='#ffffff')
   im=cell(r,c).resize((230,249),Image.Resampling.LANCZOS)
   canvas.paste(im,(298,30),im)
   draw.text((35,86),'MilkyFrog',font=font(37),fill=INK)
@@ -78,3 +78,58 @@ m={'format':'V2','width':A.width,'height':A.height,'cell_width':192,'cell_height
    'states':[{'id':k,'artwork':l,'row':i+1,'frames':len(ds),'frame_durations_ms_observed_mac':ds} for i,(k,l,ds) in enumerate(SPEC)]}
 (ROOT/'assets/sprite-manifest.json').write_text(json.dumps(m,indent=2,ensure_ascii=False)+'\n')
 print('Preview generated; SHA-256:',m['sha256'])
+
+# White-background, bilingual 3×3 animated overview, avoiding GitHub's striped tables.
+# This uses the same actual state durations; each cell loops independently.
+def cjk_font(n):
+ for name in ('/System/Library/Fonts/Hiragino Sans GB.ttc','/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc','/System/Library/Fonts/STHeiti Medium.ttc'):
+  try:return ImageFont.truetype(name,n)
+  except OSError:pass
+ return font(n)
+labels_zh=['抱肚待机','向右爬行','向左爬行','挥手问候','悬停俯笑','低头沮丧','摊手等待','托腮思考','完成仰笑']
+labels_en=['Idle','Crawl right','Crawl left','Wave','Hover laugh','Downcast','Waiting','Thinking','Result laugh']
+def make_grid(lang):
+    labels=labels_zh if lang=='zh' else labels_en
+    face=cjk_font(36) if lang=='zh' else font(36)
+    timeline=[]
+    for t in range(0,6600,120):
+        screen=Image.new('RGB',(1350,1170),'white')
+        d=ImageDraw.Draw(screen)
+        for r,(_,_,ds) in enumerate(SPEC):
+            cur=t%sum(ds); c=0
+            while cur>=ds[c]:
+                cur-=ds[c];c+=1
+            im=cell(r,c)
+            x=(r%3)*450+81;y=(r//3)*390+6
+            im=im.resize((288,312),Image.Resampling.LANCZOS)
+            screen.paste(im,(x,y),im)
+            d.text(((r%3)*450+225,(r//3)*390+336),f'{r+1:02d} · {labels[r]}',font=face,fill=INK,anchor='mt')
+        timeline.append(screen)
+    gif(timeline,DEST/f'actions-{lang}.gif',[120]*len(timeline))
+make_grid('zh')
+make_grid('en')
+
+# Compact white-background hero: three distinctive live-like poses at measured row timing.
+# Each column is its own loop, so the preview is not a client screen recording.
+def hero_banner(lang):
+    arr=[];labels=['托腮思考','悬停俯笑','完成仰笑'] if lang=='zh' else ['Thinking','Hover laugh','Result laugh']
+    title='奶家人的工位伴侣' if lang=='zh' else 'A desk buddy for the Nai family'
+    sub='9 种动作  ·  16 方向跟随  ·  5 套可选' if lang=='zh' else '9 actions  ·  16 gaze directions  ·  5 variants'
+    typeface=cjk_font if lang=='zh' else font
+    for t in range(0,2880,120):
+        screen=Image.new('RGB',(1440,624),'white');d=ImageDraw.Draw(screen)
+        d.text((720,32),title,font=typeface(51),fill='#335a3e',anchor='mt')
+        d.text((720,107),sub,font=typeface(30),fill='#817866',anchor='mt')
+        for i,r in enumerate([7,4,8]):
+            x=i*480;ds=SPEC[r][2]
+            cursor=t%sum(ds);c=0
+            while cursor>=ds[c]:
+                cursor-=ds[c];c+=1
+            d.ellipse((x+77,170,x+403,496),outline='#f0f0f0',width=2)
+            im=cell(r,c).resize((371,402),Image.Resampling.LANCZOS)
+            screen.paste(im,(x+54,134),im)
+            d.text((x+240,565),labels[i],font=typeface(38),fill='#335a3e',anchor='mt')
+        arr.append(screen)
+    gif(arr,DEST/f'hero-{lang}.gif',[120]*len(arr))
+hero_banner('zh')
+hero_banner('en')

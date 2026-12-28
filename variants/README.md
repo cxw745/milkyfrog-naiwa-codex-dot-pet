@@ -4,17 +4,34 @@
 
 Each variant is a complete V2 sheet; the other seven action rows and new gaze frames are identical to the recommended release. Pick one PNG and ask a compatible Dot to validate and install it.
 
-| 版本 / Version | 悬停 / Hover | 完成 / Result | 下载 / Download |
-|---|---|---|---|
-| **推荐版 · 笑得直不起腰** | <img src="../assets/preview/jumping.gif" width="140"> | <img src="../assets/preview/review.gif" width="140"> | [推荐 PNG](../assets/milkyfrog-v2.png) |
-| **经典快乐跳 / Classic jump** | <img src="previews/classic-jump-hover.gif" width="140"> | <img src="previews/classic-jump-result.gif" width="140"> | [PNG](classic-jump.png) |
-| **见面笑，成功跳 / Laugh & jump** | <img src="previews/laugh-jump-hover.gif" width="140"> | <img src="previews/laugh-jump-result.gif" width="140"> | [PNG](laugh-jump.png) |
-| **突然笑崩 / Burst laugh** | <img src="previews/burst-laugh-hover.gif" width="140"> | <img src="previews/burst-laugh-result.gif" width="140"> | [PNG](burst-laugh.png) |
-| **独立表情俯笑 / Expressive laugh** | <img src="previews/expressive-laugh-hover.gif" width="140"> | <img src="previews/expressive-laugh-result.gif" width="140"> | [PNG](expressive-laugh.png) |
+### 推荐版 · 笑得直不起腰
+<img src="../assets/preview/jumping.gif" width="140"> <img src="../assets/preview/review.gif" width="140">
+
+[下载推荐 PNG](../assets/milkyfrog-v2.png)
+
+### 经典快乐跳 / Classic jump
+<img src="previews/classic-jump-hover.gif" width="140"> <img src="previews/classic-jump-result.gif" width="140">
+
+悬停跳跃、完成前俯后仰大笑 · [下载 PNG](classic-jump.png)
+
+### 见面笑，成功跳 / Laugh & jump
+<img src="previews/laugh-jump-hover.gif" width="140"> <img src="previews/laugh-jump-result.gif" width="140">
+
+悬停原版前俯后仰笑、完成开心跳跃 · [下载 PNG](laugh-jump.png)
+
+### 突然笑崩 / Burst laugh
+<img src="previews/burst-laugh-hover.gif" width="140"> <img src="previews/burst-laugh-result.gif" width="140">
+
+悬停由站立突然弯腰大笑、完成仰笑 · [下载 PNG](burst-laugh.png)
+
+### 独立表情俯笑 / Expressive laugh
+<img src="previews/expressive-laugh-hover.gif" width="140"> <img src="previews/expressive-laugh-result.gif" width="140">
+
+悬停五张独立绘制的笑姿、完成仰笑 · [下载 PNG](expressive-laugh.png)
 
 ## 安装 / Installation
 
-选好 PNG，复制其下载链接，替换[主 README 安装指令](../README.md#安装)中的默认 PNG 地址；同时告诉 Dot 你选择的悬停和完成动作。安装前按官方 Pets 流程验证。不同备选均为本项目的非官方非商业同人素材。
+选好 PNG，复制其下载链接，替换[主 README 安装指令](../README.md#一句话领养奶蛙)中的默认 PNG 地址；同时告诉 Dot 你选择的悬停和完成动作。安装前按官方 Pets 流程验证。不同备选均为本项目的非官方非商业同人素材。
 
 Pick a PNG and substitute its raw URL in the [installation prompt](../README.en.md#installation), describing the chosen hover/result actions. Validate before installing.
 

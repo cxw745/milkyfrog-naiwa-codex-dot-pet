@@ -2,41 +2,29 @@
 
 # MilkyFrog 奶蛙 · Codex Dot & Pet
 
-<img src="assets/preview/hero.gif" alt="MilkyFrog character animation" width="560">
+<img src="assets/preview/hero-zh.gif" alt="MilkyFrog character animation" width="820">
 
-**奶家人，来领你工位上的奶蛙！**  
+**奶家人，来领你工位上的奶蛙！** · 非官方、非商业同人素材。
 
-AI 在干活，它在托腮；鼠标靠近，它就笑；  
-任务搞定，它笑得往后仰。<br>
-不催进度，只陪你把今天的事情慢慢做好。
-
-非官方、非商业的奶蛙同人桌宠素材，为支持自定义 Pets 的 Codex / ChatGPT Work 与 Dot 设计。
-
-[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)（仅限本项目可授权的贡献；不包含原角色 IP 权利）
-
-[English](README.en.md) · [下载 V2 精灵图](assets/milkyfrog-v2.png) · [可选动作版本](variants/README.md) · [安装说明](#安装) · [设计档案](docs/design.md) · [版本历史](CHANGELOG.md)
+[English](README.en.md) · [下载 V2 精灵图](assets/milkyfrog-v2.png) · [可选动作版本](variants/README.md) · [一句话安装](#一句话领养奶蛙) · [设计档案](docs/design.md) · [版本历史](CHANGELOG.md)
 
 </div>
 
+## 一句话领养奶蛙
+
+复制下面这句话发给有 Pets 功能的 Dot（或支持自定义 Pets 的 Codex / ChatGPT Work）：
+
+```text
+请帮我安装并启用 MilkyFrog 奶蛙桌宠和 Dot 头像：https://raw.githubusercontent.com/cxw745/milkyfrog-naiwa-codex-dot-pet/main/assets/milkyfrog-v2.png 。请使用官方 Pets 流程验证，先让我确认预览，不要修改客户端或覆盖其它宠物。
+```
+
+[直接下载 PNG](assets/milkyfrog-v2.png) · [挑选其它动作组合](variants/README.md)。需支持自定义 Pets 的账户与客户端；不需要修改客户端。
+
 ## 九种桌宠动作
 
-<table align="center">
-<tr>
-<td align="center"><img src="assets/preview/idle.gif" width="170" alt="待机"><br><b>01 · 抱肚待机</b></td>
-<td align="center"><img src="assets/preview/running-right.gif" width="170" alt="向右爬行"><br><b>02 · 向右爬行</b></td>
-<td align="center"><img src="assets/preview/running-left.gif" width="170" alt="向左爬行"><br><b>03 · 向左爬行</b></td>
-</tr>
-<tr>
-<td align="center"><img src="assets/preview/waving.gif" width="170" alt="挥手"><br><b>04 · 挥手</b></td>
-<td align="center"><img src="assets/preview/jumping.gif" width="170" alt="悬停大笑"><br><b>05 · 悬停大笑</b></td>
-<td align="center"><img src="assets/preview/failed.gif" width="170" alt="沮丧"><br><b>06 · 低头沮丧</b></td>
-</tr>
-<tr>
-<td align="center"><img src="assets/preview/waiting.gif" width="170" alt="等待回复"><br><b>07 · 等待回复</b></td>
-<td align="center"><img src="assets/preview/running.gif" width="170" alt="托腮思考"><br><b>08 · 托腮思考</b></td>
-<td align="center"><img src="assets/preview/review.gif" width="170" alt="完成仰笑"><br><b>09 · 完成仰笑</b></td>
-</tr>
-</table>
+<div align="center">
+<img src="assets/preview/actions-zh.gif" alt="9 animated desk pet actions" width="820">
+</div>
 
 这些 GIF 按观察到的 Mac 客户端逐帧时长独立循环；它们是素材演示，而不是客户端实录。推荐版悬停俯身捧腹大笑，完成时持续仰笑；保留原有客户端触发规则，不修改客户端。
 
@@ -55,31 +43,6 @@ AI 在干活，它在托腮；鼠标靠近，它就笑；
 - [凤凰网刊载的社区变体介绍](https://biz.ifeng.com/c/8y84B2gXF7C)
 
 这些是社区创作与灵感来源，**本仓库当前只提供这里展示的奶蛙精灵图**，未包含其他角色、生肖系列或外部网站原图。将来是否制作更多角色，取决于创作需求和权利许可。
-
-## 安装
-
-需要支持自定义 Pets 的 ChatGPT Work / Codex 或 Dot。**精灵图不是一个独立应用，无需安装脚本或修改应用文件**。
-
-**下载：** [透明精灵图（PNG）](assets/milkyfrog-v2.png) · [格式与 SHA-256](assets/sprite-manifest.json)
-
-### 交给 Dot（推荐）
-
-复制以下指令发给有 Pets 功能的 Dot：
-
-```text
-请帮我领养工位上的 MilkyFrog 奶蛙（Codex Dot & Pet），仅供个人非商业同人使用。
-先从 https://raw.githubusercontent.com/cxw745/milkyfrog-naiwa-codex-dot-pet/main/assets/milkyfrog-v2.png 下载公开透明 PNG。
-这是 V2 精灵图：1536×2288，8列×11行，每格192×208。
-核对仓库 assets/sprite-manifest.json，检查9个动作行、16个视线方向和透明留白；
-按当前官方 Pets 工具的验证、上传和创建/更新流程进行。
-悬停行是连续俯身捧腹大笑、完成/未读结果行是仰身笑，请保留所选版本的动作。
-先展示预览，告诉我将新建还是更新哪个已有宠物，
-经我同意再保存，并让我选择启用在桌宠、Dot 头像，或两者都启用。
-不要修改客户端，不要覆盖其它宠物。
-如果当前环境没有 Pets 创建或启用功能，请告知限制，保留 PNG 给我。
-```
-
-也可以手动下载 PNG，在支持自定义功能的环境中交给官方 Pets 工作流验证。客户端版本、账号功能与可用工具不同，不能保证所有用户都能自动安装。
 
 ## 桌宠和 Dot 区别
 

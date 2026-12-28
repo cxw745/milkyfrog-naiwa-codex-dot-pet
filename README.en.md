@@ -2,39 +2,29 @@
 
 # MilkyFrog 奶蛙 · Codex Dot & Pet
 
-<img src="assets/preview/hero.gif" alt="MilkyFrog character animation" width="560">
+<img src="assets/preview/hero-en.gif" alt="MilkyFrog character animation" width="820">
 
-**Nai family, meet your new desk buddy!**
-
-When the AI is busy, MilkyFrog is thinking too. Move your cursor close and it bursts into laughter. When the job is done, it laughs with its head tilted back. No deadlines, no sprint meetings, just a little company while you get through the day.
-
-An unofficial, noncommercial fan-made transparent sprite sheet for supported Codex / ChatGPT Work and Dot clients.
-
-[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) for licensable project contributions only, excluding underlying character IP.
+**Nai family, meet your new desk buddy!** · Unofficial, noncommercial fan-made sprites.
 
 [简体中文](README.md) · [Download V2 sprite](assets/milkyfrog-v2.png) · [Choose a variant](variants/README.md) · [Installation](#installation) · [Design archive](docs/design.md) · [Changelog](CHANGELOG.md)
 
 </div>
 
+## Installation
+
+Copy and send this prompt to your Dot with custom Pets support (or a compatible Codex / ChatGPT Work client):
+
+```text
+Please install and activate MilkyFrog as my desktop pet and Dot avatar: https://raw.githubusercontent.com/cxw745/milkyfrog-naiwa-codex-dot-pet/main/assets/milkyfrog-v2.png . Use the official Pets workflow to validate it and ask me to confirm the preview before saving. Do not modify the client or replace unrelated pets.
+```
+
+[Download the PNG](assets/milkyfrog-v2.png) · [Choose another variant](variants/README.md). A compatible account and client with custom Pets support is required; no client patching is needed.
+
 ## Nine desktop pet actions
 
-<table align="center">
-<tr>
-<td align="center"><img src="assets/preview/idle.gif" width="170" alt="Idle"><br><b>01 · Idle</b></td>
-<td align="center"><img src="assets/preview/running-right.gif" width="170" alt="Crawl right"><br><b>02 · Crawl right</b></td>
-<td align="center"><img src="assets/preview/running-left.gif" width="170" alt="Crawl left"><br><b>03 · Crawl left</b></td>
-</tr>
-<tr>
-<td align="center"><img src="assets/preview/waving.gif" width="170" alt="Wave"><br><b>04 · Wave</b></td>
-<td align="center"><img src="assets/preview/jumping.gif" width="170" alt="Hover laugh"><br><b>05 · Hover: laugh</b></td>
-<td align="center"><img src="assets/preview/failed.gif" width="170" alt="Failed"><br><b>06 · Downcast</b></td>
-</tr>
-<tr>
-<td align="center"><img src="assets/preview/waiting.gif" width="170" alt="Waiting"><br><b>07 · Waiting</b></td>
-<td align="center"><img src="assets/preview/running.gif" width="170" alt="Thinking"><br><b>08 · Working: thinking</b></td>
-<td align="center"><img src="assets/preview/review.gif" width="170" alt="Reclined laugh"><br><b>09 · Result: reclined laugh</b></td>
-</tr>
-</table>
+<div align="center">
+<img src="assets/preview/actions-en.gif" alt="9 animated desk pet actions" width="820">
+</div>
 
 Each GIF loops the artwork at the observed macOS frame timings for that row. These are asset previews, not a recording of the application. The recommended edition shows a forward belly laugh on hover and a reclined belly laugh on completion, retaining client state names and triggers.
 
@@ -51,32 +41,6 @@ Fans of MilkyFrog, sometimes called 奶家人 (the Nai family), have created lit
 - [Phoenix-hosted article on fan-made variants](https://biz.ifeng.com/c/8y84B2gXF7C)
 
 These are community inspirations, not included releases. **This repository contains only the MilkyFrog sprite shown here**, not the other characters, zodiac variants, or any artwork downloaded from these sources. Any additional designs would depend on creative interest and appropriate rights.
-
-## Installation
-
-A compatible client with custom Pets support is required. **No client patching, app modification, or standalone installation script is needed.**
-
-[Download the transparent PNG](assets/milkyfrog-v2.png) · [Format & checksum](assets/sprite-manifest.json)
-
-### Ask your Dot
-
-Copy the prompt below to a Dot that supports custom Pets:
-
-```text
-Please adopt MilkyFrog 奶蛙 (Codex Dot & Pet) as my noncommercial personal fan-use desk companion.
-Download the public transparent PNG from:
-https://raw.githubusercontent.com/cxw745/milkyfrog-naiwa-codex-dot-pet/main/assets/milkyfrog-v2.png
-It is a V2 sheet, 1536×2288 pixels, 8 columns by 11 rows, 192×208 cells.
-Check assets/sprite-manifest.json, the nine state rows, sixteen gaze frames, and transparent padding.
-Use the current official Pets validation and creation/update workflow.
-The hover row shows a forward belly laugh and the result row shows a reclined belly laugh; keep the selected variant as supplied.
-Show me a preview and tell me whether this would create a pet or update an existing one.
-Wait for my approval before saving. Ask whether I want the Work pet, Dot avatar, or both activated.
-Do not modify the client or replace any unrelated pet.
-If custom Pets tools are unavailable in this environment, explain the limitation and keep the PNG for me.
-```
-
-You can also download the PNG and supply it to the official custom-pet workflow yourself. Availability depends on client version, account, and enabled tools.
 
 ## Desktop pet versus Dot
 
