@@ -133,3 +133,22 @@ def hero_banner(lang):
     gif(arr,DEST/f'hero-{lang}.gif',[120]*len(arr))
 hero_banner('zh')
 hero_banner('en')
+
+# Keep the original cream promotional animation as an archival source;
+# interleave it with the newer white preview. No visual copy is removed.
+classic=ROOT/'assets/history/hero-classic.gif'
+if classic.exists():
+    def carousel_frames(path):
+        im=Image.open(path);frames=[];durations=[]
+        for n in range(im.n_frames):
+            im.seek(n);f=im.convert('RGB');dst=Image.new('RGB',(1120,620),'white')
+            ratio=min(1120/f.width,620/f.height)
+            f=f.resize((int(f.width*ratio),int(f.height*ratio)),Image.Resampling.LANCZOS)
+            dst.paste(f,((1120-f.width)//2,(620-f.height)//2))
+            frames.append(dst);durations.append(im.info.get('duration',120))
+        return frames,durations
+    # The original file is also kept at its familiar public path.
+    (DEST/'hero.gif').write_bytes(classic.read_bytes())
+    for language in ('zh','en'):
+        a,ad=carousel_frames(classic);b,bd=carousel_frames(DEST/f'hero-{language}.gif')
+        gif(a+b,DEST/f'hero-carousel-{language}.gif',ad+bd)

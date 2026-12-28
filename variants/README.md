@@ -31,7 +31,7 @@ Each variant is a complete V2 sheet; the other seven action rows and new gaze fr
 
 ## 安装 / Installation
 
-选好 PNG，复制其下载链接，替换[主 README 安装指令](../README.md#一句话领养奶蛙)中的默认 PNG 地址；同时告诉 Dot 你选择的悬停和完成动作。安装前按官方 Pets 流程验证。不同备选均为本项目的非官方非商业同人素材。
+选好 PNG，复制其下载链接，替换[主 README 安装指令](../README.md#安装)中的默认 PNG 地址；同时告诉 Dot 你选择的悬停和完成动作。安装前按官方 Pets 流程验证。不同备选均为本项目的非官方非商业同人素材。
 
 Pick a PNG and substitute its raw URL in the [installation prompt](../README.en.md#installation), describing the chosen hover/result actions. Validate before installing.
 

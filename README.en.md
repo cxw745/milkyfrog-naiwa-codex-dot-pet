@@ -2,9 +2,15 @@
 
 # MilkyFrog 奶蛙 · Codex Dot & Pet
 
-<img src="assets/preview/hero-en.gif" alt="MilkyFrog character animation" width="820">
+<img src="assets/preview/hero-carousel-en.gif" alt="MilkyFrog character animation" width="820">
 
-**Nai family, meet your new desk buddy!** · Unofficial, noncommercial fan-made sprites.
+**Nai family, meet your new desk buddy!**
+
+When the AI is busy, MilkyFrog is thinking too. Move your cursor close and it bursts into laughter. When the job is done, it laughs with its head tilted back. No deadlines, no sprint meetings, just a little company while you get through the day.
+
+An unofficial, noncommercial fan-made transparent sprite sheet for supported Codex / ChatGPT Work and Dot clients.
+
+[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) for licensable project contributions only, excluding underlying character IP.
 
 [简体中文](README.md) · [Download V2 sprite](assets/milkyfrog-v2.png) · [Choose a variant](variants/README.md) · [Installation](#installation) · [Design archive](docs/design.md) · [Changelog](CHANGELOG.md)
 
@@ -12,18 +18,34 @@
 
 ## Installation
 
-Copy and send this prompt to your Dot with custom Pets support (or a compatible Codex / ChatGPT Work client):
+A compatible client with custom Pets support is required. **No client patching, app modification, or standalone installation script is needed.**
+
+[Download the transparent PNG](assets/milkyfrog-v2.png) · [Format & checksum](assets/sprite-manifest.json)
+
+### Ask your Dot
+
+Copy the prompt below to a Dot that supports custom Pets:
 
 ```text
-Please install and activate MilkyFrog as my desktop pet and Dot avatar: https://raw.githubusercontent.com/cxw745/milkyfrog-naiwa-codex-dot-pet/main/assets/milkyfrog-v2.png . Use the official Pets workflow to validate it and ask me to confirm the preview before saving. Do not modify the client or replace unrelated pets.
+Please adopt MilkyFrog 奶蛙 (Codex Dot & Pet) as my noncommercial personal fan-use desk companion.
+Download the public transparent PNG from:
+https://raw.githubusercontent.com/cxw745/milkyfrog-naiwa-codex-dot-pet/main/assets/milkyfrog-v2.png
+It is a V2 sheet, 1536×2288 pixels, 8 columns by 11 rows, 192×208 cells.
+Check assets/sprite-manifest.json, the nine state rows, sixteen gaze frames, and transparent padding.
+Use the current official Pets validation and creation/update workflow.
+The hover row shows a forward belly laugh and the result row shows a reclined belly laugh; keep the selected variant as supplied.
+Show me a preview and tell me whether this would create a pet or update an existing one.
+Wait for my approval before saving. Ask whether I want the Work pet, Dot avatar, or both activated.
+Do not modify the client or replace any unrelated pet.
+If custom Pets tools are unavailable in this environment, explain the limitation and keep the PNG for me.
 ```
 
-[Download the PNG](assets/milkyfrog-v2.png) · [Choose another variant](variants/README.md). A compatible account and client with custom Pets support is required; no client patching is needed.
+You can also download the PNG and supply it to the official custom-pet workflow yourself. Availability depends on client version, account, and enabled tools.
 
 ## Nine desktop pet actions
 
 <div align="center">
-<img src="assets/preview/actions-en.gif" alt="9 animated desk pet actions" width="820">
+<img src="assets/preview/actions-en.gif" alt="9 animated desktop pet actions" width="820">
 </div>
 
 Each GIF loops the artwork at the observed macOS frame timings for that row. These are asset previews, not a recording of the application. The recommended edition shows a forward belly laugh on hover and a reclined belly laugh on completion, retaining client state names and triggers.
@@ -44,6 +66,8 @@ These are community inspirations, not included releases. **This repository conta
 
 ## Desktop pet versus Dot
 
+### ① Desktop pet (nine actions)
+
 | Row | State ID | Trigger observed on macOS desktop | Artwork | Frames | Cycle |
 |---:|---|---|---|---:|---:|
 | 1 | `idle` | Idle | Belly-holding idle | 6 | 6.60s |
@@ -56,7 +80,15 @@ These are community inspirations, not included releases. **This repository conta
 | 8 | `running` | Working | Sustained thinking | 6 | 0.82s |
 | 9 | `review` | Success notification / unread result | **Reclined belly laugh** | 6 | 1.03s |
 
-The macOS custom Dot avatar was observed to use only the `idle` and `running` states. Its selected pet can differ from the desktop pet; selecting the same asset on both surfaces shares the sprite sheet. Android, iOS, web, and future client behavior have not been verified.
+### ② Dot (two actions)
+
+| Trigger (macOS Dot) | State ID | Artwork | Row | Cycle |
+|---|---|---|---:|---:|
+| Idle, new conversation | `idle` | Belly-holding idle, breathing & blink | 1 | 6.60s |
+| Work, search, generation, thinking | `running` | Sustained thinking | 8 | 0.82s |
+| Input needed, completed, paused, failed | `idle` | Belly-holding idle | 1 | 6.60s |
+
+The desktop pet and Dot selections can be configured separately, but they share the sprite sheet if the same custom pet is selected. Dot uses two animation states; the desktop pet uses nine. Android, iOS, web, and future client behavior have not been verified.
 
 ## Sixteen gaze directions
 
