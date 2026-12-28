@@ -2,13 +2,13 @@
 
 # MilkyFrog 奶蛙 · Codex Dot & Pet
 
-<img src="assets/preview/hero-four-screen-b1946985.gif" alt="MilkyFrog four-screen bilingual animation carousel" width="900">
-
 **Nai family, meet your new desk buddy!**
 
 When the AI is busy, MilkyFrog is thinking too. Move your cursor close and it bursts into laughter. When the job is done, it laughs with its head tilted back. No deadlines, no sprint meetings, just a little company while you get through the day.
 
-An unofficial, noncommercial fan-made transparent sprite sheet for supported Codex / ChatGPT Work and Dot clients.
+<img src="assets/gallery/hero-four-screen-b1946985-2500.gif" alt="Default release showing all nine actions, movement, reactions and work" width="900">
+
+Default release · 2.5 seconds per slide · 10 seconds per loop　|　[Compare A, B and C](#action-comparison) · [HD animation](#hd-animation)
 
 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) for licensable project contributions only, excluding underlying character IP.
 
@@ -18,29 +18,37 @@ An unofficial, noncommercial fan-made transparent sprite sheet for supported Cod
 
 ## Installation
 
-A compatible client with custom Pets support is required. **No client patching, app modification, or standalone installation script is needed.**
+**Pick a set or mix individual actions.** Copy the prompt into a Dot with custom Pets support. Edit the first line or leave it as “Show me the comparison first”.
 
-[Download the transparent PNG](assets/milkyfrog-v2.png) · [Format & checksum](assets/sprite-manifest.json)
+| Choice | Artwork | Download |
+|---|---|---|
+| **A · Revised original** | Earlier proportions with updated downcast and thinking poses | [A.png](assets/gallery/A.png) |
+| **B · HD edition** | Updated character artwork and movement | [B.png](assets/gallery/B.png) |
+| **C · HD alternative** | B’s artwork with proportions and movement inspired by A | [C.png](assets/gallery/C.png) |
 
-### Ask your Dot
-
-Copy the prompt below to a Dot that supports custom Pets:
+Choose “default release” for the opening carousel. It differs from A in rows 6 and 8. [Default PNG](assets/milkyfrog-v2.png) · [Default checksum](assets/sprite-manifest.json) · [A/B/C checksums](assets/gallery/SHA256SUMS)
 
 ```text
-Please adopt MilkyFrog 奶蛙 (Codex Dot & Pet) as my noncommercial personal fan-use desk companion.
-Download the public transparent PNG from:
-https://raw.githubusercontent.com/cxw745/milkyfrog-naiwa-codex-dot-pet/main/assets/milkyfrog-v2.png
-It is a V2 sheet, 1536×2288 pixels, 8 columns by 11 rows, 192×208 cells.
-Check assets/sprite-manifest.json, the nine state rows, sixteen gaze frames, and transparent padding.
-Use the current official Pets validation and creation/update workflow.
-The hover row shows a forward belly laugh and the result row shows a reclined belly laugh; keep the selected variant as supplied.
-Show me a preview and tell me whether this would create a pet or update an existing one.
-Wait for my approval before saving. Ask whether I want the Work pet, Dot avatar, or both activated.
-Do not modify the client or replace any unrelated pet.
-If custom Pets tools are unavailable in this environment, explain the limitation and keep the PNG for me.
+My choice: Show me the comparison first
+Please install MilkyFrog 奶蛙 for personal, noncommercial use.
+Repository: https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet
+If I have not chosen yet, show the README comparisons and wait for my choice of A, B, C or a mix.
+If I already chose, go straight to preparing the preview.
+
+Download from https://raw.githubusercontent.com/cxw745/milkyfrog-naiwa-codex-dot-pet/main/assets/
+Use gallery/A.png, gallery/B.png or gallery/C.png and check gallery/SHA256SUMS.
+Only for “default release”, use milkyfrog-v2.png and verify against sprite-manifest.json.
+For a mix, start with my base and replace only the requested action rows.
+Keep the neutral cell and 16 gaze directions. Ask if unclear. Use only the transparent PNG.
+
+Validate the final sheet with official Pets tools (1536×2288, 8 columns, 11 rows, 192×208 cells).
+Show the animation, row sources and which pet you would create or update.
+Confirm desktop pet, Dot or both. Explain that choosing the same pet shares its artwork.
+Wait for approval before saving. Preserve the pet ID on update. Leave other pets and the client alone.
+Verify the selection. If a step is unavailable, explain what remains and give me the PNG.
 ```
 
-You can also download the PNG and supply it to the official custom-pet workflow yourself. Availability depends on client version, account, and enabled tools.
+Example first line: `My choice: B with C for the belly laugh and A for the head-back laugh, on both desktop and Dot.` Dot uses only idle and thinking, so the two laughs appear on the desktop pet.
 
 ## Nine desktop pet actions
 
@@ -51,6 +59,68 @@ You can also download the PNG and supply it to the official custom-pet workflow 
 [View the independent nine-action animation](assets/preview/actions-en-b1946985.gif) · [Original promo GIF](assets/preview/hero.gif)
 
 Each GIF loops the artwork at the observed macOS frame timings for that row. These are asset previews, not a recording of the application. The recommended edition shows a forward belly laugh on hover and a reclined belly laugh on completion, retaining client state names and triggers.
+
+## Action comparison
+
+Each row plays **A · Revised original, B · HD edition, C · HD alternative** from left to right on the same clock. Row 1 shows the full 6.6-second idle cycle.
+
+| Desktop trigger | A · B · C |
+|---|---|
+| 01 Idle | ![Belly hold](assets/gallery/idle.gif) |
+| 02 Move right | ![Crawl right](assets/gallery/running-right.gif) |
+| 03 Move left | ![Crawl left](assets/gallery/running-left.gif) |
+| 04 First wake | ![Wave](assets/gallery/waving.gif) |
+| 05 Hover | ![Belly laugh](assets/gallery/jumping.gif) |
+| 06 Task failed | ![Lower arms and bow head](assets/gallery/failed.gif) |
+| 07 Input needed | ![Palms up](assets/gallery/waiting.gif) |
+| 08 Working | ![Chin rest](assets/gallery/running.gif) |
+| 09 Result ready | ![Head-back laugh](assets/gallery/review.gif) |
+
+### Comparing the poses
+
+The ranges show the shortest and tallest poses in one cycle, measured in pixels within each cell using alpha above 125/255.
+
+| Action | A | B | C | What to watch |
+|---|---:|---:|---:|---|
+| Idle | 162–163 | 167–168 | 162–163 | The head rises slightly with each breath |
+| Belly laugh | 122–136 | 137–146 | 123–135 | C bends close to the depth of A |
+| Head-back laugh | 161–165 | 167–168 | 161–162 | A has more vertical movement |
+
+All three sheets contain 57 action frames, 16 gaze directions and one neutral cell. To use B with C’s belly laugh and A’s head-back laugh, select `BBBBCBBBA` in row order.
+
+With Python and Pillow, run this in the [choices directory](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/hd-assets/choices) to export a new file. It leaves your installed pet alone.
+
+```bash
+python mix.py BBBBCBBBA my-frog.png
+```
+
+## HD animation
+
+### B · HD edition
+
+![Four slides for B](assets/gallery/hero-four-screen-c28d58a5-2500.gif)
+
+### C · HD alternative
+
+![Four slides for C](assets/gallery/hero-four-screen-b2e02dd5-2500.gif)
+
+### Production loops at 25 fps
+
+These smaller previews show the HD animation artwork. The last two loops are extra idle studies. The client uses the timing in the comparison above.
+
+| Belly hold | Crawl right | Crawl left |
+|---|---|---|
+| ![Idle](assets/gallery/A01.gif) | ![Right](assets/gallery/A02.gif) | ![Left](assets/gallery/A03.gif) |
+| **Wave** | **Belly laugh** | **Head down** |
+| ![Wave](assets/gallery/A04.gif) | ![Belly laugh](assets/gallery/A05.gif) | ![Head down](assets/gallery/A06.gif) |
+| **Palms up** | **Chin rest** | **Head-back laugh** |
+| ![Palms up](assets/gallery/A07.gif) | ![Chin rest](assets/gallery/A08.gif) | ![Head-back laugh](assets/gallery/A09.gif) |
+| **Idle study 1** | **Idle study 2** | **Approved standing pose** |
+| ![Idle 1](assets/gallery/A10.gif) | ![Idle 2](assets/gallery/A11.gif) | <img src="assets/gallery/idle-approved-5f0d5878.png" alt="Approved idle artwork" width="200"> |
+
+![74 key poses from the production loops](assets/gallery/keyframes.png)
+
+[13 transparent stills](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/hd-assets/stills) · [Full-size GIFs](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/hd-assets/gif) · [Transparent WebP](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/hd-assets/webp) · [445 PNG frames](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/hd-assets/frames) · [C’s 57 frames and source](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/hd-assets)
 
 ## Choose your favorite
 
@@ -130,6 +200,10 @@ These are community inspirations, not included releases. **This repository conta
 
 ### ② Dot (two actions)
 
+| New conversation | Searching or generating | Finished |
+|---|---|---|
+| ![Idle](assets/preview/idle.gif) | ![Thinking](assets/preview/running.gif) | ![Back to idle](assets/preview/idle.gif) |
+
 | Trigger (macOS Dot) | State ID | Artwork | Row | Cycle |
 |---|---|---|---:|---:|
 | Idle, new conversation | `idle` | Belly-holding idle, breathing & blink | 1 | 6.60s |
@@ -161,6 +235,15 @@ The client can return to a front-facing pose when switching to a state that does
 <div align="center">
 <img src="assets/preview/character-views.png" alt="Front/side pose and proportion references" width="720">
 </div>
+
+### HD character studies
+
+The reference pose is option 2, in the upper right of the proportion study below. Compare the belly, curve of the back and foot placement across poses.
+
+![Idle, front, side and rear](assets/gallery/hd-views-2edf334f.png)
+![Crawling in both directions](assets/gallery/hd-crawl-bfd5e213.png)
+![Thinking, sad and both laughs](assets/gallery/hd-emotions-1b6c8bc8.png)
+![Wave, open palms and blink](assets/gallery/hd-gestures-95b7d7f0.png)
 
 - [Four body-proportion concepts](assets/design/body-proportion-study.png)
 - [Crawling pose study](assets/design/crawl-side-study.png)
@@ -206,7 +289,15 @@ The client can return to a front-facing pose when switching to a state that does
 
 [View original asset](assets/history/swap-frame-comparison.png)
 
-These are 2D sprite assets and generated visual studies with a rounded 3D-rendered appearance, not editable 3D meshes. A rear orthographic view was not present in the project materials; gaze directions are not a body turnaround.
+### Earlier releases
+
+| 06 · Proportions | 08 · Before swap | 09 · Laugh and jump swapped | 10 · Two laughs |
+|---|---|---|---|
+| ![06](assets/history/rev06-unified-proportions.png) | ![08](assets/history/rev08-before-swap.png) | ![09](assets/history/rev09-laugh-jump.png) | ![10](assets/history/rev10-double-laugh.png) |
+
+![Original promotional animation](assets/history/hero-classic.gif)
+
+The gallery contains 2D sprites and design studies. The rear view is a visual reference. No editable 3D model is included.
 
 ## Rebuild the previews
 

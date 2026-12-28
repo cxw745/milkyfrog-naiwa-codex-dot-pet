@@ -2,15 +2,15 @@
 
 # MilkyFrog 奶蛙 · Codex Dot & Pet
 
-<img src="assets/preview/hero-four-screen-b1946985.gif" alt="MilkyFrog four-screen bilingual animation carousel" width="900">
-
 **奶家人，来领你工位上的奶蛙！**
 
 AI 在干活，它在托腮；鼠标靠近，它就笑；<br>
 任务搞定，它笑得往后仰。<br>
 不催进度，只陪你把今天的事情慢慢做好。
 
-非官方、非商业的奶蛙同人桌宠素材，为支持自定义 Pets 的 Codex / ChatGPT Work 与 Dot 设计。
+<img src="assets/gallery/hero-four-screen-b1946985-2500.gif" alt="默认发布版 · 九个动作总览、移动、互动与工作" width="900">
+
+默认发布版 · 每屏 2.5 秒 · 一轮 10 秒　｜　[对比 A、B、C](#动作对比)　·　[高清动画](#高清动画)
 
 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)（仅限本项目可授权的贡献；不包含原角色 IP 权利）
 
@@ -20,28 +20,37 @@ AI 在干活，它在托腮；鼠标靠近，它就笑；<br>
 
 ## 安装
 
-需要支持自定义 Pets 的 ChatGPT Work / Codex 或 Dot。**精灵图不是一个独立应用，无需安装脚本或修改应用文件**。
+**选一套，或按动作混搭。** 复制下方指令给支持自定义 Pets 的 Dot。只改第一行即可，也可以保留“先看对比”。
 
-**下载：** [透明精灵图（PNG）](assets/milkyfrog-v2.png) · [格式与 SHA-256](assets/sprite-manifest.json)
+| 选择 | 画面 | 直接下载 |
+|---|---|---|
+| **A · 原定稿修订版** | 保留早期比例，更新了低头和托腮 | [A.png](assets/gallery/A.png) |
+| **B · 高清版** | 新版造型和动作 | [B.png](assets/gallery/B.png) |
+| **C · 高清候选** | 沿用 B 的造型，参考 A 的比例、发力和停顿 | [C.png](assets/gallery/C.png) |
 
-### 交给 Dot（推荐）
-
-复制以下指令发给有 Pets 功能的 Dot：
+想要首屏展示的版本，填“默认发布版”。它与 A 的区别在第 6、8 行。[默认 PNG](assets/milkyfrog-v2.png) · [默认版校验信息](assets/sprite-manifest.json) · [A/B/C 校验信息](assets/gallery/SHA256SUMS)
 
 ```text
-请帮我领养工位上的 MilkyFrog 奶蛙（Codex Dot & Pet），仅供个人非商业同人使用。
-先从 https://raw.githubusercontent.com/cxw745/milkyfrog-naiwa-codex-dot-pet/main/assets/milkyfrog-v2.png 下载公开透明 PNG。
-这是 V2 精灵图：1536×2288，8列×11行，每格192×208。
-核对仓库 assets/sprite-manifest.json，检查9个动作行、16个视线方向和透明留白；
-按当前官方 Pets 工具的验证、上传和创建/更新流程进行。
-悬停行是连续俯身捧腹大笑、完成/未读结果行是仰身笑，请保留所选版本的动作。
-先展示预览，告诉我将新建还是更新哪个已有宠物，
-经我同意再保存，并让我选择启用在桌宠、Dot 头像，或两者都启用。
-不要修改客户端，不要覆盖其它宠物。
-如果当前环境没有 Pets 创建或启用功能，请告知限制，保留 PNG 给我。
+我的选择：先看对比
+请帮我安装 MilkyFrog 奶蛙，仅供个人非商业使用。
+仓库：https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet
+如果我还没选，请展示 README 里的三列动作对比，等我选 A、B、C 或混搭。
+如果我已经指定版本或动作，请直接准备预览，不要重复询问。
+
+从 https://raw.githubusercontent.com/cxw745/milkyfrog-naiwa-codex-dot-pet/main/assets/ 下载素材。
+A、B、C 分别用 gallery/A.png、gallery/B.png、gallery/C.png，核对 gallery/SHA256SUMS。
+仅当我选“默认发布版”时用 milkyfrog-v2.png，核对 sprite-manifest.json。
+混搭时以我指定的版本为底，只替换指定动作的整行，保留中性格和 16 个视线方向。
+若选择不明确，请先问我。不要把 GIF 或宣传图当成安装图。
+
+用官方 Pets 工具验证最终透明 PNG（1536×2288，8 列 11 行，每格 192×208）。
+展示动作预览、各行来源，并说明将新建还是更新哪只奶蛙。
+确认我希望启用桌宠、Dot 还是两者，说明共用同一只奶蛙时素材也会同步。
+等我同意后再保存，更新时保留原宠物 ID。不要改客户端或其他宠物。
+最后核对选中状态。若工具不支持某一步，请说明并把 PNG 交给我。
 ```
 
-也可以手动下载 PNG，在支持自定义功能的环境中交给官方 Pets 工作流验证。客户端版本、账号功能与可用工具不同，不能保证所有用户都能自动安装。
+例如，第一行写 `我的选择：以 B 为主，俯笑用 C，仰笑用 A，桌宠和 Dot 都启用`。Dot 只使用待机和托腮，两个笑的变化只在桌宠里可见。
 
 ## 九种桌宠动作
 
@@ -52,6 +61,68 @@ AI 在干活，它在托腮；鼠标靠近，它就笑；<br>
 [单独查看九种动作总览动图](assets/preview/actions-zh-b1946985.gif) · [原版宣传动图](assets/preview/hero.gif)
 
 这些 GIF 按观察到的 Mac 客户端逐帧时长独立循环；它们是素材演示，而不是客户端实录。推荐版悬停俯身捧腹大笑，完成时持续仰笑；保留原有客户端触发规则，不修改客户端。
+
+## 动作对比
+
+每一行从左到右都是 **A 原定稿修订版 · B 高清版 · C 高清候选**。同一行使用同一套播放时序。想看一整次眨眼，可以看第 1 行的 6.6 秒完整循环。
+
+| 桌宠触发 | A　·　B　·　C |
+|---|---|
+| 01 空闲 | ![抱肚待机](assets/gallery/idle.gif) |
+| 02 向右移动 | ![向右爬行](assets/gallery/running-right.gif) |
+| 03 向左移动 | ![向左爬行](assets/gallery/running-left.gif) |
+| 04 首次唤醒 | ![挥手](assets/gallery/waving.gif) |
+| 05 鼠标悬停 | ![俯身捧腹笑](assets/gallery/jumping.gif) |
+| 06 任务失败 | ![双手垂下，慢慢低头](assets/gallery/failed.gif) |
+| 07 等待输入 | ![摊手等待](assets/gallery/waiting.gif) |
+| 08 执行任务 | ![托腮思考](assets/gallery/running.gif) |
+| 09 结果就绪 | ![仰头大笑](assets/gallery/review.gif) |
+
+### 对比测试
+
+以安装图每格内透明度超过 125/255 的像素计算角色高度。范围表示一轮中最矮和最高的姿势，单位为像素。
+
+| 动作 | A | B | C | 看哪里 |
+|---|---:|---:|---:|---|
+| 待机 | 162–163 | 167–168 | 162–163 | 呼吸时头顶的起伏 |
+| 俯笑 | 122–136 | 137–146 | 123–135 | C 的弯腰幅度更接近 A |
+| 仰笑 | 161–165 | 167–168 | 161–162 | A 的起伏更明显 |
+
+三套图都包含 57 个动作帧、16 个方向和 1 个中性格。举例来说，选 B 作底，俯笑用 C，仰笑用 A，对应九行 `BBBBCBBBA`。
+
+在 [高清素材库的 choices 目录](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/hd-assets/choices) 用 Python 和 Pillow 可自行导出。下面的命令只生成新文件。
+
+```bash
+python mix.py BBBBCBBBA my-frog.png
+```
+
+## 高清动画
+
+### B · 高清版
+
+![B 高清版四屏轮播](assets/gallery/hero-four-screen-c28d58a5-2500.gif)
+
+### C · 高清候选
+
+![C 高清候选四屏轮播](assets/gallery/hero-four-screen-b2e02dd5-2500.gif)
+
+### 每秒 25 帧的制作素材
+
+下方是高清动画的缩小预览。最后两段是额外的待机练习。客户端使用上方对比表中的动作节奏。
+
+| 抱肚眨眼 | 向右爬行 | 向左爬行 |
+|---|---|---|
+| ![抱肚](assets/gallery/A01.gif) | ![右爬](assets/gallery/A02.gif) | ![左爬](assets/gallery/A03.gif) |
+| **挥手** | **弯腰笑** | **沮丧** |
+| ![挥手](assets/gallery/A04.gif) | ![弯腰笑](assets/gallery/A05.gif) | ![沮丧](assets/gallery/A06.gif) |
+| **摊手** | **托腮眨眼** | **仰头笑** |
+| ![摊手](assets/gallery/A07.gif) | ![托腮](assets/gallery/A08.gif) | ![仰头笑](assets/gallery/A09.gif) |
+| **待机练习 1** | **待机练习 2** | **待机定稿原画** |
+| ![待机一](assets/gallery/A10.gif) | ![待机二](assets/gallery/A11.gif) | <img src="assets/gallery/idle-approved-5f0d5878.png" alt="抱肚站姿原画" width="200"> |
+
+![制作素材的 74 张关键帧](assets/gallery/keyframes.png)
+
+[13 张透明原画](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/hd-assets/stills) · [原尺寸 GIF](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/hd-assets/gif) · [透明 WebP](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/hd-assets/webp) · [445 张逐帧图](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/hd-assets/frames) · [C 的 57 帧和源码](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/hd-assets)
 
 ## 挑一个你喜欢的奶蛙
 
@@ -133,6 +204,10 @@ AI 在干活，它在托腮；鼠标靠近，它就笑；<br>
 
 ### ② Dot（两种动作）
 
+| 新建对话 | 正在搜索、生成 | 完成后 |
+|---|---|---|
+| ![待机](assets/preview/idle.gif) | ![托腮](assets/preview/running.gif) | ![回到待机](assets/preview/idle.gif) |
+
 | 触发场景（Mac Dot） | 官方状态 | 奶蛙画面 | 素材行 | 单轮 |
 |---|---|---|---:|---:|
 | 空闲、新建对话 | `idle` | 抱肚待机、呼吸眨眼 | 1 | 6.60s |
@@ -165,7 +240,14 @@ AI 在干活，它在托腮；鼠标靠近，它就笑；<br>
 <img src="assets/preview/character-views.png" alt="正向／两侧爬行比例" width="720">
 </div>
 
-奶黄色立体视觉风格、温暖的米色腹部、绿色眼睛、自然弯曲的手足。用等待姿势作为比例基准，站立行动保持接近的身高、脚底位置和身份特征；左右爬行使用低姿人体式四肢比例。大笑有大幅后仰、弯腰、喘笑、恢复的动作弧线。
+### 高清设计稿
+
+体型参照下方体型探索图右上角的②号抱肚站姿。看不同动作时，可以对照圆腹、背部弧线和脚掌支点。
+
+![抱肚待机、正面、侧面与背面](assets/gallery/hd-views-2edf334f.png)
+![左右爬行](assets/gallery/hd-crawl-bfd5e213.png)
+![托腮、沮丧、俯笑与仰笑](assets/gallery/hd-emotions-1b6c8bc8.png)
+![挥手、摊手和闭眼](assets/gallery/hd-gestures-95b7d7f0.png)
 
 - [角色体型与早期设计稿](assets/design/body-proportion-study.png)
 - [左右爬行比例设计](assets/design/crawl-side-study.png)
@@ -211,7 +293,15 @@ AI 在干活，它在托腮；鼠标靠近，它就笑；<br>
 
 [查看原图](assets/history/swap-frame-comparison.png)
 
-这里发布的是二维透明精灵图、生成式角色设计稿和预览，不包含可编辑的三维网格或完整的三视图。现有素材未提供背部正投影，不将视线方向冒充身体转台。
+### 历史版本
+
+| 06 · 统一比例 | 08 · 交换前 | 09 · 笑与跳互换 | 10 · 双大笑 |
+|---|---|---|---|
+| ![06](assets/history/rev06-unified-proportions.png) | ![08](assets/history/rev08-before-swap.png) | ![09](assets/history/rev09-laugh-jump.png) | ![10](assets/history/rev10-double-laugh.png) |
+
+![早期宣传动图](assets/history/hero-classic.gif)
+
+这里展示的是二维透明精灵图与设计稿。背面图供造型参考，未提供可编辑的三维模型。
 
 ## 验证与再生成演示素材
 
