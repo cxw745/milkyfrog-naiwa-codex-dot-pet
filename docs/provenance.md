@@ -4,7 +4,8 @@ Included visual files are curated project-created generated character artwork, c
 
 | File or path | Source and processing |
 |---|---|
-| `assets/milkyfrog-v2.png` | Final V2: selected five-frame forward laugh, six-frame reclined laugh, and sixteen side-facing gaze directions; final downcast state uses one integrated arms-down pose, with continuous head movement and unchanged body during the loop. Other rows preserved from revision 10. Raw RGBA with transparent padding. |
+| `assets/milkyfrog-v2.png` | Default V2, identical to `assets/gallery/C.png` and `assets/idle/outward.png`. The remaster adds consistent colors across nine motions, a planted forward laugh, an eyelid transition and small outward circles. It preserves the 16 gaze directions. |
+| `assets/idle/` | Four complete sheets and comparison animations. The [HD branch](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/hd-assets/idle) contains the motion source and individual frames. |
 | `assets/sprite-manifest.json` | Project-generated metadata, dimensions, observed timings, checksums. |
 | `assets/preview/*.gif` | Generated from current V2 sprite using this repository's preview script. |
 | `assets/preview/gaze-directions.png`, `character-views.png` | Project-generated contact sheets of exact current cells; no new visual source. |

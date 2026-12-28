@@ -1,5 +1,9 @@
 # 选择你的奶蛙 / Choose your MilkyFrog
 
+**[默认 C · 双手向外揉肚 / Default outward circles](../assets/milkyfrog-v2.png)** · [抱肚 Hold](../assets/idle/hold.png) · [向内 Inward](../assets/idle/inward.png) · [交替 Alternate](../assets/idle/alternate.png) · [上一版 C / Previous C](../assets/history/C-132a5bf5.png)
+
+![四种待机，最右为默认版 / Four idle options, default on the right](../assets/idle/choices.gif)
+
 推荐版是 C 高清重制。下方四个历史版本保留原发布版的七个常规动作和 16 个视线方向，各自提供不同的悬停与结果动作。每张 V2 PNG 都可以独立安装。
 
 The recommended sheet is the C remaster. The four historical variants retain seven regular actions and 16 gaze directions from the previous release. Each is a complete V2 PNG with its own hover and result pair.

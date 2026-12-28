@@ -10,7 +10,7 @@ M=json.loads((ROOT/'assets/sprite-manifest.json').read_text())
 W,H=1280,960
 WHITE='#ffffff'; INK='#25312a'; GREEN='#365b42'; MUTED='#66726a'; LINE='#e4e9e5'
 SPECS=[
- ("空闲","Idle","抱肚待机","Belly-holding idle","idle"),
+ ("空闲","Idle","向外揉肚","Outward belly rub","idle"),
  ("向右移动","Move right","向右爬行","Crawl right","running-right"),
  ("向左移动","Move left","向左爬行","Crawl left","running-left"),
  ("首次唤醒","First wake","挥手问候","Wave","waving"),
@@ -58,7 +58,7 @@ def overview(t):
   draw(d,f'{r+1:02}',x+195,y+34,22,MUTED)
   draw(d,act,x+195,y+70,30,GREEN)
   # English text uses short names so it remains comfortably inside the card.
-  short=['Belly idle','Crawl right','Crawl left','Wave','Forward laugh','Downcast','Waiting','Thinking','Reclined laugh'][r]
+  short=['Belly rub','Crawl right','Crawl left','Wave','Forward laugh','Downcast','Waiting','Thinking','Reclined laugh'][r]
   draw(d,short,x+195,y+111,20,MUTED)
   draw(d,state,x+195,y+151,20,GREEN)
  return im

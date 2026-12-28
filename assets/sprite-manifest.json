@@ -11,11 +11,11 @@
     "column": 7
   },
   "gaze_directions": 16,
-  "sha256": "132a5bf5e6bc6c95d383b58d996301d8c3880520696a4f349eaed8e7bdca3c0f",
+  "sha256": "638569fb50c193d9e3874557b9208a04b51ede90cd94d9d63254b9a089993a43",
   "states": [
     {
       "id": "idle",
-      "artwork": "Idle",
+      "artwork": "Idle: small outward belly circles and blink",
       "row": 1,
       "frames": 6,
       "frame_durations_ms_observed_mac": [

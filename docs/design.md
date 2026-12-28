@@ -4,6 +4,10 @@
 
 ## Identity / 角色识别
 
+默认 C 使用统一配色。待机时双手向外轻揉一圈，画面右手顺时针、左手逆时针。六帧共 6.6 秒，第 7 格保留中性视线。Dot 和桌宠共用一只奶蛙时，空闲动作相同。
+
+Default C uses matched colors. The screen-right hand moves clockwise and the left counterclockwise, starting downward. The six-frame idle lasts 6.6 seconds. Column 7 holds the neutral gaze.
+
 奶黄色身体、浅米色圆腹、绿色眼睛、低饱和黄褐色手足以及柔和的曲面阴影；保持安静、略带呆萌的表情。风格是立体渲染观感的二维图像，而不是可调参数的三维模型。
 
 比例参照体型探索图右上角的②号抱肚站姿。C 版从 A 的 57 张动作帧重制，待机、挥手、沮丧、摊手、托腮共用脚位。两种笑保留原有的起伏和表情。每张高清帧为 768×832，客户端使用 192×208 的格子。

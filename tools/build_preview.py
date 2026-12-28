@@ -14,7 +14,7 @@ CELL=(192,208); CANVAS=(1536,2288)
 if A.size!=CANVAS: raise ValueError(f'Expected {CANVAS}, got {A.size}')
 def cell(r,c):return A.crop((c*192,r*208,(c+1)*192,(r+1)*208))
 SPEC=[
- ('idle','Idle',[1680,660,660,840,840,1920]),
+ ('idle','Idle: small outward belly circles and blink',[1680,660,660,840,840,1920]),
  ('running-right','Crawl right',[120]*7+[220]),
  ('running-left','Crawl left',[120]*7+[220]),
  ('waving','Wave',[140]*3+[280]),
@@ -88,8 +88,8 @@ def cjk_font(n):
   try:return ImageFont.truetype(name,n)
   except OSError:pass
  return font(n)
-labels_zh=['抱肚待机','向右爬行','向左爬行','挥手问候','悬停俯笑','低头沮丧','摊手等待','托腮思考','完成仰笑']
-labels_en=['Idle','Crawl right','Crawl left','Wave','Hover laugh','Downcast','Waiting','Thinking','Result laugh']
+labels_zh=['向外揉肚','向右爬行','向左爬行','挥手问候','悬停俯笑','低头沮丧','摊手等待','托腮思考','完成仰笑']
+labels_en=['Belly rub','Crawl right','Crawl left','Wave','Hover laugh','Downcast','Waiting','Thinking','Result laugh']
 def make_grid(lang):
     labels=labels_zh if lang=='zh' else labels_en
     face=cjk_font(36) if lang=='zh' else font(36)

@@ -1,10 +1,16 @@
 # Design evolution / 版本迭代
 
-## C · 高清重制 / HD remaster
+## C · 向外小圈 / Outward belly circles
 
-默认安装图采用 C。待机仍是站立抱肚。安装区轮播每 2.5 秒切换一个动作，[总图](assets/gallery/all-abc.png)并排展示三版。[旧 C](assets/history/C-b2e02dd5.png) 和 [此前默认版](assets/history/default-b1946985.png) 仍可下载。
+[默认版](assets/milkyfrog-v2.png)与[向外版](assets/idle/outward.png)为同一张图。双手先下再上，轻揉一圈，同时自然眨眼。六帧共 6.6 秒。九种动作统一配色，俯笑时保持脚掌固定。Dot 空闲时使用第 1 行，工作时使用第 8 行。保留 [上一版 C](assets/history/C-132a5bf5.png) 和[其他待机选项](README.md#统一配色与四种待机)。
 
-The default C remasters A’s 57 action frames. The standing idle keeps both hands on the belly. The [overview](assets/gallery/all-abc.png) compares all three editions. The [former C](assets/history/C-b2e02dd5.png) and [previous default](assets/history/default-b1946985.png) remain available.
+The default C now uses matched colors, stable ankles during the forward laugh and a six-frame outward belly rub with a blink. One idle cycle lasts 6.6 seconds. Dot uses row 1 at rest and row 8 while working. [Previous C](assets/history/C-132a5bf5.png) · [Other idle options](README.en.md#four-color-matched-options)
+
+## 上一版 C · 高清重制 / Previous HD remaster
+
+上一版 C 采用站立抱肚待机。安装区轮播每 2.5 秒切换一个动作，[总图](assets/gallery/all-abc.png)并排展示三版。[旧 C](assets/history/C-b2e02dd5.png) 和 [此前默认版](assets/history/default-b1946985.png) 仍可下载。
+
+The previous C remastered A’s 57 action frames with a standing belly hold. The [overview](assets/gallery/all-abc.png) compares all three editions. The [former C](assets/history/C-b2e02dd5.png) and [previous default](assets/history/default-b1946985.png) remain available.
 
 The labels below refer to the project's artwork iterations, not official client version numbers. No client code was changed.
 

@@ -6,11 +6,11 @@
 
 When the AI is busy, MilkyFrog is thinking too. Move your cursor close and it bursts into laughter. When the job is done, it laughs with its head tilted back. No deadlines, no sprint meetings, just a little company while you get through the day.
 
-<img src="assets/preview/hero-four-screen-132a5bf5.gif" alt="C remaster showing all nine actions, movement, reactions and work" width="900">
+<img src="assets/preview/hero-four-screen-638569fb.gif" alt="Default C with outward belly circles, movement, reactions and work" width="900">
 
 **[Choose and install](#installation) · [Contents](#contents) · [All nine poses ↗](assets/gallery/all-abc.png) · [简体中文](README.md)**
 
-C remaster · 2.5 seconds per slide · 10 seconds per loop · [Noncommercial fan work and license](#attribution--license)
+**[Download C · Outward circles](assets/milkyfrog-v2.png)** · [Full idle loop](assets/preview/idle.gif) · [Noncommercial fan work and license](#attribution--license)
 
 </div>
 
@@ -23,17 +23,17 @@ C remaster · 2.5 seconds per slide · 10 seconds per loop · [Noncommercial fan
 
 </div>
 
-**Pick a set or mix individual actions.** Copy the prompt into a Dot with custom Pets support. Edit the first line or leave it as “Show me the comparison first”.
+**Copy the [installation prompt](#installation-prompt) for C, the edition shown above.** Edit the first line to choose another edition or mix actions.
 
 | Choice | Artwork | Download |
 |---|---|---|
 | **A · Revised original** | Earlier proportions with updated downcast and thinking poses | [A.png](assets/gallery/A.png) |
 | **B · HD edition** | Updated character artwork and movement | [B.png](assets/gallery/B.png) |
-| **C · HD remaster (default)** | A’s original laughs, consistent footing and hand colors, and a gentle chin rub | [C.png](assets/gallery/C.png) |
+| **C · HD remaster (default)** | Matched colors across nine actions, small outward belly circles at rest and a chin rub while working | [C.png](assets/gallery/C.png) |
 
 ### Four color-matched options
 
-These editions use C’s standing yellow as the reference for all nine actions. They preserve the two laugh expressions and smooth the transition between calves and ankles during the forward laugh. Only the idle motion varies. All four include a softer blink.
+**The rightmost option is the default C.** Both hands start downward, trace a small outward circle and return to rest. All four options share the same colors, blink transition and eight other actions.
 
 ![Hold, inward, alternate and outward at the six-frame Mac timing](assets/idle/choices.gif)
 
@@ -42,16 +42,16 @@ These editions use C’s standing yellow as the reference for all nine actions. 
 | Hold | Both hands rest on the belly | [hold.png](assets/idle/hold.png) |
 | Inward | Up first, right hand counterclockwise and left hand clockwise | [inward.png](assets/idle/inward.png) |
 | Alternate | One hand rises as the other moves down | [alternate.png](assets/idle/alternate.png) |
-| Outward | Down first, right hand clockwise and left hand counterclockwise | [outward.png](assets/idle/outward.png) |
+| **Outward (default C)** | Down first, right hand clockwise and left hand counterclockwise | [outward.png](assets/idle/outward.png) |
 
 [Hand and color comparisons](#idle-and-color-comparisons) · [Checksums](assets/idle/SHA256SUMS) · [HD frames and source](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/hd-assets/idle)
 
 ### Installation prompt
 
-For the opening carousel, use `My choice: C`. To try the new colors and outward circles, use `My choice: Color-matched outward for desktop and Dot`.
+Copy this into a Dot with custom Pets support. Specify desktop only or Dot only on the first line if desired. For a preview of every option, use `My choice: Show me the comparison first`.
 
 ```text
-My choice: Show me the comparison first
+My choice: C with matched colors and small outward belly circles for both desktop and Dot
 Please install MilkyFrog 奶蛙 for personal, noncommercial use.
 Repository: https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet
 If I have not chosen yet, show the A/B/C comparison and the four color-matched options. Wait for my choice.
@@ -59,10 +59,10 @@ If I already chose, go straight to preparing the preview.
 
 Download from https://raw.githubusercontent.com/cxw745/milkyfrog-naiwa-codex-dot-pet/main/assets/
 Use gallery/A.png, gallery/B.png or gallery/C.png and check gallery/SHA256SUMS.
-Use C if I request the default release. Verify the file for my chosen edition.
+Default, C and outward are identical. For default, use milkyfrog-v2.png and verify sprite-manifest.json.
 For matched colors, use the complete sheet and check idle/SHA256SUMS.
 Choose idle/hold.png, idle/inward.png, idle/alternate.png or idle/outward.png by name.
-If I ask only for matched colors, use hold. If I specify a belly rub, use the matching complete sheet.
+If I ask only for matched colors, use outward. Download just one sheet unless I request a mix.
 For a mix, start with my base and replace only the requested action rows.
 Keep the neutral cell and 16 gaze directions. Ask if unclear. Use only the transparent PNG.
 
@@ -89,10 +89,10 @@ Example first line: `My choice: B with C for the belly laugh and A for the head-
 ## Nine desktop pet actions
 
 <div align="center">
-<img src="assets/preview/actions-en-132a5bf5.gif" alt="Nine animated actions in C" width="820">
+<img src="assets/preview/actions-en-638569fb.gif" alt="Nine animated actions in C" width="820">
 </div>
 
-[View the independent nine-action animation](assets/preview/actions-en-132a5bf5.gif) · [Original promo GIF](assets/preview/hero.gif)
+[View the independent nine-action animation](assets/preview/actions-en-638569fb.gif) · [Original promo GIF](assets/preview/hero.gif)
 
 Each GIF loops the artwork at the observed macOS frame timings for that row. These are asset previews, not a recording of the application. The recommended edition shows a forward belly laugh on hover and a reclined belly laugh on completion, retaining client state names and triggers.
 
@@ -104,7 +104,7 @@ Each row plays **A · Revised original, B · HD edition, C · HD remaster** from
 
 | Desktop trigger | A · B · C |
 |---|---|
-| 01 Idle | ![Belly hold](assets/gallery/idle.gif) |
+| 01 Idle | ![Standing idle with an outward belly rub in C](assets/gallery/idle.gif) |
 | 02 Move right | ![Crawl right](assets/gallery/running-right.gif) |
 | 03 Move left | ![Crawl left](assets/gallery/running-left.gif) |
 | 04 First wake | ![Wave](assets/gallery/waving.gif) |
@@ -120,7 +120,7 @@ The ranges show the shortest and tallest poses in one cycle, measured in pixels 
 
 | Action | A | B | C | What to watch |
 |---|---:|---:|---:|---|
-| Idle | 162–163 | 167–168 | 162–163 | The head rises slightly with each breath |
+| Idle | 162–163 | 167–168 | 162 | C keeps a steady height as the hands trace small circles |
 | Belly laugh | 122–136 | 137–146 | 122–136 | A and C match in height across all five frames |
 | Head-back laugh | 161–165 | 167–168 | 161–165 | A and C match in height across all six frames |
 
@@ -162,7 +162,7 @@ python mix.py BBBBCBBBA my-frog.png
 
 ### C · HD remaster
 
-![Four slides for C](assets/preview/hero-four-screen-132a5bf5.gif)
+![Four slides for C](assets/preview/hero-four-screen-638569fb.gif)
 
 ### Production loops at 25 fps
 
@@ -254,7 +254,7 @@ Verified in Codex 26.1218.51550 on macOS. The desktop pet uses nine action rows.
 
 | Row | State ID | Trigger observed on macOS desktop | Artwork | Frames | Cycle |
 |---:|---|---|---|---:|---:|
-| 1 | `idle` | Idle | Belly-holding idle | 6 | 6.60s |
+| 1 | `idle` | Idle | Outward belly circles and blink | 6 | 6.60s |
 | 2 | `running-right` | Move right | Crawl right | 8 | 1.06s |
 | 3 | `running-left` | Move left | Crawl left | 8 | 1.06s |
 | 4 | `waving` | First wake | Wave | 4 | 0.70s |
@@ -272,9 +272,9 @@ Verified in Codex 26.1218.51550 on macOS. The desktop pet uses nine action rows.
 
 | Trigger (macOS Dot) | State ID | Artwork | Row | Cycle |
 |---|---|---|---:|---:|
-| Idle, new conversation | `idle` | Belly-holding idle, breathing & blink | 1 | 6.60s |
+| Idle, new conversation | `idle` | Outward belly circles and blink | 1 | 6.60s |
 | Work, search, generation, thinking | `running` | Sustained thinking | 8 | 0.82s |
-| Input needed, completed, paused, failed | `idle` | Belly-holding idle | 1 | 6.60s |
+| Input needed, completed, paused, failed | `idle` | Return to outward belly circles | 1 | 6.60s |
 
 The desktop pet and Dot selections can be configured separately, but they share the sprite sheet if the same custom pet is selected. Dot uses two animation states; the desktop pet uses nine. Android, iOS, web, and future client behavior have not been verified.
 
@@ -283,7 +283,7 @@ The desktop pet and Dot selections can be configured separately, but they share 
 <div align="center">
 <img src="assets/preview/gaze-directions.png" alt="Sixteen gaze directions" width="760">
 <br>
-<img src="assets/preview/gaze-directions-132a5bf5.gif" alt="Gaze cycle" width="220">
+<img src="assets/preview/gaze-directions-638569fb.gif" alt="Gaze cycle" width="220">
 </div>
 
 The client can return to a front-facing pose when switching to a state that does not retain the latest cursor-tracking pose, e.g. hover. This transition is client-controlled and cannot be entirely prevented by editing the sprite artwork.
@@ -294,7 +294,7 @@ The client can return to a front-facing pose when switching to a state that does
 
 ### Final sprite atlas (9 actions and 16 gaze directions)
 
-<div align="center"><img src="assets/preview/final-atlas-132a5bf5.png" alt="Current C sprite atlas on white" width="820"></div>
+<div align="center"><img src="assets/preview/final-atlas-638569fb.png" alt="Current C sprite atlas on white" width="820"></div>
 
 [Download original transparent PNG](assets/milkyfrog-v2.png)
 
@@ -358,6 +358,8 @@ The reference pose is option 2, in the upper right of the proportion study below
 [View original asset](assets/history/swap-frame-comparison.png)
 
 ### Earlier releases
+
+The previous C keeps its original colors and resting hands. [Previous PNG](assets/history/C-132a5bf5.png) · [Carousel](assets/preview/hero-four-screen-132a5bf5.gif) · [57 HD frames](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/hd-assets/archive/C-132a5bf5)
 
 [↑ Contents](#contents) · [Archived C PNG](assets/history/C-b2e02dd5.png) · [Old C carousel](assets/gallery/hero-four-screen-b2e02dd5-2500.gif) · [Old C frames and source](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/hd-assets/archive/C-b2e02dd5) · [Previous default](assets/history/default-b1946985.png)
 

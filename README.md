@@ -8,11 +8,11 @@ AI 在干活，它在托腮；鼠标靠近，它就笑；<br>
 任务搞定，它笑得往后仰。<br>
 不催进度，只陪你把今天的事情慢慢做好。
 
-<img src="assets/preview/hero-four-screen-132a5bf5.gif" alt="C 高清重制 · 九个动作总览、移动、互动与工作" width="900">
+<img src="assets/preview/hero-four-screen-638569fb.gif" alt="默认 C 向外揉肚 · 九个动作总览、移动、互动与工作" width="900">
 
 **[安装与选款](#安装)　·　[目录](#目录)　·　[九动作总图 ↗](assets/gallery/all-abc.png)　·　[English](README.en.md)**
 
-C 高清重制 · 每屏 2.5 秒 · 一轮 10 秒　｜　[非商业同人作品，许可范围](#声明与许可)
+**[下载默认 C · 向外小圈](assets/milkyfrog-v2.png)**　·　[看完整待机](assets/preview/idle.gif)　·　[非商业同人作品，许可范围](#声明与许可)
 
 </div>
 
@@ -25,17 +25,17 @@ C 高清重制 · 每屏 2.5 秒 · 一轮 10 秒　｜　[非商业同人作品
 
 </div>
 
-**选一套，或按动作混搭。** 复制下方指令给支持自定义 Pets 的 Dot。只改第一行即可，也可以保留“先看对比”。
+**直接复制[安装指令](#安装指令)即可选择首屏的 C 版。** 想换动作或先看对比，只改第一行即可。
 
 | 选择 | 画面 | 直接下载 |
 |---|---|---|
 | **A · 原定稿修订版** | 保留早期比例，更新了低头和托腮 | [A.png](assets/gallery/A.png) |
 | **B · 高清版** | 新版造型和动作 | [B.png](assets/gallery/B.png) |
-| **C · 高清重制（默认）** | 从 A 的原始帧重制，保留两种笑，统一脚位和手足颜色，托腮时轻揉下巴 | [C.png](assets/gallery/C.png) |
+| **C · 高清重制（默认）** | 九种动作统一配色，空闲时双手向外轻揉肚子，工作时托腮思考 | [C.png](assets/gallery/C.png) |
 
 ### 统一配色与四种待机
 
-喜欢 C 的造型，可以选择这组统一配色。九种动作以站立时的奶黄色为准，两种笑保留原来的嘴形，俯笑时脚踝与脚掌的衔接也做了调整。四款只在待机动作上有区别，均包含眨眼过渡。
+**最右侧的向外版就是默认 C。** 双手先下再上，轻轻画一个小圈，眨眼后回到抱肚站姿。四款只在待机动作上有区别，都以站立时的奶黄色为准，保留两种笑的表情和稳定的脚位。
 
 ![抱肚、向内、交替、向外，按 Mac 客户端六帧时序播放](assets/idle/choices.gif)
 
@@ -44,16 +44,16 @@ C 高清重制 · 每屏 2.5 秒 · 一轮 10 秒　｜　[非商业同人作品
 | 抱肚 | 双手轻放在肚子上 | [hold.png](assets/idle/hold.png) |
 | 向内 | 先上再下，右手逆时针、左手顺时针 | [inward.png](assets/idle/inward.png) |
 | 交替 | 一只手向上时，另一只手向下 | [alternate.png](assets/idle/alternate.png) |
-| 向外 | 先下再上，右手顺时针、左手逆时针 | [outward.png](assets/idle/outward.png) |
+| **向外（默认 C）** | 先下再上，右手顺时针、左手逆时针 | [outward.png](assets/idle/outward.png) |
 
 [手部特写与配色对比](#待机与配色对比) · [文件校验](assets/idle/SHA256SUMS) · [高清帧与源码](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/hd-assets/idle)
 
 ### 安装指令
 
-想要首屏效果填 `我的选择：C`。想要新配色与双手向外转，填 `我的选择：统一配色，向外，桌宠和 Dot 都启用`。
+复制给支持自定义 Pets 的 Dot。只想启用一处时，把第一行改成“仅桌宠”或“仅 Dot”。想比较其他动作，可以写 `我的选择：先看对比`。
 
 ```text
-我的选择：先看对比
+我的选择：C，统一配色、双手向外轻揉肚子，桌宠和 Dot 都启用
 请帮我安装 MilkyFrog 奶蛙，仅供个人非商业使用。
 仓库：https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet
 如果我还没选，请展示 README 的 A/B/C 对比和四种统一配色待机，等我选择。
@@ -61,10 +61,10 @@ C 高清重制 · 每屏 2.5 秒 · 一轮 10 秒　｜　[非商业同人作品
 
 从 https://raw.githubusercontent.com/cxw745/milkyfrog-naiwa-codex-dot-pet/main/assets/ 下载素材。
 A、B、C 分别用 gallery/A.png、gallery/B.png、gallery/C.png，核对 gallery/SHA256SUMS。
-选“默认发布版”时使用 C。下载后按我选的版本核对文件。
+默认版、C 和向外版是同一张图。选默认版时下载 milkyfrog-v2.png，核对 sprite-manifest.json。
 选“统一配色”时直接下载对应的完整 PNG，核对 idle/SHA256SUMS。
 抱肚用 idle/hold.png，向内用 idle/inward.png，交替用 idle/alternate.png，向外用 idle/outward.png。
-只指定统一配色时保留抱肚待机。单独指定摸肚子方向也用对应的统一配色完整图。
+只指定统一配色时使用向外版。只需下载所选的一张图，混搭除外。
 混搭时以我指定的版本为底，只替换指定动作的整行，保留中性格和 16 个视线方向。
 若选择不明确，请先问我。不要把 GIF 或宣传图当成安装图。
 
@@ -91,10 +91,10 @@ A、B、C 分别用 gallery/A.png、gallery/B.png、gallery/C.png，核对 galle
 ## 九种桌宠动作
 
 <div align="center">
-<img src="assets/preview/actions-zh-132a5bf5.gif" alt="C 版九种动作" width="820">
+<img src="assets/preview/actions-zh-638569fb.gif" alt="C 版九种动作" width="820">
 </div>
 
-[单独查看九种动作总览动图](assets/preview/actions-zh-132a5bf5.gif) · [原版宣传动图](assets/preview/hero.gif)
+[单独查看九种动作总览动图](assets/preview/actions-zh-638569fb.gif) · [原版宣传动图](assets/preview/hero.gif)
 
 这些 GIF 按观察到的 Mac 客户端逐帧时长独立循环；它们是素材演示，而不是客户端实录。推荐版悬停俯身捧腹大笑，完成时持续仰笑；保留原有客户端触发规则，不修改客户端。
 
@@ -106,7 +106,7 @@ A、B、C 分别用 gallery/A.png、gallery/B.png、gallery/C.png，核对 galle
 
 | 桌宠触发 | A　·　B　·　C |
 |---|---|
-| 01 空闲 | ![抱肚待机](assets/gallery/idle.gif) |
+| 01 空闲 | ![站立待机，C 版双手向外揉肚](assets/gallery/idle.gif) |
 | 02 向右移动 | ![向右爬行](assets/gallery/running-right.gif) |
 | 03 向左移动 | ![向左爬行](assets/gallery/running-left.gif) |
 | 04 首次唤醒 | ![挥手](assets/gallery/waving.gif) |
@@ -122,7 +122,7 @@ A、B、C 分别用 gallery/A.png、gallery/B.png、gallery/C.png，核对 galle
 
 | 动作 | A | B | C | 看哪里 |
 |---|---:|---:|---:|---|
-| 待机 | 162–163 | 167–168 | 162–163 | 呼吸时头顶的起伏 |
+| 待机 | 162–163 | 167–168 | 162 | C 的六帧高度一致，双手轻轻画圈 |
 | 俯笑 | 122–136 | 137–146 | 122–136 | A 和 C 五帧的高度逐帧一致 |
 | 仰笑 | 161–165 | 167–168 | 161–165 | A 和 C 六帧的高度逐帧一致 |
 
@@ -164,7 +164,7 @@ python mix.py BBBBCBBBA my-frog.png
 
 ### C · 高清重制
 
-![C 高清重制四屏轮播](assets/preview/hero-four-screen-132a5bf5.gif)
+![C 高清重制四屏轮播](assets/preview/hero-four-screen-638569fb.gif)
 
 ### 每秒 25 帧的制作素材
 
@@ -258,7 +258,7 @@ python mix.py BBBBCBBBA my-frog.png
 
 | 行 | 官方状态 | 触发（Mac 桌宠观察） | 奶蛙画面 | 帧数 | 单轮 |
 |---:|---|---|---|---:|---:|
-| 1 | `idle` | 空闲 | 抱肚待机 | 6 | 6.60s |
+| 1 | `idle` | 空闲 | 双手向外揉肚、眨眼 | 6 | 6.60s |
 | 2 | `running-right` | 向右移动 | 向右爬 | 8 | 1.06s |
 | 3 | `running-left` | 向左移动 | 向左爬 | 8 | 1.06s |
 | 4 | `waving` | 首次唤醒 | 挥手 | 4 | 0.70s |
@@ -276,9 +276,9 @@ python mix.py BBBBCBBBA my-frog.png
 
 | 触发场景（Mac Dot） | 官方状态 | 奶蛙画面 | 素材行 | 单轮 |
 |---|---|---|---:|---:|
-| 空闲、新建对话 | `idle` | 抱肚待机、呼吸眨眼 | 1 | 6.60s |
+| 空闲、新建对话 | `idle` | 双手向外揉肚、眨眼 | 1 | 6.60s |
 | 工作、搜索、生成、思考 | `running` | 持续托腮思考 | 8 | 0.82s |
-| 等待输入、完成、暂停、失败 | `idle` | 抱肚待机 | 1 | 6.60s |
+| 等待输入、完成、暂停、失败 | `idle` | 回到向外揉肚待机 | 1 | 6.60s |
 
 两处宠物选择可分别设置，但使用同一自定义宠物时会共享同一张精灵图。Dot 头像只映射两种动作；桌宠映射九种。Android、iOS、网页以及未来版本的具体行为未验证。
 
@@ -287,7 +287,7 @@ python mix.py BBBBCBBBA my-frog.png
 <div align="center">
 <img src="assets/preview/gaze-directions.png" alt="V2 十六视线方向" width="760">
 <br>
-<img src="assets/preview/gaze-directions-132a5bf5.gif" alt="视线方向循环演示" width="220">
+<img src="assets/preview/gaze-directions-638569fb.gif" alt="视线方向循环演示" width="220">
 </div>
 
 客户端切换到悬停等不使用视线帧的状态时，角色可能突然回正。这属于客户端状态切换限制，并非素材可以完全消除的问题；不需要修改客户端。
@@ -298,7 +298,7 @@ python mix.py BBBBCBBBA my-frog.png
 
 ### 最终精灵图（9动作与16个视线方向）
 
-<div align="center"><img src="assets/preview/final-atlas-132a5bf5.png" alt="当前 C 版安装图" width="820"></div>
+<div align="center"><img src="assets/preview/final-atlas-638569fb.png" alt="当前 C 版安装图" width="820"></div>
 
 [下载原始透明PNG](assets/milkyfrog-v2.png)
 
@@ -362,6 +362,8 @@ python mix.py BBBBCBBBA my-frog.png
 [查看原图](assets/history/swap-frame-comparison.png)
 
 ### 历史版本
+
+上一版 C 保留了原配色与抱肚待机。[下载上一版](assets/history/C-132a5bf5.png) · [查看轮播](assets/preview/hero-four-screen-132a5bf5.gif) · [57 张高清原帧](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/hd-assets/archive/C-132a5bf5)
 
 [↑ 目录](#目录) · [旧 C 安装图](assets/history/C-b2e02dd5.png) · [旧 C 轮播](assets/gallery/hero-four-screen-b2e02dd5-2500.gif) · [旧 C 逐帧素材与源码](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/hd-assets/archive/C-b2e02dd5) · [此前默认版](assets/history/default-b1946985.png)
 
