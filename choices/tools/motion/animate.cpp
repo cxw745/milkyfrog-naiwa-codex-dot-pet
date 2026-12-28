@@ -1,234 +1,138 @@
-#include <algorithm>
-#include <array>
-#include <cmath>
-#include <cstdio>
-#include <cstdlib>
+#include <torch/script.h>
+#include <ATen/Parallel.h>
+#include <fstream>
+#include <iostream>
 #include <vector>
 
 using namespace std;
-using Color = float __attribute__((ext_vector_type(4)));
-using Point = float __attribute__((ext_vector_type(2)));
-constexpr float pi=3.14159265f;
+constexpr int width = 768;
+constexpr int height = 832;
+using Pixel = float __attribute__((ext_vector_type(4)));
+using Layer = vector<Pixel>;
+using Bytes = vector<unsigned char>;
 
-float ease(float a,float b,float x){
-    float u=clamp((x-a)/(b-a),0.f,1.f);
-    return u*u*(3-2*u);
-}
-float pulse(float phase){
-    return .5f-.5f*cosf(phase*2*pi);
-}
-struct Pivot{
-    Point anchor;
-    float c,s;
-    Pivot(float x,float y,float angle):anchor{x,y},c(cosf(angle)),s(sinf(angle)){}
-    Point motion(Point p)const{
-        Point d=p-anchor;
-        return Point{c*d.x+s*d.y,-s*d.x+c*d.y}-d;
-    }
-};
-struct Layer{
-    int w,h;
-    vector<Color> data;
-    Layer(int id,int width=1024,int height=1536):w(width),h(height),data(w*h){
-        char filename[64];
-        snprintf(filename,sizeof(filename),"source/%02d.rgba",id);
-        auto file=fopen(filename,"rb");
-        if(!file)abort();
-        vector<unsigned char> bytes(w*h*4);
-        if(fread(bytes.data(),1,bytes.size(),file)!=bytes.size())abort();
-        fclose(file);
-        for(int i=0;i<w*h;i++){
-            float alpha=clamp((bytes[4*i+3]-2.f)/250.f,0.f,1.f);
-            data[i]=Color{float(bytes[4*i]),float(bytes[4*i+1]),float(bytes[4*i+2]),255.f}*alpha;
-        }
-    }
-    Color at(float x,float y)const{
-        if(x<0||y<0||x>=w-1||y>=h-1)return Color{};
-        int ix=x,iy=y;
-        const Color* p=data.data()+iy*w+ix;
-        float dx=x-ix,dy=y-iy;
-        return (p[0]*(1-dx)+p[1]*dx)*(1-dy)+(p[w]*(1-dx)+p[w+1]*dx)*dy;
-    }
-};
-Color over(Color foreground,Color background){
-    return foreground+background*(1-foreground.w/255.f);
+float smooth(float start, float end, float value) {
+    float t = clamp((value - start) / (end - start), 0.f, 1.f);
+    return t*t*(3-2*t);
 }
 
-// 眼睑沿原图的两条眼缝分别闭合，保留已绘制的眼周和高光。
-Color eyes(const Layer& still,const Layer& shut,Point p,float closure){
-    Color open=still.at(p.x,p.y);
-    if(closure<=0||p.y>193||p.y<54||p.x>520||p.x<262)return open;
-    bool far=p.x<349;
-    float x=far?294:440;
-    float y=far?144:129;
-    float dx=(p.x-x)/(far?25:54);
-    float center=y+4-11*dx*dx-(far?6*dx:0);
-    float cover=ease((1-closure)*60-3,(1-closure)*60+1,abs(p.y-center));
-    float zone=ease(1.36f,1.03f,abs(dx))*ease(65,52,abs(p.y-y));
-    Color lid=shut.at(p.x-(far?4:0),p.y);
-    float weight=zone*cover;
-    return open*(1-weight)+lid*weight;
+Layer enlarge(torch::jit::Module& model, const at::Tensor& atlas, int row, int col) {
+    // 颜色与透明度分开重建，避免透明区的黑色渗进轮廓。
+    auto tile = atlas.narrow(0, row*208, 208).narrow(1, col*192, 192);
+    auto rgba = tile.permute({2,0,1}).unsqueeze(0).to(at::kFloat) / 255;
+    auto alpha = rgba.narrow(1,3,1);
+    auto color = rgba.narrow(1,0,3);
+    auto background = at::tensor({0.92f,0.78f,0.51f}).view({1,3,1,1});
+    auto rgb = color*alpha + background*(1-alpha);
+    auto enlarged = model.forward({rgb.contiguous()}).toTensor();
+    auto matte = at::upsample_bicubic2d(alpha,{height,width},false);
+    auto original = at::upsample_bicubic2d(rgb,{height,width},false);
+    auto detail = (enlarged-original).clamp(-0.18,0.18);
+    auto result = original + detail*0.82;
+    auto data = at::cat({result,matte},1).squeeze(0).permute({1,2,0}).contiguous();
+    Layer layer(width*height);
+    memcpy(layer.data(),data.data_ptr<float>(),layer.size()*sizeof(Pixel));
+    return layer;
 }
 
-// 手、头、肩和腰各有转轴。脚底权重固定为零。
-float beat(int row,int f){
-    // 对应客户端每一格的发力程度，保留两次俯笑不同的回弹。
-    constexpr float amplitudes[9][8]={
-        {0,.64f,1,.72f,.16f,.06f},
-        {},{},
-        {0,1,.22f,.87f},
-        {0,.8f,.42f,1,.2f},
-        {0,.05f,.18f,.43f,.70f,.95f,1,.78f},
-        {0,.10f,.89f,1,.21f,.07f},
-        {},
-        {0,.70f,.14f,.27f,1,.73f}
-    };
-    return amplitudes[row-1][f];
+Pixel atPoint(const Layer& layer, float x, float y) {
+    x = clamp(x,0.f,float(width-2));
+    y = clamp(y,0.f,float(height-2));
+    int i = int(y)*width + int(x);
+    float dx = x-floorf(x);
+    float dy = y-floorf(y);
+    return (layer[i]*(1-dx)+layer[i+1]*dx)*(1-dy)
+         + (layer[i+width]*(1-dx)+layer[i+width+1]*dx)*dy;
 }
-struct Performance{
-    int row;
-    float t,breath,amount,closure;
-    Pivot wrist,neck,spine,arm;
-    Performance(int index,int f,int count):
-        row(index),t(float(f)/count),breath(pulse(t)),
-        amount(beat(index,f)),
-        closure((index==1||index==8)&&f==3?1.f:0.f),
-        wrist(165,456,.11f-.56f*amount),
-        neck(491,377,index==6?-.075f*amount:index==9?.14f*amount:index==7?-.075f*(1-amount):0),
-        spine(540,1060,index==5?-.102f*amount:index==9?.042f*amount:0),
-        arm(679,636,-.12f*(1-amount)){}
-    Color render(const Layer& sprite,const Layer& closed,int x,int y)const{
-        Point p{float(x),float(y)};
-        float chest=ease(1300,410,y);
-        float rib=ease(160,680,y)*ease(1290,815,y);
-        float air=row==1?13*amount:0;
-        Point q=p+Point{(505-x)*.0016f*air*rib,air*chest};
-        if(row==4){
-            // 手掌保持原尺寸，腕关节领动，肘部延迟跟随。
-            float hand=ease(572,412,p.y)*ease(285,237,p.x)*ease(206,254,p.y);
-            q+=wrist.motion(p)*hand;
-            q.x-=19*amount*ease(598,445,y)*ease(273,226,x);
-            q.x-=25*amount*chest*ease(275,392,x);
-        }
-        if(row==5||row==9){
-            q+=spine.motion(p)*ease(1370,640,y);
-            q.y+=(row==5?-77.f-100*amount:39.f*amount-26.f)*ease(1360,609,y);
-            if(row==5)q.x-=59*ease(1280,621,y);
-            q+=neck.motion(p)*ease(620,294,y);
-        }
-        if(row==6){
-            q+=neck.motion(p)*ease(520,300,y);
-            q.y-=34*amount*chest;
-            q.x+=8*amount*ease(1130,760,y);
-        }
-        if(row==7){
-            float lower=1-amount;
-            q+=neck.motion(p)*ease(320,160,y);
-            float right=ease(318,483,x)*ease(935,601,y)*ease(235,441,y)*ease(826,717,x);
-            float left=ease(307,221,x)*ease(705,505,y);
-            q+=arm.motion(p)*right;
-            q.y-=lower*(80*left+51*right+26*chest);
-            q.x-=lower*15*left;
-        }
-        return eyes(sprite,closed,q,closure);
+
+Pixel pose(const Layer& frame, const Layer& base, const Layer& idle, int row, int col, int u, int v) {
+    float x = (u+.5f)/4;
+    float y = (v+.5f)/4;
+    float shift = 0;
+    float lock = 0;
+    float alignment = 0;
+    float rise = 0;
+    float front = smooth(127,65,x);
+    if (row==4) {
+        // A 的挥手帧按外接框居中，先配准肩膀，再只保留活动手臂。
+        constexpr float offsets[] = {0,4.25f,1.5f,3.5f};
+        shift = offsets[col];
+        lock = max(smooth(74,82,x),smooth(100,115,y));
+        alignment = 3.2f*smooth(95,130,y)*front + 1.6f*front;
+        rise = -1.25f*smooth(138,80,y);
     }
-};
-
-// 每条前肢独立运动。肩部带动肘部，腕部前摆时抬离地面，支撑期维持掌底高度。
-float contour(float y,const array<float,13>& values){
-    float pos=clamp((y-475)/25,0.f,11.9999f);
-    int i=pos;
-    return values[i]+(values[i+1]-values[i])*(pos-i);
-}
-Color foreleg(const Layer& sprite,float x,float y,float phase,bool far){
-    float tuck=pulse(phase);
-    float lift=powf(max(0.f,-sinf(2*pi*phase)),2);
-    float rise=lift*58;
-    float wy=ease(487,843,y+rise);
-    float sy=y+rise*wy;
-    float wrist=ease(700,852,sy);
-    float joint=ease(442,775,sy);
-    float reach=tuck*(152*joint+172*wrist);
-    float sx=x+reach;
-    float spread=1-.13f*tuck*ease(572,722,sy)*(1-ease(760,843,sy));
-    sx=1060+(sx-1060)/spread;
-    if(sy<452||sy>930||sx<800||sx>1490)return Color{};
-    float a=contour(sy,{905,890,876,867,861,861,864,873,883,897,914,936,965});
-    float b=contour(sy,{1025,1044,1060,1071,1083,1095,1108,1125,1130,1148,1171,1196,1226});
-    if(sy>775){
-        a=contour(sy-300,{970,1000,1030,1069,1116,1173,1250,1350,1400,1440,1480,1481,1481});
-        b=1226+1.65f*(sy-775)+110*ease(812,852,sy);
+    if (row==6) {
+        alignment = 1.4f-3.4f*front;
+        rise = -2.6f*smooth(126,60,y);
     }
-    a+=ease(695,751,sy)*ease(805,765,sy)*10;
-    b-=ease(474,580,sy)*ease(706,630,sy)*16;
-    float edge=ease(779,655,sy);
-    float mask=ease(a-2-12*edge,a+2+8*edge,sx)*ease(b+4+10*edge,b-3-9*edge,sx);
-    mask=mask+(1-mask)*ease(777,823,sy)*ease(1110,1180,sx);
-    mask*=ease(457,552,sy);
-    Color c=sprite.at(sx,sy)*mask;
-    if(far)c*=Color{.83f,.79f,.75f,1};
-    return c;
-}
-
-Color crawl(const Layer& sprite,int row,int frame,int x,int y){
-    constexpr float phases[]={0,.22f,.48f,.74f,.95f,1.20f,1.51f,1.80f};
-    float phase=phases[frame];
-    float px=row==2?x:1535-x;
-    float py=y;
-    float bob=6*pulse(2*phase);
-    float bodyY=py+bob*ease(905,475,py);
-    float bodyX=px+13*sinf(2*pi*phase)*ease(1184,654,px)*ease(900,308,py);
-    // 膝关节绕髋前收，脚跟与对侧前掌错相。
-    float hind=ease(657,375,px)*ease(519,808,py);
-    bodyX+=hind*(35*sinf(2*pi*phase+.55f)+13*sinf(frame*pi/4));
-    bodyY+=hind*12*max(0.f,cosf(2*pi*phase));
-    Point p{bodyX,bodyY};
-    Pivot head(1045,404,.031f*sinf(4*pi*phase));
-    p+=head.motion(p)*ease(907,1197,px)*ease(576,336,py);
-    Color torso=sprite.at(p.x,p.y);
-    if(px<575)return torso;
-    // 前肢移开后，沿腹部和胸部的连续轮廓补出被遮挡的一小段交界。
-    if(p.y>495 && p.x>827){
-        float sy=p.y;
-        float boundary=1165-(sy-600)*.681f-.0025f*powf(max(0.f,sy-618),2);
-        float w=ease(496,608,sy)*ease(810,861,p.x);
-        float blend=ease(805,555,sy);
-        float sideX=822-(p.x-840)*.25f;
-        Color belly=sprite.at(sideX,sy);
-        Color chest=sprite.at(862+(p.x-862)*.64f,min(sy,513.f));
-        Color base=belly*(1-blend)+chest*blend;
-        base*=ease(boundary+1,boundary-1,p.x);
-        if(sy<642)base*=torso.w/255;
-        torso=torso*(1-w)+base*w;
-        if(sy>743 && p.x>865)torso*=ease(boundary+3,boundary-2,p.x);
-        if(sy>845 && p.x>841)torso*=ease(875,842,sy);
+    if (row==7) {
+        // 摊手时固定背部轮廓和腿，保留肩肘动作及仰头。
+        float back = smooth(114,126,x)*smooth(70,93,y);
+        lock = max(back,smooth(143,163,y));
+        alignment = 1.5f + front*(2.4f+3.8f*smooth(98,133,y));
     }
-    Color back=foreleg(sprite,px+34+24*cosf(frame*pi/4),py+21,phase+.5f,true);
-    Color front=foreleg(sprite,px,py,phase,false);
-    return over(front,over(torso,back));
+    if (row==8) {
+        // 手指在下巴下左右移动，手腕向肘部逐渐减小位移。
+        constexpr float rub[] = {0,1.45f,1.85f,.35f,-1.45f,-1.1f};
+        float palm = smooth(60,70,x)*smooth(92,81,x);
+        shift = -rub[col]*palm*smooth(68,74,y)*smooth(102,84,y);
+        alignment = -front*smooth(129,151,y);
+    }
+    if (row==5 || row==9) lock = smooth(166,181,y);
+    Pixel current = atPoint(frame,u+4*(shift+alignment),v+4*rise);
+    Pixel resting = atPoint(base,u+4*alignment,v+4*rise);
+    Pixel moving = current*(1-lock)+resting*lock;
+    if (row==1 || row==4 || row==6 || row==7 || row==8) {
+        float support = smooth(148,158,y);
+        return moving*(1-support)+idle[v*width+u]*support;
+    }
+    return moving;
 }
 
-int main(int argc,char** argv){
-    if(argc!=4)return 1;
-    int row=atoi(argv[1]),count=atoi(argv[2]),sample=atoi(argv[3]);
-    constexpr int lengths[]={6,8,8,4,5,8,6,6,6};
-    if(row<1||row>9||count!=lengths[row-1])return 1;
-    int sources[]={1,5,5,10,8,9,11,7,12};
-    bool moving=row==2||row==3;
-    int width=moving?1536:1024,height=moving?1024:1536;
-    Layer sprite(sources[row-1],width,height);
-    Layer closed(13);
-    vector<unsigned char> rgba(width*height*4);
-    for(int frame=0;frame<count;frame++){
-        if(sample>=0&&sample!=frame)continue;
-        Performance action(row,frame,count);
-        for(int y=0;y<height;y++)for(int x=0;x<width;x++){
-            Color c=moving?crawl(sprite,row,frame,x,y):action.render(sprite,closed,x,y);
-            int i=(y*width+x)*4;
-            float factor=c.w>1?255/c.w:0;
-            for(int j=0;j<3;j++)rgba[i+j]=clamp(c[j]*factor+.5f,0.f,255.f);
-            rgba[i+3]=clamp(c.w+.5f,0.f,255.f);
+Pixel tint(Pixel p, int row, float x, float y) {
+    // 以抱肚手掌的暖棕为参照，仅在手足区域调整暗部，避开嘴、眼和腹部。
+    float region = smooth(174,187,y);
+    if (row==1 || row==8) region += smooth(102,110,y)*smooth(144,133,y);
+    if (row==2 || row==3) region = smooth(175,187,y);
+    if (row==4 || row==7) region += smooth(61,70,y)*smooth(133,123,y)*smooth(116,99,x);
+    if (row==5) region += smooth(117,129,y)*smooth(166,150,y);
+    if (row==6) region += smooth(112,132,y)*smooth(167,150,y);
+    if (row==8) region += smooth(70,75,y)*smooth(96,85,y)*smooth(93,83,x);
+    if (row==9) region += smooth(88,97,y)*smooth(132,122,y);
+    float weight = region*smooth(.78f,.56f,p.x)*smooth(.04f,.21f,p.x);
+    float level = .70f*p.y+.30f*.41f;
+    Pixel brown = {level*1.32f,level,level*.56f,p.w};
+    return p+(brown-p)*(.68f*weight);
+}
+
+int main() {
+    at::set_num_threads(2);
+    at::InferenceMode inference;
+    auto model = torch::jit::load("compact.pt");
+    auto atlas = at::empty({2288,1536,4},at::kByte);
+    if (!ifstream("A.raw",ios::binary).read((char*)atlas.data_ptr(),atlas.numel())) return 1;
+    constexpr int counts[] = {0,6,8,8,4,5,8,6,6,6};
+    Layer idle = enlarge(model,atlas,0,0);
+    for (int row=1; row<=9; ++row) {
+        Layer base;
+        ofstream stream(to_string(row)+".rgba",ios::binary);
+        for (int col=0; col<counts[row]; ++col) {
+            Layer frame = enlarge(model,atlas,row-1,col);
+            if (col==0) base = frame;
+            Bytes bytes(width*height*4);
+            for (int v=0; v<height; ++v) {
+                for (int u=0; u<width; ++u) {
+                    Pixel pixel = pose(frame,base,idle,row,col,u,v);
+                    pixel = tint(pixel,row,u*.25f,v*.25f);
+                    pixel.w = clamp((pixel.w-.18f)/.64f,0.f,1.f);
+                    if (pixel.w==0) continue;
+                    for (int c=0; c<4; ++c) {
+                        bytes[(v*width+u)*4+c] = roundf(255*clamp(pixel[c],0.f,1.f));
+                    }
+                }
+            }
+            stream.write((char*)bytes.data(),bytes.size());
         }
-        if(fwrite(rgba.data(),1,rgba.size(),stdout)!=rgba.size())return 2;
+        cout << row << endl;
     }
 }

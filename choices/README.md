@@ -1,13 +1,17 @@
 # 奶蛙 · 九个动作分别选 / Mix nine actions
 
-<img src="assets/preview/hero-four-screen-b2e02dd5-2500.gif" alt="C · 高清候选 / HD alternate" width="900">
+<img src="assets/preview/hero-four-screen.gif" alt="C · 高清重制 / Remaster" width="900">
 
-**[A 原定稿 / Original](A.png)　·　[B 现用高清 / HD](B.png)　·　[C 高清候选 / Alternate](C.png)**  
+**[A 原定稿 / Original](A.png)　·　[B 高清版 / HD](B.png)　·　[C 高清重制 / Remaster](C.png)**
+
+![三版对比 / Compare editions](choose-abc.gif)
+
+[九种动作总图 / All poses](all-abc.png) · [旧 C / Archive](../archive/C-b2e02dd5/)
 [选择与安装 / Choose and install](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/main#安装) · [连续对比 / All comparisons](compare.gif)
 
-每个动作独立选择，三列使用相同的 Mac 播放时序。A 使用修订后的沮丧和托腮。C 沿用 B 的高清造型，参照 A 的姿势和动作幅度。高清轮播每屏 2.5 秒，完整待机请看第 1 行。
+每个动作独立选择，三列使用相同的 Mac 播放时序。C 以 A 的动作帧为基础，统一站姿和手足颜色。每屏 2.5 秒，完整待机请看第 1 行。
 
-Pick each row independently. All columns use the same recorded Mac timing. A includes revised sad and thinking poses. C adapts the HD artwork to the earlier movement. Each slide lasts 2.5 seconds. Row 1 shows the full idle cycle.
+Pick each row independently. All columns use the same recorded Mac timing. C remasters A’s original frames with consistent footing and hand colors. Each slide lasts 2.5 seconds. Row 1 shows the full idle cycle.
 
 ### B · 高清版 / HD edition
 

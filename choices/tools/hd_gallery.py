@@ -120,11 +120,11 @@ def animate(index,ms):
     im = templates[index].copy()
     if index==0:
         for row in range(9):
-            place(im,pose(row,ms),180+520*(row%3),385+255*(row//3),222,228)
+            place(im,pose(row,ms),180+520*(row%3),367+255*(row//3),245,254)
     else:
         for col in range(3):
             row = (index-1)*3+col
-            place(im,pose(row,ms),320+520*col,779,464,414,True)
+            place(im,pose(row,ms),320+520*col,779,454,490,True)
     return im
 
 

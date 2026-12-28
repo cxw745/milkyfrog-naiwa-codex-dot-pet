@@ -2,13 +2,13 @@
 
 ## 九个动作，逐项对比 · Compare each action
 
-![A 原定稿 · B 高清版 · C 高清候选](choices/compare.gif)
+![A 原定稿 · B 高清版 · C 高清重制](choices/choose-abc.gif)
 
-[同步对照 GIF · Compare loops](choices/) · [57 张高清候选帧 · HD candidate frames](client-keys/) · [动作源码 · Motion source](choices/tools/)
+[九动作总图 · All poses](choices/all-abc.png) · [逐项对比 · Compare loops](choices/) · [C 的 57 帧 · HD frames](client-keys/) · [动作源码 · Motion source](choices/tools/) · [旧 C · Archive](archive/C-b2e02dd5/)
 
-每个动作都能单独选。A 是原定稿，沮丧和托腮采用后续修订。B 是现用高清版，C 是按定稿节奏制作的高清候选。这里只提供预览和素材，未更改默认安装。
+每个动作都能单独选。A 是原定稿的修订版，B 是高清版，默认的 C 直接从 A 的 57 帧重制，统一站姿脚位和手足颜色，托腮时手指会轻轻移动。
 
-Choose per action. A uses the approved poses with revised sad and thinking rows. B is the earlier HD set. C follows the approved timing and proportions. The default installer is unchanged.
+Choose per action. A is the revised original. B is the earlier HD set. The default C remasters A’s 57 frames with consistent footing, warmer hands and feet and a small chin rub.
 
 ## 25 fps 制作素材 · Production loops
 

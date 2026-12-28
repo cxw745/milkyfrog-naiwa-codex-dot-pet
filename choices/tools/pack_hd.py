@@ -20,20 +20,11 @@ for row, count in enumerate(counts):
     for col, path in enumerate(poses):
         with Image.open(path) as original:
             assert original.mode == "RGBA"
-            landscape = row in (1,2)
-            # 每行沿用定稿首帧的身高和宽度，整行动作共用缩放比例。
-            size = [(106,166),(151,105),(151,105),(107,169),(110,169),
-                    (112,175),(106,166),(106,167),(101,168)][row]
-            sprite = original.resize(size,Image.Resampling.LANCZOS)
+            # 高清帧已按脚掌位置对齐，整格缩小以保留重心变化。
+            assert original.size == (768,832)
+            cell = original.reduce(4)
         x = col*192
         y = row*208
-        # 每个动作共用一个脚底基线，保留整帧内的相对位移。
-        floor = 204 if row in (0,1,2,4,6,8) else 205
-        bottom = sprite.getbbox()[3]
-        offset = floor-bottom
-        assert offset >= 0
-        cell = Image.new("RGBA",(192,208))
-        cell.paste(sprite, ((192-size[0])//2, offset))
         atlas.paste(cell,(x,y))
         if row == 0 and col == 0:
             atlas.paste(cell,(6*192,0))
