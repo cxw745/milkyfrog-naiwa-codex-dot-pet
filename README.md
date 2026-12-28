@@ -21,7 +21,7 @@ C 高清重制 · 每屏 2.5 秒 · 一轮 10 秒　｜　[非商业同人作品
 <div align="center">
 <img src="assets/gallery/choose-abc.gif" width="720" alt="每屏一个动作，从左到右同步对比 A、B、C">
 
-**[一张图看完 9 种动作 × 3 款奶蛙 ↗](assets/gallery/all-abc.png)**　·　[逐个动作看完整循环](#动作对比)　·　[直接复制安装指令](#安装指令)
+**[九动作总图 ↗](assets/gallery/all-abc.png)**　·　[统一配色与四种待机](#统一配色与四种待机)　·　[完整循环](#动作对比)　·　[复制安装指令](#安装指令)
 
 </div>
 
@@ -33,20 +33,38 @@ C 高清重制 · 每屏 2.5 秒 · 一轮 10 秒　｜　[非商业同人作品
 | **B · 高清版** | 新版造型和动作 | [B.png](assets/gallery/B.png) |
 | **C · 高清重制（默认）** | 从 A 的原始帧重制，保留两种笑，统一脚位和手足颜色，托腮时轻揉下巴 | [C.png](assets/gallery/C.png) |
 
+### 统一配色与四种待机
+
+喜欢 C 的造型，可以选择这组统一配色。九种动作以站立时的奶黄色为准，两种笑保留原来的嘴形，俯笑时脚踝与脚掌的衔接也做了调整。四款只在待机动作上有区别，均包含眨眼过渡。
+
+![抱肚、向内、交替、向外，按 Mac 客户端六帧时序播放](assets/idle/choices.gif)
+
+| 选项 | 按画面左右看手势 | 完整安装图 |
+|---|---|---|
+| 抱肚 | 双手轻放在肚子上 | [hold.png](assets/idle/hold.png) |
+| 向内 | 先上再下，右手逆时针、左手顺时针 | [inward.png](assets/idle/inward.png) |
+| 交替 | 一只手向上时，另一只手向下 | [alternate.png](assets/idle/alternate.png) |
+| 向外 | 先下再上，右手顺时针、左手逆时针 | [outward.png](assets/idle/outward.png) |
+
+[手部特写与配色对比](#待机与配色对比) · [文件校验](assets/idle/SHA256SUMS) · [高清帧与源码](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/hd-assets/idle)
+
 ### 安装指令
 
-想要首屏效果，第一行填 `我的选择：C，桌宠和 Dot 都启用`。只想换其中一个也可以直接写明。
+想要首屏效果填 `我的选择：C`。想要新配色与双手向外转，填 `我的选择：统一配色，向外，桌宠和 Dot 都启用`。
 
 ```text
 我的选择：先看对比
 请帮我安装 MilkyFrog 奶蛙，仅供个人非商业使用。
 仓库：https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet
-如果我还没选，请展示 README 里的三列动作对比，等我选 A、B、C 或混搭。
+如果我还没选，请展示 README 的 A/B/C 对比和四种统一配色待机，等我选择。
 如果我已经指定版本或动作，请直接准备预览，不要重复询问。
 
 从 https://raw.githubusercontent.com/cxw745/milkyfrog-naiwa-codex-dot-pet/main/assets/ 下载素材。
 A、B、C 分别用 gallery/A.png、gallery/B.png、gallery/C.png，核对 gallery/SHA256SUMS。
 选“默认发布版”时使用 C。下载后按我选的版本核对文件。
+选“统一配色”时直接下载对应的完整 PNG，核对 idle/SHA256SUMS。
+抱肚用 idle/hold.png，向内用 idle/inward.png，交替用 idle/alternate.png，向外用 idle/outward.png。
+只指定统一配色时保留抱肚待机。单独指定摸肚子方向也用对应的统一配色完整图。
 混搭时以我指定的版本为底，只替换指定动作的整行，保留中性格和 16 个视线方向。
 若选择不明确，请先问我。不要把 GIF 或宣传图当成安装图。
 
@@ -64,6 +82,7 @@ A、B、C 分别用 gallery/A.png、gallery/B.png、gallery/C.png，核对 galle
 | 想看什么 | 直接前往 |
 |---|---|
 | 选款与安装 | [三款轮播](#安装) · [九动作总图](assets/gallery/all-abc.png) · [复制指令](#安装指令) · [默认 PNG](assets/milkyfrog-v2.png) |
+| 待机与配色 | [四种待机下载](#统一配色与四种待机) · [手部特写、脚踝与九动作配色](#待机与配色对比) |
 | 动作与触发 | [九种动作](#九种桌宠动作) · [分动作对比](#动作对比) · [比例测试与混搭](#对比测试) · [桌宠与 Dot](#桌宠和-dot-区别) · [16 种视线](#16-个视线方向) |
 | 高清素材 | [高清轮播](#高清动画) · [11 组动画与关键帧](#每秒-25-帧的制作素材) · [设计档案](#角色设计档案) · [高清设计稿](#高清设计稿) |
 | 扩展与历史 | [跳跃与笑姿变体](#挑一个你喜欢的奶蛙) · [奶氏家族](#这个工位的奶蛙和奶氏家族) · [历史归档](#历史版本) · [更新记录](CHANGELOG.md) |
@@ -114,6 +133,26 @@ A、B、C 分别用 gallery/A.png、gallery/B.png、gallery/C.png，核对 galle
 ```bash
 python mix.py BBBBCBBBA my-frog.png
 ```
+
+## 待机与配色对比
+
+[↑ 目录](#目录) · [选待机](#统一配色与四种待机) · [安装指令](#安装指令)
+
+**手部特写**　从左到右依次为向内、交替、向外。Mac 客户端每轮 6.6 秒，用六帧转一圈。
+
+![三种摸肚子的手指与手腕](assets/idle/hands.gif)
+
+**连续动作预览**　每秒 25 帧，双手转两圈。安装后的节奏以上方六帧版为准。
+
+![向内、交替、向外的连续预览](assets/idle/smooth.gif)
+
+**九种动作校色**　左边固定为站立参照，中间是原 C，右边是统一配色版。
+
+![九种动作颜色比较](assets/idle/colors.gif)
+
+**俯笑脚踝**　保留弯膝起伏，五帧的脚掌位置固定。
+
+![脚踝调整前后](assets/idle/ankles.gif)
 
 ## 高清动画
 

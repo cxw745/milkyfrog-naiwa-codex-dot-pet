@@ -19,7 +19,7 @@ C remaster · 2.5 seconds per slide · 10 seconds per loop · [Noncommercial fan
 <div align="center">
 <img src="assets/gallery/choose-abc.gif" width="720" alt="One action per slide, comparing A, B and C in sync">
 
-**[All nine poses across three editions ↗](assets/gallery/all-abc.png)** · [Full loops](#action-comparison) · [Copy the prompt](#installation-prompt)
+**[All nine poses ↗](assets/gallery/all-abc.png)** · [Four color-matched options](#four-color-matched-options) · [Full loops](#action-comparison) · [Copy the prompt](#installation-prompt)
 
 </div>
 
@@ -31,20 +31,38 @@ C remaster · 2.5 seconds per slide · 10 seconds per loop · [Noncommercial fan
 | **B · HD edition** | Updated character artwork and movement | [B.png](assets/gallery/B.png) |
 | **C · HD remaster (default)** | A’s original laughs, consistent footing and hand colors, and a gentle chin rub | [C.png](assets/gallery/C.png) |
 
+### Four color-matched options
+
+These editions use C’s standing yellow as the reference for all nine actions. They preserve the two laugh expressions and smooth the transition between calves and ankles during the forward laugh. Only the idle motion varies. All four include a softer blink.
+
+![Hold, inward, alternate and outward at the six-frame Mac timing](assets/idle/choices.gif)
+
+| Choice | Motion from the viewer’s perspective | Complete sheet |
+|---|---|---|
+| Hold | Both hands rest on the belly | [hold.png](assets/idle/hold.png) |
+| Inward | Up first, right hand counterclockwise and left hand clockwise | [inward.png](assets/idle/inward.png) |
+| Alternate | One hand rises as the other moves down | [alternate.png](assets/idle/alternate.png) |
+| Outward | Down first, right hand clockwise and left hand counterclockwise | [outward.png](assets/idle/outward.png) |
+
+[Hand and color comparisons](#idle-and-color-comparisons) · [Checksums](assets/idle/SHA256SUMS) · [HD frames and source](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/hd-assets/idle)
+
 ### Installation prompt
 
-For the opening carousel, use `My choice: C for both desktop and Dot` on the first line. You can also select just one surface.
+For the opening carousel, use `My choice: C`. To try the new colors and outward circles, use `My choice: Color-matched outward for desktop and Dot`.
 
 ```text
 My choice: Show me the comparison first
 Please install MilkyFrog 奶蛙 for personal, noncommercial use.
 Repository: https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet
-If I have not chosen yet, show the README comparisons and wait for my choice of A, B, C or a mix.
+If I have not chosen yet, show the A/B/C comparison and the four color-matched options. Wait for my choice.
 If I already chose, go straight to preparing the preview.
 
 Download from https://raw.githubusercontent.com/cxw745/milkyfrog-naiwa-codex-dot-pet/main/assets/
 Use gallery/A.png, gallery/B.png or gallery/C.png and check gallery/SHA256SUMS.
 Use C if I request the default release. Verify the file for my chosen edition.
+For matched colors, use the complete sheet and check idle/SHA256SUMS.
+Choose idle/hold.png, idle/inward.png, idle/alternate.png or idle/outward.png by name.
+If I ask only for matched colors, use hold. If I specify a belly rub, use the matching complete sheet.
 For a mix, start with my base and replace only the requested action rows.
 Keep the neutral cell and 16 gaze directions. Ask if unclear. Use only the transparent PNG.
 
@@ -62,6 +80,7 @@ Example first line: `My choice: B with C for the belly laugh and A for the head-
 | Looking for | Jump to |
 |---|---|
 | Installation | [Compare sets](#installation) · [All poses](assets/gallery/all-abc.png) · [Copy prompt](#installation-prompt) · [Default PNG](assets/milkyfrog-v2.png) |
+| Idle and color | [Four downloads](#four-color-matched-options) · [Hand, ankle and color comparisons](#idle-and-color-comparisons) |
 | Motion | [Nine actions](#nine-desktop-pet-actions) · [Compare loops](#action-comparison) · [Measurements and mixing](#comparing-the-poses) · [Desktop and Dot](#desktop-pet-versus-dot) · [Gaze](#sixteen-gaze-directions) |
 | HD artwork | [Carousels](#hd-animation) · [11 loops and key poses](#production-loops-at-25-fps) · [Design archive](#design-archive) · [HD studies](#hd-character-studies) |
 | Alternatives | [Jump and laugh variants](#choose-your-favorite) · [Community](#one-desk-buddy-a-whole-community) · [Earlier releases](#earlier-releases) · [Changelog](CHANGELOG.md) |
@@ -112,6 +131,26 @@ With Python and Pillow, run this in the [choices directory](https://github.com/c
 ```bash
 python mix.py BBBBCBBBA my-frog.png
 ```
+
+## Idle and color comparisons
+
+[↑ Contents](#contents) · [Choose an idle](#four-color-matched-options) · [Install](#installation-prompt)
+
+**Hand detail** · Inward, alternating and outward from left to right. The Mac client uses six frames for one circle in 6.6 seconds.
+
+![Hand and wrist motion](assets/idle/hands.gif)
+
+**Continuous preview** · Two circles at 25 fps. The six-frame preview above shows the timing of the installable sheets.
+
+![Continuous hand motion](assets/idle/smooth.gif)
+
+**All nine actions** · The left column holds the standing reference. The middle shows original C and the right shows the matched colors.
+
+![Color comparison](assets/idle/colors.gif)
+
+**Forward laugh** · The knees bend while the feet stay planted across all five frames.
+
+![Ankles before and after](assets/idle/ankles.gif)
 
 ## HD animation
 
