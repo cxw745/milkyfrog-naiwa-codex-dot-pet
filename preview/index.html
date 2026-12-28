@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MilkyFrog 奶蛙 · Codex Dot & Pet</title>
+<style>
+:root{color-scheme:light;--cream:#f6f2e9;--paper:#fffaf0;--ink:#302d28;--muted:#746b5c;--line:#e9dfce;--amber:#ddad52}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);font-family:-apple-system,"Segoe UI","Noto Sans CJK SC","Microsoft Yahei",sans-serif;color:var(--ink);line-height:1.55}
+main{max-width:1000px;margin:auto;padding:32px 22px 70px}header{padding:26px 24px;text-align:center;background:var(--paper);border-radius:24px;border:1px solid var(--line)}h1{font-size:clamp(28px,4vw,46px);line-height:1.15;margin:6px 0}header p{color:var(--muted);margin:12px auto 18px;max-width:630px}
+header img{width:min(100%,560px);border-radius:18px}.pill{display:inline-block;color:#6c4a14;font-size:13px;border-radius:999px;background:#f3deab;padding:5px 12px;margin:0 4px 5px}
+.links{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:16px 0 0}.links a{border:1px solid var(--line);background:white;color:var(--ink);padding:9px 16px;border-radius:10px;text-decoration:none;font-weight:600}
+.section{margin-top:42px}h2{font-size:25px;margin:0 0 12px}.note{font-size:14px;color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.card{background:#fffdf9;border:1px solid var(--line);border-radius:17px;overflow:hidden;text-align:center}.card img{width:100%;height:auto;display:block}.card .label{padding:10px 4px 4px;font-weight:650}.card .sub{color:var(--muted);font-size:12px;padding:0 4px 11px}.full{max-width:100%;display:block;margin:auto;border-radius:12px}.stack{display:grid;grid-template-columns:1fr 1fr;gap:15px}.panel{margin:16px 0;background:var(--paper);padding:16px;border-radius:17px;border:1px solid var(--line)}.panel img{max-width:100%;display:block;margin:auto}.panel p{color:var(--muted);margin:10px 2px 0;font-size:14px}footer{margin:24px 0 0;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:13px}
+@media(max-width:620px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.card .label{font-size:12px}.card .sub{font-size:10px}.stack{grid-template-columns:1fr}main{padding:15px 8px 40px}header{padding:16px 8px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div><span class="pill">V2 SPRITES</span><span class="pill">9 ACTIONS · 16 GAZES</span></div>
+<h1>MilkyFrog 奶蛙</h1>
+<p>奶家人，来领你工位上的奶蛙！AI 在干活，它在托腮；你靠近，它就笑；任务搞定，它先替你开心地蹦一下。</p>
+<img src="../assets/preview/hero.gif" alt="MilkyFrog 动画展示">
+<div class="links"><a href="../README.md">README 中文</a><a href="../README.en.md">English</a><a download href="../assets/milkyfrog-v2.png">下载透明精灵图</a></div>
+</header>
+<section class="section">
+<h2>九种动作 / Desktop pet actions</h2><p class="note">按当前 Mac 客户端观察到的各行时长独立循环；动作预览，不是客户端实录。</p>
+<div class="grid">
+<div class="card"><img src="../assets/preview/idle.gif" alt="待机"><div class="label">01 · 待机</div><div class="sub">Idle · 6.60 s</div></div>
+<div class="card"><img src="../assets/preview/running-right.gif" alt="右爬"><div class="label">02 · 右爬</div><div class="sub">Crawl right · 1.06 s</div></div>
+<div class="card"><img src="../assets/preview/running-left.gif" alt="左爬"><div class="label">03 · 左爬</div><div class="sub">Crawl left · 1.06 s</div></div>
+<div class="card"><img src="../assets/preview/waving.gif" alt="挥手"><div class="label">04 · 挥手</div><div class="sub">Wave · 0.70 s</div></div>
+<div class="card"><img src="../assets/preview/jumping.gif" alt="悬停大笑"><div class="label">05 · 悬停大笑</div><div class="sub">Hover · 0.84 s</div></div>
+<div class="card"><img src="../assets/preview/failed.gif" alt="沮丧"><div class="label">06 · 沮丧</div><div class="sub">Failed · 1.22 s</div></div>
+<div class="card"><img src="../assets/preview/waiting.gif" alt="等待"><div class="label">07 · 等待</div><div class="sub">Waiting · 1.01 s</div></div>
+<div class="card"><img src="../assets/preview/running.gif" alt="托腮"><div class="label">08 · 托腮思考</div><div class="sub">Working · 0.82 s</div></div>
+<div class="card"><img src="../assets/preview/review.gif" alt="完成跳跃"><div class="label">09 · 完成跳跃</div><div class="sub">Result · 1.03 s</div></div>
+</div></section>
+<section class="section"><h2>16 个视线方向</h2><div class="panel"><img class="full" src="../assets/preview/gaze-directions.png" alt="16 gaze directions"><p>注：视线姿态不等于身体转台，悬停状态可能受客户端限制突然回正。</p></div></section>
+<section class="section"><h2>设计档案 / Design archive</h2><div class="panel"><img src="../assets/preview/character-views.png" alt="Character views"><p>已有站立和两侧爬行比例参考；没有完整后视图、三维网格或模型。</p></div>
+<div class="stack">
+<div class="panel"><img src="../assets/design/body-proportion-study.png" alt="四款体型"><p>四款体型：选定 ②。</p></div>
+<div class="panel"><img src="../assets/design/crawl-side-study.png" alt="爬行草案"><p>低姿态、自然比例的左右爬行。</p></div>
+<div class="panel"><img src="../assets/design/laugh-storyboard.png" alt="大笑分镜"><p>大幅后仰、俯身、喘笑与恢复。</p></div>
+<div class="panel"><img src="../assets/design/review-pose-options.png" alt="未采用检查动作"><p>五种曾考虑的检查结果动作。</p></div>
+</div>
+<div class="panel"><img src="../assets/history/swap-frame-comparison.png" alt="互换前后"><p>最新版本：悬停大笑、完成跳跃；保留固定触发与精灵图格式。</p></div>
+</section>
+<footer>独立、非官方、非商业同人素材；本项目可授权贡献采用 CC BY-NC-SA 4.0；原形象及相关权利归各自权利人。与奶蛙、奶龙及 OpenAI 无隶属或官方背书关系。Mac 端 Dot 自定义头像仅观察到 idle/running 两个映射；移动端未验证。</footer>
+</main>
+</body>
+</html>

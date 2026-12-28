@@ -1,0 +1,22 @@
+# Asset provenance / 素材来源
+
+Included visual files are curated project-created generated character artwork, compiled sprite sheets, and previews derived from those assets. Project creation used user-supplied visual references and iteration feedback; the original external reference files are omitted because their exact source and licensing have not been established. Generated outputs are not represented as proof of ownership of any third-party source character or underlying reference art. The maintainer selected CC BY-NC-SA 4.0 for contributions that the project has authority to license. No grant of rights over the original character or third-party material is claimed; further permission may be required. See [license and rights boundaries](../LICENSE-ASSETS.md).
+
+| File or path | Source and processing |
+|---|---|
+| `assets/milkyfrog-v2.png` | Revision 09 V2 accepted artwork, swapping two original-animation rows from revision 08. Raw RGBA with transparent padding. |
+| `assets/sprite-manifest.json` | Project-generated metadata, dimensions, observed timings, checksums. |
+| `assets/preview/*.gif` | Generated from current V2 sprite using this repository's preview script. |
+| `assets/preview/gaze-directions.png`, `character-views.png` | Project-generated contact sheets of exact current cells; no new visual source. |
+| `assets/design/body-proportion-study.png` | Project-created generated four-choice body-form study, earlier revision 03; not a 3D mesh. |
+| `assets/design/crawl-side-study.png` | Earlier revision 04 project-created low-crawl posture comparison. |
+| `assets/design/laugh-storyboard.png` | Earlier iteration of project-created exaggerated laugh key poses. |
+| `assets/design/review-pose-options.png` | Project-created unused result-inspection proposals. |
+| `assets/design/long-laugh-concept.gif` | Project-created alternative longer laugh concept preview; not a runtime row. |
+| `assets/history/rev06-unified-proportions.png` | Project's earlier validated V2 sheet. |
+| `assets/history/rev08-before-swap.png` | Project's V2 sheet immediately before swapping hover and result artwork. |
+| `assets/history/swap-frame-comparison.png` | Project-generated revision 09 frame strip with timing labels. |
+| `tools/build_preview.py` | New standalone preview generator for this repository. |
+| `README*.md`, `docs/`, `CHANGELOG.md`, `preview/` | New project documentation and static gallery; not official client code. |
+
+No original external references, private chat transcripts, user identifiers beyond the intended repository URL, API keys, proprietary client code, or hidden tool logs are included. The project names and state IDs describe an interoperability convention, not ownership of the application software. 

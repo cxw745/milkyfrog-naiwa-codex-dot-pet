@@ -1,0 +1,146 @@
+{
+  "format": "V2",
+  "width": 1536,
+  "height": 2288,
+  "cell_width": 192,
+  "cell_height": 208,
+  "columns": 8,
+  "rows": 11,
+  "neutral_look_frame": {
+    "row": 1,
+    "column": 7
+  },
+  "gaze_directions": 16,
+  "sha256": "e356644ec181e8e5dcb8c1acd425e8963b6061168222498ceba39ed43234bf1c",
+  "states": [
+    {
+      "id": "idle",
+      "artwork": "Idle",
+      "row": 1,
+      "frames": 6,
+      "frame_durations_ms_observed_mac": [
+        1680,
+        660,
+        660,
+        840,
+        840,
+        1920
+      ]
+    },
+    {
+      "id": "running-right",
+      "artwork": "Crawl right",
+      "row": 2,
+      "frames": 8,
+      "frame_durations_ms_observed_mac": [
+        120,
+        120,
+        120,
+        120,
+        120,
+        120,
+        120,
+        220
+      ]
+    },
+    {
+      "id": "running-left",
+      "artwork": "Crawl left",
+      "row": 3,
+      "frames": 8,
+      "frame_durations_ms_observed_mac": [
+        120,
+        120,
+        120,
+        120,
+        120,
+        120,
+        120,
+        220
+      ]
+    },
+    {
+      "id": "waving",
+      "artwork": "Wave",
+      "row": 4,
+      "frames": 4,
+      "frame_durations_ms_observed_mac": [
+        140,
+        140,
+        140,
+        280
+      ]
+    },
+    {
+      "id": "jumping",
+      "artwork": "Hover: laugh",
+      "row": 5,
+      "frames": 5,
+      "frame_durations_ms_observed_mac": [
+        140,
+        140,
+        140,
+        140,
+        280
+      ]
+    },
+    {
+      "id": "failed",
+      "artwork": "Failed",
+      "row": 6,
+      "frames": 8,
+      "frame_durations_ms_observed_mac": [
+        140,
+        140,
+        140,
+        140,
+        140,
+        140,
+        140,
+        240
+      ]
+    },
+    {
+      "id": "waiting",
+      "artwork": "Waiting",
+      "row": 7,
+      "frames": 6,
+      "frame_durations_ms_observed_mac": [
+        150,
+        150,
+        150,
+        150,
+        150,
+        260
+      ]
+    },
+    {
+      "id": "running",
+      "artwork": "Working: thinking",
+      "row": 8,
+      "frames": 6,
+      "frame_durations_ms_observed_mac": [
+        120,
+        120,
+        120,
+        120,
+        120,
+        220
+      ]
+    },
+    {
+      "id": "review",
+      "artwork": "Result: jump",
+      "row": 9,
+      "frames": 6,
+      "frame_durations_ms_observed_mac": [
+        150,
+        150,
+        150,
+        150,
+        150,
+        280
+      ]
+    }
+  ]
+}
