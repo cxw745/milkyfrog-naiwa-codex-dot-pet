@@ -2,6 +2,8 @@
 
 ## 九个动作，逐项对比 · Compare each action
 
+![A 原定稿 · B 高清版 · C 高清候选](choices/compare.gif)
+
 [同步对照 GIF · Compare loops](choices/) · [57 张高清候选帧 · HD candidate frames](client-keys/) · [动作源码 · Motion source](choices/tools/)
 
 每个动作都能单独选。A 是原定稿，沮丧和托腮采用后续修订。B 是现用高清版，C 是按定稿节奏制作的高清候选。这里只提供预览和素材，未更改默认安装。

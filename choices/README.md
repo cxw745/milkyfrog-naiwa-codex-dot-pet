@@ -1,13 +1,17 @@
 # 奶蛙 · 九个动作分别选 / Mix nine actions
 
-<img src="assets/preview/hero-four-screen-b2e02dd5.gif" alt="C · 高清候选 / HD alternate" width="900">
+<img src="assets/preview/hero-four-screen-b2e02dd5-2500.gif" alt="C · 高清候选 / HD alternate" width="900">
 
 **[A 原定稿 / Original](A.png)　·　[B 现用高清 / HD](B.png)　·　[C 高清候选 / Alternate](C.png)**  
-[默认安装 / Default installation](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/main) · [B 轮播 / B carousel](assets/preview/hero-four-screen-c28d58a5.gif) · [连续对比 / All comparisons](compare.gif)
+[选择与安装 / Choose and install](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/main#安装) · [连续对比 / All comparisons](compare.gif)
 
-每个动作独立选择，三列使用相同的 Mac 播放时序。A 使用修订后的沮丧和托腮。C 延用 B 的高清造型，参照 A 的姿势和动作幅度。高清轮播每屏 4 秒，完整待机请看第 1 行。
+每个动作独立选择，三列使用相同的 Mac 播放时序。A 使用修订后的沮丧和托腮。C 沿用 B 的高清造型，参照 A 的姿势和动作幅度。高清轮播每屏 2.5 秒，完整待机请看第 1 行。
 
-Pick each row independently. All columns use the same recorded Mac timing. A includes revised sad and thinking poses. C adapts the HD artwork to the earlier movement. Each slide lasts four seconds. Row 1 shows the full idle cycle.
+Pick each row independently. All columns use the same recorded Mac timing. A includes revised sad and thinking poses. C adapts the HD artwork to the earlier movement. Each slide lasts 2.5 seconds. Row 1 shows the full idle cycle.
+
+### B · 高清版 / HD edition
+
+<img src="assets/preview/hero-four-screen-c28d58a5-2500.gif" alt="B · 高清版 / HD edition" width="900">
 
 ## 自选组合 / Mix your own
 

@@ -167,15 +167,15 @@ for i,im in enumerate(samples):
 
 
 def sequence():
-    # 保留每次换帧的准确时间，四屏均为四秒。
+    # 每屏 2.5 秒，动作时序保持原样。
     for i in range(4):
-        boundaries={0,4000}
+        boundaries={0,2500}
         for r in (range(9) if i==0 else range((i-1)*3,i*3)):
             t=0
-            while t<4000:
+            while t<2500:
                 for duration in manifest["states"][r]["frame_durations_ms_observed_mac"]:
                     t+=duration
-                    if t<4000:
+                    if t<2500:
                         boundaries.add(20*round(t/20))
         marks=sorted(boundaries)
         for start,end in zip(marks,marks[1:]):
