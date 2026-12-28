@@ -2,16 +2,16 @@
 
 <img src="assets/preview/hero-four-screen.gif" alt="C · 高清重制 / Remaster" width="900">
 
-**[A 原定稿 / Original](A.png)　·　[B 高清版 / HD](B.png)　·　[C 高清重制 / Remaster](C.png)**
+**[A 原定稿 / Original](A.png)　·　[B 高清版 / HD](B.png)　·　[C 默认向外小圈 / Default outward](C.png)**
 
 ![三版对比 / Compare editions](choose-abc.gif)
 
-[九种动作总图 / All poses](all-abc.png) · [旧 C / Archive](../archive/C-b2e02dd5/)
+[九种动作总图 / All poses](all-abc.png) · [上一版 C / Previous C](../archive/C-132a5bf5/) · [早期 C / Early C](../archive/C-b2e02dd5/)
 [选择与安装 / Choose and install](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/main#安装) · [连续对比 / All comparisons](compare.gif)
 
-每个动作独立选择，三列使用相同的 Mac 播放时序。C 以 A 的动作帧为基础，统一站姿和手足颜色。每屏 2.5 秒，完整待机请看第 1 行。
+每个动作独立选择，三列使用相同的 Mac 播放时序。C 使用统一配色与向外小圈待机。每屏 2.5 秒，完整待机请看第 1 行。
 
-Pick each row independently. All columns use the same recorded Mac timing. C remasters A’s original frames with consistent footing and hand colors. Each slide lasts 2.5 seconds. Row 1 shows the full idle cycle.
+Pick each row independently. All columns use the same recorded Mac timing. C includes matched colors and small outward belly circles. Each slide lasts 2.5 seconds. Row 1 shows the full idle cycle.
 
 ### B · 高清版 / HD edition
 
@@ -32,7 +32,7 @@ python mix.py BBBBCBCBC my-frog.png
 
 | 触发 / Trigger | A · B · C |
 |---|---|
-| 01 空闲 / Idle | ![抱肚 / Belly hold](idle.gif) |
+| 01 空闲 / Idle | ![站立待机 / Standing idle](idle.gif) |
 | 02 向右 / Move right | ![右爬 / Crawl right](running-right.gif) |
 | 03 向左 / Move left | ![左爬 / Crawl left](running-left.gif) |
 | 04 唤醒 / Wake | ![挥手 / Wave](waving.gif) |
@@ -46,7 +46,7 @@ python mix.py BBBBCBCBC my-frog.png
 
 | 状态 / State | 动作 / Action |
 |---|---|
-| 空闲 / Idle | 01 抱肚 / Belly hold |
+| 空闲 / Idle | 01 向外揉肚 / Outward belly rub (C) |
 | 工作、搜索、思考 / Work, search, thinking | 08 托腮 / Chin rest |
 
 ## 设计与源码 / Artwork and source

@@ -1,5 +1,7 @@
 # 奶蛙高清素材库 · MilkyFrog HD
 
+**[下载默认 C · 向外小圈 / Download C · Outward](choices/C.png)**　·　[安装 / Install](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet#安装指令)　·　[上一版 C / Previous C](archive/C-132a5bf5/)
+
 ## 四种待机 · Four idle options
 
 ![客户端六帧对比 · Six-frame comparison](idle/choices.gif)
@@ -12,9 +14,9 @@
 
 [九动作总图 · All poses](choices/all-abc.png) · [逐项对比 · Compare loops](choices/) · [C 的 57 帧 · HD frames](client-keys/) · [动作源码 · Motion source](choices/tools/) · [旧 C · Archive](archive/C-b2e02dd5/)
 
-每个动作都能单独选。A 是原定稿的修订版，B 是高清版，默认的 C 直接从 A 的 57 帧重制，统一站姿脚位和手足颜色，托腮时手指会轻轻移动。
+每个动作都能单独选。A 是原定稿修订版，B 是高清版。默认 C 统一了九种动作的配色，待机时双手向外轻揉肚子，工作时托腮思考。
 
-Choose per action. A is the revised original. B is the earlier HD set. The default C remasters A’s 57 frames with consistent footing, warmer hands and feet and a small chin rub.
+Choose per action. A is the revised original. B is the earlier HD set. The default C matches colors across all nine actions, with small outward belly circles at rest and a chin rub while working.
 
 ## 25 fps 制作素材 · Production loops
 

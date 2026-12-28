@@ -54,7 +54,8 @@ def store_sequence(key, frames):
         frame.save(dest / f"{index:02d}.png")
 
 
-original = Image.open(choices / "C.png")
+archive = folder.parent / "archive" / "C-132a5bf5"
+original = Image.open(archive / "C.png")
 base = original.copy()
 for row, state in enumerate(states):
     raw = "hold.rgba" if row == 0 else f"{row+1}.rgba"
@@ -85,7 +86,7 @@ encode("choices.gif", [stage(row, captions, (124,40,644,832), 2) for row in row_
 encode("hands.gif", [stage(row[1:], captions[1:], (184,372,544,576), 1) for row in row_frames], durations)
 feet = []
 for col, updated in enumerate(read_frames(Path("5.rgba"), 5), 1):
-    previous, = (folder.parent / "client-keys").glob(f"NW_A05_*/{col:02d}.png")
+    previous, = (archive / "client-keys").glob(f"NW_A05_*/{col:02d}.png")
     with Image.open(previous) as old:
         feet.append(stage([old, updated], ["C / Before", "校正后 / After"], (180,568,540,828), 1))
 encode("ankles.gif", feet, states[4]["frame_durations_ms_observed_mac"])
@@ -95,7 +96,7 @@ colors = []
 delays = []
 standing = editions[0][0]
 for row, state in enumerate(states, 1):
-    previous, = (folder.parent / "client-keys").glob(f"NW_A{row:02d}_*")
+    previous, = (archive / "client-keys").glob(f"NW_A{row:02d}_*")
     for col, delay in enumerate(state["frame_durations_ms_observed_mac"], 1):
         name = f"{col:02d}.png"
         with Image.open(previous/name) as old, Image.open(folder/"frames"/state["id"]/name) as new:

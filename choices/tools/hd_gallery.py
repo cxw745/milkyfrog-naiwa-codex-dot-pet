@@ -24,7 +24,7 @@ titles = [
     ("陪你工作", "While you work"),
 ]
 actions = [
-    ("抱肚待机", "Belly hold", "空闲", "Idle"),
+    ("向外揉肚", "Outward belly rub", "空闲", "Idle"),
     ("向右爬行", "Crawl right", "向右移动", "Move right"),
     ("向左爬行", "Crawl left", "向左移动", "Move left"),
     ("挥手问候", "Wave", "首次唤醒", "First wake"),
@@ -72,6 +72,9 @@ def place(im,path,x,y,w,h,baseline=False):
 
 
 def pose(row,ms):
+    # 短轮播从待机动作开始时取样，预览完整循环见单项 GIF。
+    if row == 0:
+        ms += 1680
     durations = manifest["states"][row]["frame_durations_ms_observed_mac"]
     tick = ms % sum(durations)
     for path,duration in zip(frames[row],durations,strict=True):
@@ -171,7 +174,7 @@ def sequence():
     for i in range(4):
         boundaries={0,2500}
         for r in (range(9) if i==0 else range((i-1)*3,i*3)):
-            t=0
+            t=-1680 if r==0 else 0
             while t<2500:
                 for duration in manifest["states"][r]["frame_durations_ms_observed_mac"]:
                     t+=duration

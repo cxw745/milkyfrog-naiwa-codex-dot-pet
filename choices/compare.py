@@ -7,7 +7,7 @@ from PIL import Image, ImageDraw, ImageFont
 root = Path(__file__).resolve().parent
 states = json.loads((root / "assets/sprite-manifest.json").read_text())["states"]
 sheets = [Image.open(root / f"{key}.png") for key in "ABC"]
-names = ["抱肚待机", "向右爬行", "向左爬行", "挥手", "俯身捧腹笑", "垂手低头", "摊手等待", "托腮思考", "仰头大笑"]
+names = ["站立待机", "向右爬行", "向左爬行", "挥手", "俯身捧腹笑", "垂手低头", "摊手等待", "托腮思考", "仰头大笑"]
 font_path = Path("/System/Library/Fonts/Hiragino Sans GB.ttc")
 if not font_path.exists():
     font_path = Path("/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc")
@@ -80,7 +80,7 @@ for index, caption in enumerate(["A  原定稿", "B  高清版", "C  高清重�
     center = 340+index*244
     draw.text((center,40), caption, "#184737", title, anchor="mm")
     draw.text((center,74), ["Original","HD","Remaster"][index], "#416d60", label, anchor="mm")
-for row, col in enumerate([0,2,2,1,3,6,3,1,4]):
+for row, col in enumerate([1,2,2,1,3,6,3,1,4]):
     top = 104+208*row
     draw.line((24,top,936,top), "#dbe7e1", width=2)
     draw.text((28,top+84),f"{row+1:02d}   {names[row]}","#184737",title,anchor="lm")

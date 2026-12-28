@@ -2,7 +2,11 @@
 
 ![客户端逐帧对比 / Six frames per idle cycle](choices.gif)
 
-**[抱肚 Hold](hold.png) · [向内 Inward](inward.png) · [交替 Alternate](alternate.png) · [向外 Outward](outward.png)**
+**[抱肚 Hold](hold.png) · [向内 Inward](inward.png) · [交替 Alternate](alternate.png) · [向外 Outward · 默认 Default](outward.png)**
+
+最右侧的向外版就是默认 C。双手先下再上，画面右手顺时针、左手逆时针，6.6 秒轻揉一圈。
+
+The rightmost option is the default C. Both hands start downward, tracing one small circle in 6.6 seconds.
 
 每个 PNG 都可以单独安装。这四套以 C 为基础，统一各动作的身体颜色，调整俯笑时小腿与脚踝的衔接。四套之间只改待机行的第 2 到第 5 格，其他动作和视线共用同一套素材。
 
@@ -41,7 +45,7 @@ Run in a fresh directory with HD set to a checkout of this branch. Use Clang wit
 ```bash
 HD=/path/to/hd-assets
 for i in 1 2 3 4 5 6 7 8 9; do
-  folder=$(find "$HD/client-keys" -type d -name "NW_A0${i}_*")
+  folder=$(find "$HD/archive/C-132a5bf5/client-keys" -type d -name "NW_A0${i}_*")
   ffmpeg -v error -start_number 1 -i "$folder/%02d.png" \
     -pix_fmt rgba -f rawvideo "$i.rgba"
 done
