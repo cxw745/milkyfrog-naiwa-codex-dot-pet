@@ -12,7 +12,8 @@ The labels below refer to the project's artwork iterations, not official client 
 | 07 | Improved continuous thinking, greeting, downcast failure and cheerful hovering poses; checked loop continuity. |
 | 08 | Preserved the earlier expressive belly laugh while retaining the improved loops. |
 | 09 | Swapped the hover and result artwork. Five-frame hover now laughs; six-frame result jumps, holding the final landing frame. Every other row and gaze pose is pixel-identical to revision 08. |
-| **10 · final** | Five-frame forward laugh and six-frame reclined laugh with planted feet; subtle head/eye tracking on side-facing body. Seven other actions are pixel-identical to rev09. Four optional complete V2 variants retained. |
+| 10 | Five-frame forward laugh and six-frame reclined laugh with planted feet; subtle head/eye tracking on side-facing body. Seven other actions are pixel-identical to rev09. Four optional complete V2 variants retained. |
+| **11 · final** | Rebuilt downcast pose as one connected character with hands lowered, slowly nodding head and stable torso. All other rows preserved pixel-for-pixel; the revised failed row is shared by all selectable variants. |
 
 [Current recommended V2](assets/milkyfrog-v2.png) · [Selectable variants](variants/README.md)
 

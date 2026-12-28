@@ -34,7 +34,7 @@
 - Neutral look frame: row 1 / column 7 (one-based), outside idle animation's six frames
 - Rows 10–11: 16 gaze poses at 22.5° intervals; these describe directional look poses rather than full-body orthographic angles.
 - Remaining unused cells are transparent.
-- Current release stores five forward-laugh frames during hover and six reclined-laugh frames at result. Both sequences preserve planted feet; the original seven action rows are unchanged from revision 09. Sixteen gaze frames retain the side-facing body and move only the head and eyes. Earlier jump and laugh combinations are preserved as selectable variants.
+- Current release stores five forward-laugh frames during hover and six reclined-laugh frames at result. Both sequences preserve planted feet; the final downcast row uses one continuous arms-down silhouette; the six remaining original action rows are unchanged from revision 09. Sixteen gaze frames retain the side-facing body and move only the head and eyes. Earlier jump and laugh combinations are preserved as selectable variants.
 
 [Exact metadata and SHA-256](../assets/sprite-manifest.json)
 

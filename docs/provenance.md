@@ -4,7 +4,7 @@ Included visual files are curated project-created generated character artwork, c
 
 | File or path | Source and processing |
 |---|---|
-| `assets/milkyfrog-v2.png` | Final V2: selected five-frame forward laugh, six-frame reclined laugh, and sixteen side-facing gaze directions; seven original state rows unchanged from revision 09. Raw RGBA with transparent padding. |
+| `assets/milkyfrog-v2.png` | Final V2: selected five-frame forward laugh, six-frame reclined laugh, and sixteen side-facing gaze directions; final downcast state uses one integrated arms-down pose, with continuous head movement and unchanged body during the loop. Other rows preserved from revision 10. Raw RGBA with transparent padding. |
 | `assets/sprite-manifest.json` | Project-generated metadata, dimensions, observed timings, checksums. |
 | `assets/preview/*.gif` | Generated from current V2 sprite using this repository's preview script. |
 | `assets/preview/gaze-directions.png`, `character-views.png` | Project-generated contact sheets of exact current cells; no new visual source. |
