@@ -1,5 +1,15 @@
 # 奶蛙高清素材库 · MilkyFrog HD
 
+## 九个动作，逐项对比 · Compare each action
+
+[同步对照 GIF · Compare loops](choices/) · [57 张高清候选帧 · HD candidate frames](client-keys/) · [动作源码 · Motion source](choices/tools/)
+
+每个动作都能单独选。A 是原定稿，沮丧和托腮采用后续修订。B 是现用高清版，C 是按定稿节奏制作的高清候选。这里只提供预览和素材，未更改默认安装。
+
+Choose per action. A uses the approved poses with revised sad and thinking rows. B is the earlier HD set. C follows the approved timing and proportions. The default installer is unchanged.
+
+## 25 fps 制作素材 · Production loops
+
 **[安装奶蛙 · Install MilkyFrog](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/main)**　·　[动作视频 · Showreel](preview.mp4)　·　[逐帧时序 · Timing](motion.csv)
 
 这里的素材可以按动作单独取用。站立画布为 1024 × 1536，爬行为 1536 × 1024。每秒 25 帧，每帧 40 毫秒。客户端另有固定的帧数和时序。
