@@ -6,7 +6,7 @@
 
 奶黄色身体、浅米色圆腹、绿色眼睛、低饱和黄褐色手足以及柔和的曲面阴影；保持安静、略带呆萌的表情。风格是立体渲染观感的二维图像，而不是可调参数的三维模型。
 
-统一比例基准来自等待回复动作。站立动作应保持同一人物身份、肢体比例与落脚基线；动作的合理变化（跳跃、弯腰、仰头、爬行）允许可见边界变化。用实际透明像素范围衡量：当前待机代表帧可见区域 93×168 px、右爬代表帧 151×87 px、左爬代表帧 152×87 px；这不是人体尺寸指标，而是精灵帧的实际边界。
+比例参照体型探索图右上角的②号抱肚站姿。C 版从 A 的 57 张动作帧重制，待机、挥手、沮丧、摊手、托腮共用脚位。两种笑保留原有的起伏和表情。每张高清帧为 768×832，客户端使用 192×208 的格子。
 
 | Element | Direction |
 |---|---|
@@ -34,7 +34,7 @@
 - Neutral look frame: row 1 / column 7 (one-based), outside idle animation's six frames
 - Rows 10–11: 16 gaze poses at 22.5° intervals; these describe directional look poses rather than full-body orthographic angles.
 - Remaining unused cells are transparent.
-- Current release stores five forward-laugh frames during hover and six reclined-laugh frames at result. Both sequences preserve planted feet; the final downcast row uses one continuous arms-down silhouette; the six remaining original action rows are unchanged from revision 09. Sixteen gaze frames retain the side-facing body and move only the head and eyes. Earlier jump and laugh combinations are preserved as selectable variants.
+- C remasters the 57 frames from A at 768×832 per frame. Five standing actions share foot placement. The five-frame forward laugh and six-frame head-back laugh retain their original timing. The sixteen gaze frames are unchanged. Earlier jump and laugh combinations remain selectable.
 
 [Exact metadata and SHA-256](../assets/sprite-manifest.json)
 

@@ -26,8 +26,10 @@ SPEC=[
 ]
 BG='#ffffff'; INK='#35312e'; MUTED='#8d8274'; ACCENT='#e4ab38'
 def font(n):
- try:return ImageFont.truetype('DejaVuSans.ttf',n)
- except OSError:return ImageFont.load_default()
+ for name in ('DejaVuSans.ttf','/System/Library/Fonts/Supplemental/Arial.ttf'):
+  try:return ImageFont.truetype(name,n)
+  except OSError:continue
+ return ImageFont.load_default(size=n)
 def gif(frames,path,ds,loop=0):
  frames[0].save(path,save_all=True,append_images=frames[1:],duration=ds,loop=loop,disposal=2,optimize=True)
 def placed(im,wh=(480,500),scale=1.96,shadow=False):

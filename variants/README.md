@@ -1,8 +1,8 @@
 # 选择你的奶蛙 / Choose your MilkyFrog
 
-所有选项均为完整 V2 PNG，保留推荐版其他七个动作和新版 16 方向跟随。每个选项可单独安装，**不需要改客户端，也不需要把几张图拼起来**。前三款源自早期原画；表情俯笑为同一设计的独立绘制备选。动态效果因客户端版本而异。
+推荐版是 C 高清重制。下方四个历史版本保留原发布版的七个常规动作和 16 个视线方向，各自提供不同的悬停与结果动作。每张 V2 PNG 都可以独立安装。
 
-Each variant is a complete V2 sheet; the other seven action rows and new gaze frames are identical to the recommended release. Pick one PNG and ask a compatible Dot to validate and install it.
+The recommended sheet is the C remaster. The four historical variants retain seven regular actions and 16 gaze directions from the previous release. Each is a complete V2 PNG with its own hover and result pair.
 
 ### 推荐版 · 笑得直不起腰
 <img src="../assets/preview/jumping.gif" width="140"> <img src="../assets/preview/review.gif" width="140">

@@ -6,17 +6,22 @@
 
 When the AI is busy, MilkyFrog is thinking too. Move your cursor close and it bursts into laughter. When the job is done, it laughs with its head tilted back. No deadlines, no sprint meetings, just a little company while you get through the day.
 
-<img src="assets/gallery/hero-four-screen-b1946985-2500.gif" alt="Default release showing all nine actions, movement, reactions and work" width="900">
+<img src="assets/preview/hero-four-screen-132a5bf5.gif" alt="C remaster showing all nine actions, movement, reactions and work" width="900">
 
-Default release · 2.5 seconds per slide · 10 seconds per loop　|　[Compare A, B and C](#action-comparison) · [HD animation](#hd-animation)
+**[Choose and install](#installation) · [Contents](#contents) · [All nine poses ↗](assets/gallery/all-abc.png) · [简体中文](README.md)**
 
-[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) for licensable project contributions only, excluding underlying character IP.
-
-[简体中文](README.md) · [Download V2 sprite](assets/milkyfrog-v2.png) · [Choose a variant](variants/README.md) · [Installation](#installation) · [Design archive](docs/design.md) · [Changelog](CHANGELOG.md)
+C remaster · 2.5 seconds per slide · 10 seconds per loop · [Noncommercial fan work and license](#attribution--license)
 
 </div>
 
 ## Installation
+
+<div align="center">
+<img src="assets/gallery/choose-abc.gif" width="720" alt="One action per slide, comparing A, B and C in sync">
+
+**[All nine poses across three editions ↗](assets/gallery/all-abc.png)** · [Full loops](#action-comparison) · [Copy the prompt](#installation-prompt)
+
+</div>
 
 **Pick a set or mix individual actions.** Copy the prompt into a Dot with custom Pets support. Edit the first line or leave it as “Show me the comparison first”.
 
@@ -24,9 +29,11 @@ Default release · 2.5 seconds per slide · 10 seconds per loop　|　[Compare A
 |---|---|---|
 | **A · Revised original** | Earlier proportions with updated downcast and thinking poses | [A.png](assets/gallery/A.png) |
 | **B · HD edition** | Updated character artwork and movement | [B.png](assets/gallery/B.png) |
-| **C · HD alternative** | B’s artwork with proportions and movement inspired by A | [C.png](assets/gallery/C.png) |
+| **C · HD remaster (default)** | A’s original laughs, consistent footing and hand colors, and a gentle chin rub | [C.png](assets/gallery/C.png) |
 
-Choose “default release” for the opening carousel. It differs from A in rows 6 and 8. [Default PNG](assets/milkyfrog-v2.png) · [Default checksum](assets/sprite-manifest.json) · [A/B/C checksums](assets/gallery/SHA256SUMS)
+### Installation prompt
+
+For the opening carousel, use `My choice: C for both desktop and Dot` on the first line. You can also select just one surface.
 
 ```text
 My choice: Show me the comparison first
@@ -37,7 +44,7 @@ If I already chose, go straight to preparing the preview.
 
 Download from https://raw.githubusercontent.com/cxw745/milkyfrog-naiwa-codex-dot-pet/main/assets/
 Use gallery/A.png, gallery/B.png or gallery/C.png and check gallery/SHA256SUMS.
-Only for “default release”, use milkyfrog-v2.png and verify against sprite-manifest.json.
+Use C if I request the default release. Verify the file for my chosen edition.
 For a mix, start with my base and replace only the requested action rows.
 Keep the neutral cell and 16 gaze directions. Ask if unclear. Use only the transparent PNG.
 
@@ -50,19 +57,31 @@ Verify the selection. If a step is unavailable, explain what remains and give me
 
 Example first line: `My choice: B with C for the belly laugh and A for the head-back laugh, on both desktop and Dot.` Dot uses only idle and thinking, so the two laughs appear on the desktop pet.
 
+## Contents
+
+| Looking for | Jump to |
+|---|---|
+| Installation | [Compare sets](#installation) · [All poses](assets/gallery/all-abc.png) · [Copy prompt](#installation-prompt) · [Default PNG](assets/milkyfrog-v2.png) |
+| Motion | [Nine actions](#nine-desktop-pet-actions) · [Compare loops](#action-comparison) · [Measurements and mixing](#comparing-the-poses) · [Desktop and Dot](#desktop-pet-versus-dot) · [Gaze](#sixteen-gaze-directions) |
+| HD artwork | [Carousels](#hd-animation) · [11 loops and key poses](#production-loops-at-25-fps) · [Design archive](#design-archive) · [HD studies](#hd-character-studies) |
+| Alternatives | [Jump and laugh variants](#choose-your-favorite) · [Community](#one-desk-buddy-a-whole-community) · [Earlier releases](#earlier-releases) · [Changelog](CHANGELOG.md) |
+| Resources | [Build previews](#rebuild-the-previews) · [Specifications](docs/design.md) · [Checksums](assets/gallery/SHA256SUMS) · [License](#attribution--license) |
+
 ## Nine desktop pet actions
 
 <div align="center">
-<img src="assets/preview/actions-en-b1946985.gif" alt="Nine animated actions" width="820">
+<img src="assets/preview/actions-en-132a5bf5.gif" alt="Nine animated actions in C" width="820">
 </div>
 
-[View the independent nine-action animation](assets/preview/actions-en-b1946985.gif) · [Original promo GIF](assets/preview/hero.gif)
+[View the independent nine-action animation](assets/preview/actions-en-132a5bf5.gif) · [Original promo GIF](assets/preview/hero.gif)
 
 Each GIF loops the artwork at the observed macOS frame timings for that row. These are asset previews, not a recording of the application. The recommended edition shows a forward belly laugh on hover and a reclined belly laugh on completion, retaining client state names and triggers.
 
 ## Action comparison
 
-Each row plays **A · Revised original, B · HD edition, C · HD alternative** from left to right on the same clock. Row 1 shows the full 6.6-second idle cycle.
+[↑ Contents](#contents) · [Install](#installation-prompt) · [Measurements](#comparing-the-poses) · [All poses ↗](assets/gallery/all-abc.png)
+
+Each row plays **A · Revised original, B · HD edition, C · HD remaster** from left to right on the same clock. Row 1 shows the full 6.6-second idle cycle.
 
 | Desktop trigger | A · B · C |
 |---|---|
@@ -83,8 +102,8 @@ The ranges show the shortest and tallest poses in one cycle, measured in pixels 
 | Action | A | B | C | What to watch |
 |---|---:|---:|---:|---|
 | Idle | 162–163 | 167–168 | 162–163 | The head rises slightly with each breath |
-| Belly laugh | 122–136 | 137–146 | 123–135 | C bends close to the depth of A |
-| Head-back laugh | 161–165 | 167–168 | 161–162 | A has more vertical movement |
+| Belly laugh | 122–136 | 137–146 | 122–136 | A and C match in height across all five frames |
+| Head-back laugh | 161–165 | 167–168 | 161–165 | A and C match in height across all six frames |
 
 All three sheets contain 57 action frames, 16 gaze directions and one neutral cell. To use B with C’s belly laugh and A’s head-back laugh, select `BBBBCBBBA` in row order.
 
@@ -96,13 +115,15 @@ python mix.py BBBBCBBBA my-frog.png
 
 ## HD animation
 
+[↑ Contents](#contents) · [Compare editions](#installation) · [Production loops](#production-loops-at-25-fps)
+
 ### B · HD edition
 
 ![Four slides for B](assets/gallery/hero-four-screen-c28d58a5-2500.gif)
 
-### C · HD alternative
+### C · HD remaster
 
-![Four slides for C](assets/gallery/hero-four-screen-b2e02dd5-2500.gif)
+![Four slides for C](assets/preview/hero-four-screen-132a5bf5.gif)
 
 ### Production loops at 25 fps
 
@@ -123,6 +144,8 @@ These smaller previews show the HD animation artwork. The last two loops are ext
 [13 transparent stills](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/hd-assets/stills) · [Full-size GIFs](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/hd-assets/gif) · [Transparent WebP](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/hd-assets/webp) · [445 PNG frames](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/hd-assets/frames) · [C’s 57 frames and source](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/hd-assets)
 
 ## Choose your favorite
+
+[↑ Contents](#contents) · [Classic jump](#classic-jump) · [Laugh and jump](#laugh--jump) · [Burst laugh](#burst-laugh) · [Expressive laugh](#expressive-laugh)
 
 [Compare and download four additional ready-to-install V2 variants](variants/README.md). The original jump/full laugh, laugh/jump, sudden burst and independently drawn expressive laugh are retained.
 
@@ -184,6 +207,10 @@ These are community inspirations, not included releases. **This repository conta
 
 ## Desktop pet versus Dot
 
+[↑ Contents](#contents) · [Gaze](#sixteen-gaze-directions) · [Install](#installation-prompt)
+
+Verified in Codex 26.1218.51550 on macOS. The desktop pet uses nine action rows. Custom Dot avatars use only rows 1 and 8.
+
 ### ① Desktop pet (nine actions)
 
 | Row | State ID | Trigger observed on macOS desktop | Artwork | Frames | Cycle |
@@ -217,16 +244,18 @@ The desktop pet and Dot selections can be configured separately, but they share 
 <div align="center">
 <img src="assets/preview/gaze-directions.png" alt="Sixteen gaze directions" width="760">
 <br>
-<img src="assets/preview/gaze-directions-b1946985.gif" alt="Gaze cycle" width="220">
+<img src="assets/preview/gaze-directions-132a5bf5.gif" alt="Gaze cycle" width="220">
 </div>
 
 The client can return to a front-facing pose when switching to a state that does not retain the latest cursor-tracking pose, e.g. hover. This transition is client-controlled and cannot be entirely prevented by editing the sprite artwork.
 
 ## Design archive
 
+[↑ Contents](#contents) · [HD artwork](#hd-character-studies) · [Crawl](#crawling-pose-design) · [Laugh](#original-laugh-storyboard) · [Earlier releases](#earlier-releases)
+
 ### Final sprite atlas (9 actions and 16 gaze directions)
 
-<div align="center"><img src="assets/preview/final-atlas-b1946985.png" alt="Final exact V2 sprite atlas with white preview background" width="820"></div>
+<div align="center"><img src="assets/preview/final-atlas-132a5bf5.png" alt="Current C sprite atlas on white" width="820"></div>
 
 [Download original transparent PNG](assets/milkyfrog-v2.png)
 
@@ -291,6 +320,8 @@ The reference pose is option 2, in the upper right of the proportion study below
 
 ### Earlier releases
 
+[↑ Contents](#contents) · [Archived C PNG](assets/history/C-b2e02dd5.png) · [Old C carousel](assets/gallery/hero-four-screen-b2e02dd5-2500.gif) · [Old C frames and source](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/hd-assets/archive/C-b2e02dd5) · [Previous default](assets/history/default-b1946985.png)
+
 | 06 · Proportions | 08 · Before swap | 09 · Laugh and jump swapped | 10 · Two laughs |
 |---|---|---|---|
 | ![06](assets/history/rev06-unified-proportions.png) | ![08](assets/history/rev08-before-swap.png) | ![09](assets/history/rev09-laugh-jump.png) | ![10](assets/history/rev10-double-laugh.png) |
@@ -311,6 +342,8 @@ python tools/build_preview.py
 The [sprite manifest](assets/sprite-manifest.json) records the layout, row frame counts, timings, and SHA-256. The script checks sheet dimensions and occupied cells; installation still requires the official compatible Pets validator.
 
 ## Attribution & license
+
+[↑ Contents](#contents) · [Installation](#installation)
 
 An independent, unofficial, noncommercial fan project. It is not affiliated with, licensed by, or endorsed by the relevant MilkyFrog / Nailong rights holders or OpenAI. The Codex, ChatGPT and Dot names describe compatibility only.
 

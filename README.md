@@ -8,17 +8,22 @@ AI 在干活，它在托腮；鼠标靠近，它就笑；<br>
 任务搞定，它笑得往后仰。<br>
 不催进度，只陪你把今天的事情慢慢做好。
 
-<img src="assets/gallery/hero-four-screen-b1946985-2500.gif" alt="默认发布版 · 九个动作总览、移动、互动与工作" width="900">
+<img src="assets/preview/hero-four-screen-132a5bf5.gif" alt="C 高清重制 · 九个动作总览、移动、互动与工作" width="900">
 
-默认发布版 · 每屏 2.5 秒 · 一轮 10 秒　｜　[对比 A、B、C](#动作对比)　·　[高清动画](#高清动画)
+**[安装与选款](#安装)　·　[目录](#目录)　·　[九动作总图 ↗](assets/gallery/all-abc.png)　·　[English](README.en.md)**
 
-[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)（仅限本项目可授权的贡献；不包含原角色 IP 权利）
-
-[English](README.en.md) · [下载 V2 精灵图](assets/milkyfrog-v2.png) · [可选动作版本](variants/README.md) · [安装说明](#安装) · [设计档案](docs/design.md) · [版本历史](CHANGELOG.md)
+C 高清重制 · 每屏 2.5 秒 · 一轮 10 秒　｜　[非商业同人作品，许可范围](#声明与许可)
 
 </div>
 
 ## 安装
+
+<div align="center">
+<img src="assets/gallery/choose-abc.gif" width="720" alt="每屏一个动作，从左到右同步对比 A、B、C">
+
+**[一张图看完 9 种动作 × 3 款奶蛙 ↗](assets/gallery/all-abc.png)**　·　[逐个动作看完整循环](#动作对比)　·　[直接复制安装指令](#安装指令)
+
+</div>
 
 **选一套，或按动作混搭。** 复制下方指令给支持自定义 Pets 的 Dot。只改第一行即可，也可以保留“先看对比”。
 
@@ -26,9 +31,11 @@ AI 在干活，它在托腮；鼠标靠近，它就笑；<br>
 |---|---|---|
 | **A · 原定稿修订版** | 保留早期比例，更新了低头和托腮 | [A.png](assets/gallery/A.png) |
 | **B · 高清版** | 新版造型和动作 | [B.png](assets/gallery/B.png) |
-| **C · 高清候选** | 沿用 B 的造型，参考 A 的比例、发力和停顿 | [C.png](assets/gallery/C.png) |
+| **C · 高清重制（默认）** | 从 A 的原始帧重制，保留两种笑，统一脚位和手足颜色，托腮时轻揉下巴 | [C.png](assets/gallery/C.png) |
 
-想要首屏展示的版本，填“默认发布版”。它与 A 的区别在第 6、8 行。[默认 PNG](assets/milkyfrog-v2.png) · [默认版校验信息](assets/sprite-manifest.json) · [A/B/C 校验信息](assets/gallery/SHA256SUMS)
+### 安装指令
+
+想要首屏效果，第一行填 `我的选择：C，桌宠和 Dot 都启用`。只想换其中一个也可以直接写明。
 
 ```text
 我的选择：先看对比
@@ -39,7 +46,7 @@ AI 在干活，它在托腮；鼠标靠近，它就笑；<br>
 
 从 https://raw.githubusercontent.com/cxw745/milkyfrog-naiwa-codex-dot-pet/main/assets/ 下载素材。
 A、B、C 分别用 gallery/A.png、gallery/B.png、gallery/C.png，核对 gallery/SHA256SUMS。
-仅当我选“默认发布版”时用 milkyfrog-v2.png，核对 sprite-manifest.json。
+选“默认发布版”时使用 C。下载后按我选的版本核对文件。
 混搭时以我指定的版本为底，只替换指定动作的整行，保留中性格和 16 个视线方向。
 若选择不明确，请先问我。不要把 GIF 或宣传图当成安装图。
 
@@ -52,19 +59,31 @@ A、B、C 分别用 gallery/A.png、gallery/B.png、gallery/C.png，核对 galle
 
 例如，第一行写 `我的选择：以 B 为主，俯笑用 C，仰笑用 A，桌宠和 Dot 都启用`。Dot 只使用待机和托腮，两个笑的变化只在桌宠里可见。
 
+## 目录
+
+| 想看什么 | 直接前往 |
+|---|---|
+| 选款与安装 | [三款轮播](#安装) · [九动作总图](assets/gallery/all-abc.png) · [复制指令](#安装指令) · [默认 PNG](assets/milkyfrog-v2.png) |
+| 动作与触发 | [九种动作](#九种桌宠动作) · [分动作对比](#动作对比) · [比例测试与混搭](#对比测试) · [桌宠与 Dot](#桌宠和-dot-区别) · [16 种视线](#16-个视线方向) |
+| 高清素材 | [高清轮播](#高清动画) · [11 组动画与关键帧](#每秒-25-帧的制作素材) · [设计档案](#角色设计档案) · [高清设计稿](#高清设计稿) |
+| 扩展与历史 | [跳跃与笑姿变体](#挑一个你喜欢的奶蛙) · [奶氏家族](#这个工位的奶蛙和奶氏家族) · [历史归档](#历史版本) · [更新记录](CHANGELOG.md) |
+| 制作与使用 | [生成预览](#验证与再生成演示素材) · [规格](docs/design.md) · [校验值](assets/gallery/SHA256SUMS) · [许可](#声明与许可) |
+
 ## 九种桌宠动作
 
 <div align="center">
-<img src="assets/preview/actions-zh-b1946985.gif" alt="Nine animated actions" width="820">
+<img src="assets/preview/actions-zh-132a5bf5.gif" alt="C 版九种动作" width="820">
 </div>
 
-[单独查看九种动作总览动图](assets/preview/actions-zh-b1946985.gif) · [原版宣传动图](assets/preview/hero.gif)
+[单独查看九种动作总览动图](assets/preview/actions-zh-132a5bf5.gif) · [原版宣传动图](assets/preview/hero.gif)
 
 这些 GIF 按观察到的 Mac 客户端逐帧时长独立循环；它们是素材演示，而不是客户端实录。推荐版悬停俯身捧腹大笑，完成时持续仰笑；保留原有客户端触发规则，不修改客户端。
 
 ## 动作对比
 
-每一行从左到右都是 **A 原定稿修订版 · B 高清版 · C 高清候选**。同一行使用同一套播放时序。想看一整次眨眼，可以看第 1 行的 6.6 秒完整循环。
+[↑ 目录](#目录) · [安装](#安装指令) · [对比测试](#对比测试) · [总图 ↗](assets/gallery/all-abc.png)
+
+每一行从左到右都是 **A 原定稿修订版 · B 高清版 · C 高清重制**。同一行同步播放，第 1 行展示 6.6 秒的完整待机循环。
 
 | 桌宠触发 | A　·　B　·　C |
 |---|---|
@@ -85,8 +104,8 @@ A、B、C 分别用 gallery/A.png、gallery/B.png、gallery/C.png，核对 galle
 | 动作 | A | B | C | 看哪里 |
 |---|---:|---:|---:|---|
 | 待机 | 162–163 | 167–168 | 162–163 | 呼吸时头顶的起伏 |
-| 俯笑 | 122–136 | 137–146 | 123–135 | C 的弯腰幅度更接近 A |
-| 仰笑 | 161–165 | 167–168 | 161–162 | A 的起伏更明显 |
+| 俯笑 | 122–136 | 137–146 | 122–136 | A 和 C 五帧的高度逐帧一致 |
+| 仰笑 | 161–165 | 167–168 | 161–165 | A 和 C 六帧的高度逐帧一致 |
 
 三套图都包含 57 个动作帧、16 个方向和 1 个中性格。举例来说，选 B 作底，俯笑用 C，仰笑用 A，对应九行 `BBBBCBBBA`。
 
@@ -98,13 +117,15 @@ python mix.py BBBBCBBBA my-frog.png
 
 ## 高清动画
 
+[↑ 目录](#目录) · [三款轮播](#安装) · [制作素材](#每秒-25-帧的制作素材)
+
 ### B · 高清版
 
 ![B 高清版四屏轮播](assets/gallery/hero-four-screen-c28d58a5-2500.gif)
 
-### C · 高清候选
+### C · 高清重制
 
-![C 高清候选四屏轮播](assets/gallery/hero-four-screen-b2e02dd5-2500.gif)
+![C 高清重制四屏轮播](assets/preview/hero-four-screen-132a5bf5.gif)
 
 ### 每秒 25 帧的制作素材
 
@@ -125,6 +146,8 @@ python mix.py BBBBCBBBA my-frog.png
 [13 张透明原画](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/hd-assets/stills) · [原尺寸 GIF](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/hd-assets/gif) · [透明 WebP](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/hd-assets/webp) · [445 张逐帧图](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/hd-assets/frames) · [C 的 57 帧和源码](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/hd-assets)
 
 ## 挑一个你喜欢的奶蛙
+
+[↑ 目录](#目录) · [经典快乐跳](#经典快乐跳) · [见面笑，成功跳](#见面笑成功跳) · [突然笑崩](#突然笑崩) · [独立表情俯笑](#独立表情俯笑)
 
 除了默认的双大笑版本，还提供经典跳跃、见面笑成功跳、突然笑崩和独立表情俯笑四套完整备选。每一套都可单独下载安装。
 
@@ -188,6 +211,10 @@ python mix.py BBBBCBBBA my-frog.png
 
 ## 桌宠和 Dot 区别
 
+[↑ 目录](#目录) · [视线](#16-个视线方向) · [安装](#安装指令)
+
+已核对 macOS Codex 26.1218.51550 的自定义宠物映射。桌宠可触发九行，Dot 头像只使用第 1、8 行。
+
 ### ① 桌宠（九种动作）
 
 | 行 | 官方状态 | 触发（Mac 桌宠观察） | 奶蛙画面 | 帧数 | 单轮 |
@@ -221,16 +248,18 @@ python mix.py BBBBCBBBA my-frog.png
 <div align="center">
 <img src="assets/preview/gaze-directions.png" alt="V2 十六视线方向" width="760">
 <br>
-<img src="assets/preview/gaze-directions-b1946985.gif" alt="视线方向循环演示" width="220">
+<img src="assets/preview/gaze-directions-132a5bf5.gif" alt="视线方向循环演示" width="220">
 </div>
 
 客户端切换到悬停等不使用视线帧的状态时，角色可能突然回正。这属于客户端状态切换限制，并非素材可以完全消除的问题；不需要修改客户端。
 
 ## 角色设计档案
 
+[↑ 目录](#目录) · [高清设计稿](#高清设计稿) · [爬行](#低姿爬行设计) · [笑姿](#原版大笑关键姿势) · [历史版本](#历史版本)
+
 ### 最终精灵图（9动作与16个视线方向）
 
-<div align="center"><img src="assets/preview/final-atlas-b1946985.png" alt="Final exact V2 sprite atlas with white preview background" width="820"></div>
+<div align="center"><img src="assets/preview/final-atlas-132a5bf5.png" alt="当前 C 版安装图" width="820"></div>
 
 [下载原始透明PNG](assets/milkyfrog-v2.png)
 
@@ -295,6 +324,8 @@ python mix.py BBBBCBBBA my-frog.png
 
 ### 历史版本
 
+[↑ 目录](#目录) · [旧 C 安装图](assets/history/C-b2e02dd5.png) · [旧 C 轮播](assets/gallery/hero-four-screen-b2e02dd5-2500.gif) · [旧 C 逐帧素材与源码](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/hd-assets/archive/C-b2e02dd5) · [此前默认版](assets/history/default-b1946985.png)
+
 | 06 · 统一比例 | 08 · 交换前 | 09 · 笑与跳互换 | 10 · 双大笑 |
 |---|---|---|---|
 | ![06](assets/history/rev06-unified-proportions.png) | ![08](assets/history/rev08-before-swap.png) | ![09](assets/history/rev09-laugh-jump.png) | ![10](assets/history/rev10-double-laugh.png) |
@@ -315,6 +346,8 @@ python tools/build_preview.py
 [格式清单](assets/sprite-manifest.json) 记录了九行有效帧数、透明留白、视线帧布局及发布图 SHA-256。脚本会检查精灵图尺寸与帧布局；安装时仍以对应客户端的官方 Pets 验证结果为准。
 
 ## 声明与许可
+
+[↑ 目录](#目录) · [返回安装](#安装)
 
 这是独立的非官方、非商业同人素材项目，与奶蛙、奶龙及 OpenAI 等相关权利人无隶属、授权或背书关系。Codex、ChatGPT 与 Dot 名称仅用于说明兼容用途。
 

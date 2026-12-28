@@ -1,5 +1,11 @@
 # Design evolution / 版本迭代
 
+## C · 高清重制 / HD remaster
+
+默认安装图采用 C。待机仍是站立抱肚。安装区轮播每 2.5 秒切换一个动作，[总图](assets/gallery/all-abc.png)并排展示三版。[旧 C](assets/history/C-b2e02dd5.png) 和 [此前默认版](assets/history/default-b1946985.png) 仍可下载。
+
+The default C remasters A’s 57 action frames. The standing idle keeps both hands on the belly. The [overview](assets/gallery/all-abc.png) compares all three editions. The [former C](assets/history/C-b2e02dd5.png) and [previous default](assets/history/default-b1946985.png) remain available.
+
 The labels below refer to the project's artwork iterations, not official client version numbers. No client code was changed.
 
 | Revision | Design evolution |
