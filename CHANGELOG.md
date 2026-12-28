@@ -11,7 +11,10 @@ The labels below refer to the project's artwork iterations, not official client 
 | 06 | Unified standing proportions based on the waiting pose; emphasized large, planted-foot belly laughter, and registered frame placement. |
 | 07 | Improved continuous thinking, greeting, downcast failure and cheerful hovering poses; checked loop continuity. |
 | 08 | Preserved the earlier expressive belly laugh while retaining the improved loops. |
-| **09** | Swapped the hover and result artwork. Five-frame hover now laughs; six-frame result jumps, holding the final landing frame. Every other row and gaze pose is pixel-identical to revision 08. |
+| 09 | Swapped the hover and result artwork. Five-frame hover now laughs; six-frame result jumps, holding the final landing frame. Every other row and gaze pose is pixel-identical to revision 08. |
+| **10 · final** | Five-frame forward laugh and six-frame reclined laugh with planted feet; subtle head/eye tracking on side-facing body. Seven other actions are pixel-identical to rev09. Four optional complete V2 variants retained. |
+
+[Current recommended V2](assets/milkyfrog-v2.png) · [Selectable variants](variants/README.md)
 
 ## Reference assets
 
@@ -23,9 +26,9 @@ The labels below refer to the project's artwork iterations, not official client 
 
 ## Archived release checkpoints
 
-| Unified proportions (rev06) | Before the swap (rev08) | Current swap (rev09) |
+| Unified proportions (rev06) | Before the swap (rev08) | Archived swap (rev09) |
 |---|---|---|
-| [Transparent sheet](assets/history/rev06-unified-proportions.png) | [Transparent sheet](assets/history/rev08-before-swap.png) | [Transparent sheet](assets/milkyfrog-v2.png) |
+| [Transparent sheet](assets/history/rev06-unified-proportions.png) | [Transparent sheet](assets/history/rev08-before-swap.png) | [Transparent sheet](assets/history/rev09-laugh-jump.png) |
 
 ![Swap frames](assets/history/swap-frame-comparison.png)
 

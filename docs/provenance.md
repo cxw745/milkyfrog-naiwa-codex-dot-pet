@@ -4,7 +4,7 @@ Included visual files are curated project-created generated character artwork, c
 
 | File or path | Source and processing |
 |---|---|
-| `assets/milkyfrog-v2.png` | Revision 09 V2 accepted artwork, swapping two original-animation rows from revision 08. Raw RGBA with transparent padding. |
+| `assets/milkyfrog-v2.png` | Final V2: selected five-frame forward laugh, six-frame reclined laugh, and sixteen side-facing gaze directions; seven original state rows unchanged from revision 09. Raw RGBA with transparent padding. |
 | `assets/sprite-manifest.json` | Project-generated metadata, dimensions, observed timings, checksums. |
 | `assets/preview/*.gif` | Generated from current V2 sprite using this repository's preview script. |
 | `assets/preview/gaze-directions.png`, `character-views.png` | Project-generated contact sheets of exact current cells; no new visual source. |
@@ -16,6 +16,7 @@ Included visual files are curated project-created generated character artwork, c
 | `assets/history/rev06-unified-proportions.png` | Project's earlier validated V2 sheet. |
 | `assets/history/rev08-before-swap.png` | Project's V2 sheet immediately before swapping hover and result artwork. |
 | `assets/history/swap-frame-comparison.png` | Project-generated revision 09 frame strip with timing labels. |
+| `variants/` | Four curated complete V2 alternative compilations of project-created artwork; GIF previews and manifest. No downloaded source images. |
 | `tools/build_preview.py` | New standalone preview generator for this repository. |
 | `README*.md`, `docs/`, `CHANGELOG.md`, `preview/` | New project documentation and static gallery; not official client code. |
 

@@ -7,14 +7,14 @@
 **奶家人，来领你工位上的奶蛙！**  
 
 AI 在干活，它在托腮；鼠标靠近，它就笑；  
-任务搞定，它先替你开心地蹦一下。  
+任务搞定，它笑得往后仰。<br>
 不催进度，只陪你把今天的事情慢慢做好。
 
 非官方、非商业的奶蛙同人桌宠素材，为支持自定义 Pets 的 Codex / ChatGPT Work 与 Dot 设计。
 
 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)（仅限本项目可授权的贡献；不包含原角色 IP 权利）
 
-[English](README.en.md) · [下载 V2 精灵图](assets/milkyfrog-v2.png) · [安装说明](#安装) · [设计档案](docs/design.md) · [版本历史](CHANGELOG.md)
+[English](README.en.md) · [下载 V2 精灵图](assets/milkyfrog-v2.png) · [可选动作版本](variants/README.md) · [安装说明](#安装) · [设计档案](docs/design.md) · [版本历史](CHANGELOG.md)
 
 </div>
 
@@ -34,11 +34,17 @@ AI 在干活，它在托腮；鼠标靠近，它就笑；
 <tr>
 <td align="center"><img src="assets/preview/waiting.gif" width="170" alt="等待回复"><br><b>07 · 等待回复</b></td>
 <td align="center"><img src="assets/preview/running.gif" width="170" alt="托腮思考"><br><b>08 · 托腮思考</b></td>
-<td align="center"><img src="assets/preview/review.gif" width="170" alt="完成跳跃"><br><b>09 · 完成跳跃</b></td>
+<td align="center"><img src="assets/preview/review.gif" width="170" alt="完成仰笑"><br><b>09 · 完成仰笑</b></td>
 </tr>
 </table>
 
-这些 GIF 按观察到的 Mac 客户端逐帧时长独立循环；它们是素材演示，而不是客户端实录。新版将悬停与完成状态的原画互换，保留原有客户端触发规则，不需要修改客户端。
+这些 GIF 按观察到的 Mac 客户端逐帧时长独立循环；它们是素材演示，而不是客户端实录。推荐版悬停俯身捧腹大笑，完成时持续仰笑；保留原有客户端触发规则，不修改客户端。
+
+## 挑一个你喜欢的奶蛙
+
+除了默认的双大笑版本，还提供经典跳跃、见面笑成功跳、突然笑崩和独立表情俯笑四套完整备选。每一套都可单独下载安装。
+
+[四种备选的动态对比与下载](variants/README.md) · [本地可交互预览](preview/index.html)
 
 ## 这个工位的奶蛙，和奶氏家族
 
@@ -66,7 +72,7 @@ AI 在干活，它在托腮；鼠标靠近，它就笑；
 这是 V2 精灵图：1536×2288，8列×11行，每格192×208。
 核对仓库 assets/sprite-manifest.json，检查9个动作行、16个视线方向和透明留白；
 按当前官方 Pets 工具的验证、上传和创建/更新流程进行。
-悬停行故意放大笑、完成/未读结果行故意放跳跃，不要擅自交换回来。
+悬停行是连续俯身捧腹大笑、完成/未读结果行是仰身笑，请保留所选版本的动作。
 先展示预览，告诉我将新建还是更新哪个已有宠物，
 经我同意再保存，并让我选择启用在桌宠、Dot 头像，或两者都启用。
 不要修改客户端，不要覆盖其它宠物。
@@ -87,7 +93,7 @@ AI 在干活，它在托腮；鼠标靠近，它就笑；
 | 6 | `failed` | 任务失败提示 | 低头沮丧 | 8 | 1.22s |
 | 7 | `waiting` | 等待输入 | 等待回复 | 6 | 1.01s |
 | 8 | `running` | 执行任务 | 持续托腮思考 | 6 | 0.82s |
-| 9 | `review` | 成功提示 / 未读结果 | **开心跳跃** | 6 | 1.03s |
+| 9 | `review` | 成功提示 / 未读结果 | **仰身大笑** | 6 | 1.03s |
 
 在已观察到的 Mac 版本中，Dot 自定义宠物头像只映射 `idle` 和 `running` 两个动画状态；桌宠可映射九种。两处的宠物选择可以分别设置，但若使用同一自定义宠物资产，就会共享同一张精灵图。Android、iOS、网页以及未来版本的具体行为未验证。
 

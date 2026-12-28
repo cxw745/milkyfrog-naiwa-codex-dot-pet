@@ -18,11 +18,11 @@ SPEC=[
  ('running-right','Crawl right',[120]*7+[220]),
  ('running-left','Crawl left',[120]*7+[220]),
  ('waving','Wave',[140]*3+[280]),
- ('jumping','Hover: laugh',[140]*4+[280]),
+ ('jumping','Hover: forward laugh',[140]*4+[280]),
  ('failed','Failed',[140]*7+[240]),
  ('waiting','Waiting',[150]*5+[260]),
  ('running','Working: thinking',[120]*5+[220]),
- ('review','Result: jump',[150]*5+[280]),
+ ('review','Result: reclined laugh',[150]*5+[280]),
 ]
 BG='#f6f2e9'; INK='#35312e'; MUTED='#8d8274'; ACCENT='#e4ab38'
 def font(n):
@@ -48,7 +48,7 @@ for i in range(16):
  gaze.paste(im,(x,y),im);d.text((x+88,y+187),f'{i*22.5:g}°',font=font(16),fill=INK,anchor='mt')
 gaze.save(DEST/'gaze-directions.png',optimize=True)
 gif([placed(cell(9+i//8,i%8)) for i in range(16)],DEST/'gaze-directions.gif',[180]*16)
-# Sequence actual action frames: friendly wave, belly laugh, jump then thinking.
+# Sequence actual state frames: wave, forward laugh, reclined laugh, thinking.
 # Hero remains art-first; captured client states are illustrative, not live app recording.
 hero=[]; durations=[]
 for r in (3,4,8,7):

@@ -6,13 +6,13 @@
 
 **Nai family, meet your new desk buddy!**
 
-When the AI is busy, MilkyFrog is thinking too. Move your cursor close and it bursts into laughter. When the job is done, it celebrates with a happy jump. No deadlines, no sprint meetings, just a little company while you get through the day.
+When the AI is busy, MilkyFrog is thinking too. Move your cursor close and it bursts into laughter. When the job is done, it laughs with its head tilted back. No deadlines, no sprint meetings, just a little company while you get through the day.
 
 An unofficial, noncommercial fan-made transparent sprite sheet for supported Codex / ChatGPT Work and Dot clients.
 
 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) for licensable project contributions only, excluding underlying character IP.
 
-[简体中文](README.md) · [Download V2 sprite](assets/milkyfrog-v2.png) · [Installation](#installation) · [Design archive](docs/design.md) · [Changelog](CHANGELOG.md)
+[简体中文](README.md) · [Download V2 sprite](assets/milkyfrog-v2.png) · [Choose a variant](variants/README.md) · [Installation](#installation) · [Design archive](docs/design.md) · [Changelog](CHANGELOG.md)
 
 </div>
 
@@ -32,11 +32,15 @@ An unofficial, noncommercial fan-made transparent sprite sheet for supported Cod
 <tr>
 <td align="center"><img src="assets/preview/waiting.gif" width="170" alt="Waiting"><br><b>07 · Waiting</b></td>
 <td align="center"><img src="assets/preview/running.gif" width="170" alt="Thinking"><br><b>08 · Working: thinking</b></td>
-<td align="center"><img src="assets/preview/review.gif" width="170" alt="Completed jump"><br><b>09 · Result: jump</b></td>
+<td align="center"><img src="assets/preview/review.gif" width="170" alt="Reclined laugh"><br><b>09 · Result: reclined laugh</b></td>
 </tr>
 </table>
 
-Each GIF loops the artwork at the observed macOS frame timings for that row. These are asset previews, not a recording of the application. This edition deliberately swaps the artwork for the hover and result rows while retaining their original client state names and triggers.
+Each GIF loops the artwork at the observed macOS frame timings for that row. These are asset previews, not a recording of the application. The recommended edition shows a forward belly laugh on hover and a reclined belly laugh on completion, retaining client state names and triggers.
+
+## Choose your favorite
+
+[Compare and download four additional ready-to-install V2 variants](variants/README.md). The original jump/full laugh, laugh/jump, sudden burst and independently drawn expressive laugh are retained.
 
 ## One desk buddy, a whole community
 
@@ -65,7 +69,7 @@ https://raw.githubusercontent.com/cxw745/milkyfrog-naiwa-codex-dot-pet/main/asse
 It is a V2 sheet, 1536×2288 pixels, 8 columns by 11 rows, 192×208 cells.
 Check assets/sprite-manifest.json, the nine state rows, sixteen gaze frames, and transparent padding.
 Use the current official Pets validation and creation/update workflow.
-The hover row intentionally shows laughter and the result row intentionally shows jumping; keep them as supplied.
+The hover row shows a forward belly laugh and the result row shows a reclined belly laugh; keep the selected variant as supplied.
 Show me a preview and tell me whether this would create a pet or update an existing one.
 Wait for my approval before saving. Ask whether I want the Work pet, Dot avatar, or both activated.
 Do not modify the client or replace any unrelated pet.
@@ -86,7 +90,7 @@ You can also download the PNG and supply it to the official custom-pet workflow 
 | 6 | `failed` | Failure notification | Downcast | 8 | 1.22s |
 | 7 | `waiting` | Input needed | Waiting | 6 | 1.01s |
 | 8 | `running` | Working | Sustained thinking | 6 | 0.82s |
-| 9 | `review` | Success notification / unread result | **Happy jump** | 6 | 1.03s |
+| 9 | `review` | Success notification / unread result | **Reclined belly laugh** | 6 | 1.03s |
 
 The macOS custom Dot avatar was observed to use only the `idle` and `running` states. Its selected pet can differ from the desktop pet; selecting the same asset on both surfaces shares the sprite sheet. Android, iOS, web, and future client behavior have not been verified.
 

@@ -14,7 +14,7 @@
 | Material | Pale yellow and warm cream, softly shaded, rounded 3D-like look |
 | Expressions | Quiet anticipation, focused thinking, downcast failure, exaggerated laughter |
 | Consistency | Keep one character across the states; legs and feet planted except where motion calls for lift |
-| Motion | Crawling is low and lateral; thinking holds the chin rather than repeating a hand lift; laughter arches back then folds forward |
+| Motion | Crawling is low and lateral; thinking holds the chin rather than repeating a hand lift; recommended hover laughter folds forward without straightening; result laughter arches back with subtle breathing |
 
 ![Body proportion options](../assets/design/body-proportion-study.png)
 *Earlier generated comparison: selected body-proportion option 2.*
@@ -34,7 +34,7 @@
 - Neutral look frame: row 1 / column 7 (one-based), outside idle animation's six frames
 - Rows 10–11: 16 gaze poses at 22.5° intervals; these describe directional look poses rather than full-body orthographic angles.
 - Remaining unused cells are transparent.
-- Current release stores the five-frame hover state using source laughter frames 1,2,4,5,6, and the six-frame result state using the five jump frames plus a hold of the landing frame. The other rows and gaze cells are unchanged from revision 08.
+- Current release stores five forward-laugh frames during hover and six reclined-laugh frames at result. Both sequences preserve planted feet; the original seven action rows are unchanged from revision 09. Sixteen gaze frames retain the side-facing body and move only the head and eyes. Earlier jump and laugh combinations are preserved as selectable variants.
 
 [Exact metadata and SHA-256](../assets/sprite-manifest.json)
 
@@ -55,4 +55,4 @@ Desktop timings are observed values for the current tested Mac version, not univ
 
 ![Swap frame comparison](../assets/history/swap-frame-comparison.png)
 
-The user-preferred release swaps the visual content of the hover and result rows; built-in state names and accepted cell counts stay the same. No official client files are modified.
+Revision 09 swapped the hover and result artwork. It is archived. The current release replaces those two rows with separately animated forward and reclined laughter and uses the approved side-facing gaze set. Built-in state names/accepted cell counts are unchanged. No official client files are modified.

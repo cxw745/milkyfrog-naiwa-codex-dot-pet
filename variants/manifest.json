@@ -1,0 +1,46 @@
+[
+  {
+    "id": "classic-jump",
+    "zh": "经典快乐跳",
+    "en": "Classic jump",
+    "description_zh": "悬停跳跃、完成前俯后仰大笑",
+    "description_en": "Hover jump; result front/back laugh",
+    "file": "classic-jump.png",
+    "sha256": "1e4f19fe05a8dd8d0b260ff24c228d354c70a9e2e7bb18b01397795ad08ccc54",
+    "hover_preview": "previews/classic-jump-hover.gif",
+    "result_preview": "previews/classic-jump-result.gif"
+  },
+  {
+    "id": "laugh-jump",
+    "zh": "见面笑，成功跳",
+    "en": "Laugh & jump",
+    "description_zh": "悬停原版前俯后仰笑、完成开心跳跃",
+    "description_en": "Hover full laugh; result happy jump",
+    "file": "laugh-jump.png",
+    "sha256": "20e9a24ae7269c2c48662414b115beb5fa16f289a3c123d44fa20a4a24e757ed",
+    "hover_preview": "previews/laugh-jump-hover.gif",
+    "result_preview": "previews/laugh-jump-result.gif"
+  },
+  {
+    "id": "burst-laugh",
+    "zh": "突然笑崩",
+    "en": "Burst laugh",
+    "description_zh": "悬停由站立突然弯腰大笑、完成仰笑",
+    "description_en": "Hover burst from standing; result reclined laugh",
+    "file": "burst-laugh.png",
+    "sha256": "51c51aa089f50d199ec4716dfd1dac19e6c0954b577268e5a9370fe39417ad59",
+    "hover_preview": "previews/burst-laugh-hover.gif",
+    "result_preview": "previews/burst-laugh-result.gif"
+  },
+  {
+    "id": "expressive-laugh",
+    "zh": "独立表情俯笑",
+    "en": "Expressive laugh",
+    "description_zh": "悬停五张独立绘制的笑姿、完成仰笑",
+    "description_en": "Hover individually drawn laugh poses; result reclined laugh",
+    "file": "expressive-laugh.png",
+    "sha256": "b8ec229dbaa7b1309e7efaeda3bd1ab79c4e37f4ec451bee757a31cd399c749a",
+    "hover_preview": "previews/expressive-laugh-hover.gif",
+    "result_preview": "previews/expressive-laugh-result.gif"
+  }
+]

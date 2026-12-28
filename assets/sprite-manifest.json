@@ -11,7 +11,7 @@
     "column": 7
   },
   "gaze_directions": 16,
-  "sha256": "e356644ec181e8e5dcb8c1acd425e8963b6061168222498ceba39ed43234bf1c",
+  "sha256": "328f7cf7b230cc657dc856dbdb4ed4113aa1f78d341e43cd388eb35db3ea06e7",
   "states": [
     {
       "id": "idle",
@@ -73,7 +73,7 @@
     },
     {
       "id": "jumping",
-      "artwork": "Hover: laugh",
+      "artwork": "Hover: forward laugh",
       "row": 5,
       "frames": 5,
       "frame_durations_ms_observed_mac": [
@@ -130,7 +130,7 @@
     },
     {
       "id": "review",
-      "artwork": "Result: jump",
+      "artwork": "Result: reclined laugh",
       "row": 9,
       "frames": 6,
       "frame_durations_ms_observed_mac": [
