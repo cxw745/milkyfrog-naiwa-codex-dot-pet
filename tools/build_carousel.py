@@ -76,8 +76,8 @@ def detail(page,t):
   d.line((x+34,773,x+346,773),fill=LINE,width=1)
   draw(d,tr+' / '+te,x+190,800,24,INK,'mt')
  return im
-# Timing: overview and first group include one full idle loop, other groups 4.8 s.
-DURATIONS=[6600,6600,4800,4800]
+# Four equally timed screens: 4 seconds each, as requested.
+DURATIONS=[4000,4000,4000,4000]
 STEP=120
 # Single shared palette keeps white background and prevents color flashing across slides.
 samples=[overview(0),detail(1,0),detail(2,280),detail(3,400)]

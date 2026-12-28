@@ -2,7 +2,7 @@
 
 # MilkyFrog 奶蛙 · Codex Dot & Pet
 
-<img src="assets/preview/hero-four-screen.gif" alt="MilkyFrog four-screen bilingual animation carousel" width="900">
+<img src="assets/preview/hero-four-screen-b1946985.gif" alt="MilkyFrog four-screen bilingual animation carousel" width="900">
 
 **Nai family, meet your new desk buddy!**
 
@@ -44,13 +44,59 @@ You can also download the PNG and supply it to the official custom-pet workflow 
 
 ## Nine desktop pet actions
 
-[View the independent nine-action animation](assets/preview/actions-en.gif) · [Original promo GIF](assets/preview/hero.gif)
+<div align="center">
+<img src="assets/preview/actions-en-b1946985.gif" alt="Nine animated actions" width="820">
+</div>
+
+[View the independent nine-action animation](assets/preview/actions-en-b1946985.gif) · [Original promo GIF](assets/preview/hero.gif)
 
 Each GIF loops the artwork at the observed macOS frame timings for that row. These are asset previews, not a recording of the application. The recommended edition shows a forward belly laugh on hover and a reclined belly laugh on completion, retaining client state names and triggers.
 
 ## Choose your favorite
 
 [Compare and download four additional ready-to-install V2 variants](variants/README.md). The original jump/full laugh, laugh/jump, sudden burst and independently drawn expressive laugh are retained.
+
+### Classic jump
+
+Hover jump; result front/back laugh
+
+<div align="center">
+<img src="variants/previews/classic-jump-hover.gif" width="190" alt="Hover"> <img src="variants/previews/classic-jump-result.gif" width="190" alt="Result">
+</div>
+
+[Download full sprite sheet](variants/classic-jump.png)
+
+### Laugh & jump
+
+Hover full laugh; result happy jump
+
+<div align="center">
+<img src="variants/previews/laugh-jump-hover.gif" width="190" alt="Hover"> <img src="variants/previews/laugh-jump-result.gif" width="190" alt="Result">
+</div>
+
+[Download full sprite sheet](variants/laugh-jump.png)
+
+### Burst laugh
+
+Hover burst from standing; result reclined laugh
+
+<div align="center">
+<img src="variants/previews/burst-laugh-hover.gif" width="190" alt="Hover"> <img src="variants/previews/burst-laugh-result.gif" width="190" alt="Result">
+</div>
+
+[Download full sprite sheet](variants/burst-laugh.png)
+
+### Expressive laugh
+
+Hover individually drawn laugh poses; result reclined laugh
+
+<div align="center">
+<img src="variants/previews/expressive-laugh-hover.gif" width="190" alt="Hover"> <img src="variants/previews/expressive-laugh-result.gif" width="190" alt="Result">
+</div>
+
+[Download full sprite sheet](variants/expressive-laugh.png)
+
+
 
 ## One desk buddy, a whole community
 
@@ -59,6 +105,10 @@ Fans of MilkyFrog, sometimes called 奶家人 (the Nai family), have created lit
 - [Naiwa Hub: Little Naiwa and related characters](https://naiwahub.com/zh/series/little-naiwa)
 - [MilkyFrog website: family and community](https://milkyfrog.com/)
 - [Phoenix-hosted article on fan-made variants](https://biz.ifeng.com/c/8y84B2gXF7C)
+
+<div align="center">
+<img src="assets/preview/community-inspirations.png" width="820" alt="Nai family community inspirations">
+</div>
 
 These are community inspirations, not included releases. **This repository contains only the MilkyFrog sprite shown here**, not the other characters, zodiac variants, or any artwork downloaded from these sources. Any additional designs would depend on creative interest and appropriate rights.
 
@@ -93,12 +143,20 @@ The desktop pet and Dot selections can be configured separately, but they share 
 <div align="center">
 <img src="assets/preview/gaze-directions.png" alt="Sixteen gaze directions" width="760">
 <br>
-<img src="assets/preview/gaze-directions.gif" alt="Gaze cycle" width="220">
+<img src="assets/preview/gaze-directions-b1946985.gif" alt="Gaze cycle" width="220">
 </div>
 
 The client can return to a front-facing pose when switching to a state that does not retain the latest cursor-tracking pose, e.g. hover. This transition is client-controlled and cannot be entirely prevented by editing the sprite artwork.
 
 ## Design archive
+
+### Final sprite atlas (9 actions and 16 gaze directions)
+
+<div align="center"><img src="assets/preview/final-atlas-b1946985.png" alt="Final exact V2 sprite atlas with white preview background" width="820"></div>
+
+[Download original transparent PNG](assets/milkyfrog-v2.png)
+
+
 
 <div align="center">
 <img src="assets/preview/character-views.png" alt="Front/side pose and proportion references" width="720">
@@ -111,6 +169,42 @@ The client can return to a front-facing pose when switching to a state that does
 - [Extended laugh concept](assets/design/long-laugh-concept.gif)
 - [Design notes and specifications](docs/design.md)
 - [Revision history](CHANGELOG.md)
+
+### Body proportion study · option 2 selected
+
+<div align="center"><img src="assets/design/body-proportion-study.png" alt="Body proportion study · option 2 selected" width="760"></div>
+
+[View original asset](assets/design/body-proportion-study.png)
+
+### Crawling pose design
+
+<div align="center"><img src="assets/design/crawl-side-study.png" alt="Crawling pose design" width="760"></div>
+
+[View original asset](assets/design/crawl-side-study.png)
+
+### Original laugh storyboard
+
+<div align="center"><img src="assets/design/laugh-storyboard.png" alt="Original laugh storyboard" width="760"></div>
+
+[View original asset](assets/design/laugh-storyboard.png)
+
+### Earlier review pose alternatives
+
+<div align="center"><img src="assets/design/review-pose-options.png" alt="Earlier review pose alternatives" width="760"></div>
+
+[View original asset](assets/design/review-pose-options.png)
+
+### Full forward/backward laugh (historic concept)
+
+<div align="center"><img src="assets/design/long-laugh-concept.gif" alt="Full forward/backward laugh (historic concept)" width="760"></div>
+
+[View original asset](assets/design/long-laugh-concept.gif)
+
+### Earlier hover/result swap comparison
+
+<div align="center"><img src="assets/history/swap-frame-comparison.png" alt="Earlier hover/result swap comparison" width="760"></div>
+
+[View original asset](assets/history/swap-frame-comparison.png)
 
 These are 2D sprite assets and generated visual studies with a rounded 3D-rendered appearance, not editable 3D meshes. A rear orthographic view was not present in the project materials; gaze directions are not a body turnaround.
 
