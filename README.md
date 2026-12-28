@@ -2,7 +2,7 @@
 
 # MilkyFrog 奶蛙 · Codex Dot & Pet
 
-<img src="assets/preview/hero-carousel-zh.gif" alt="MilkyFrog character animation" width="820">
+<img src="assets/preview/hero-four-screen.gif" alt="MilkyFrog four-screen bilingual animation carousel" width="900">
 
 **奶家人，来领你工位上的奶蛙！**
 
@@ -45,9 +45,7 @@ AI 在干活，它在托腮；鼠标靠近，它就笑；<br>
 
 ## 九种桌宠动作
 
-<div align="center">
-<img src="assets/preview/actions-zh.gif" alt="9 animated desktop pet actions" width="820">
-</div>
+[单独查看九种动作总览动图](assets/preview/actions-zh.gif) · [原版宣传动图](assets/preview/hero.gif)
 
 这些 GIF 按观察到的 Mac 客户端逐帧时长独立循环；它们是素材演示，而不是客户端实录。推荐版悬停俯身捧腹大笑，完成时持续仰笑；保留原有客户端触发规则，不修改客户端。
 

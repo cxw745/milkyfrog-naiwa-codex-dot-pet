@@ -2,7 +2,7 @@
 
 # MilkyFrog 奶蛙 · Codex Dot & Pet
 
-<img src="assets/preview/hero-carousel-en.gif" alt="MilkyFrog character animation" width="820">
+<img src="assets/preview/hero-four-screen.gif" alt="MilkyFrog four-screen bilingual animation carousel" width="900">
 
 **Nai family, meet your new desk buddy!**
 
@@ -44,9 +44,7 @@ You can also download the PNG and supply it to the official custom-pet workflow 
 
 ## Nine desktop pet actions
 
-<div align="center">
-<img src="assets/preview/actions-en.gif" alt="9 animated desktop pet actions" width="820">
-</div>
+[View the independent nine-action animation](assets/preview/actions-en.gif) · [Original promo GIF](assets/preview/hero.gif)
 
 Each GIF loops the artwork at the observed macOS frame timings for that row. These are asset previews, not a recording of the application. The recommended edition shows a forward belly laugh on hover and a reclined belly laugh on completion, retaining client state names and triggers.
 
