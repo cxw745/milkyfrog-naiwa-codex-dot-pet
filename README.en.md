@@ -42,6 +42,7 @@ Use **192 × 208** RGBA PNGs starting at `01.png`. Choose a [state and frame cou
 | Pick a gesture | [Nine defaults](#nine-desktop-pet-actions) · [Move library](#move-library) · [Swap one move](#swap-one-move) · [Both laughs](#two-laughs) |
 | See the triggers | [Desktop pet](#desktop-pet) · [Dot](#dot) · [Sixteen gaze directions](#sixteen-gaze-directions) |
 | Edit a clip | [25 fps](#hd-animation) · [Individual frames](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/hd-assets/C-25fps) · [Design and source](#design-and-source) |
+| Find references | [NaiWa-Verse](#naiwa-verse) · [Search the atlas](https://naiwa-verse.pages.dev/atlas.html) · [Trace a source](https://naiwa-verse.pages.dev/collect.html) |
 | Find an older version | [Four idle options](ARCHIVE.en.md#four-color-matched-options) · [Variants](ARCHIVE.en.md#choose-your-favorite) · [Archive](#archive) |
 
 ## Nine desktop pet actions
@@ -112,6 +113,8 @@ This 25 fps grid loops every 4.48 seconds. Every move completes at least one cyc
 | Working | [Chin rub](assets/preview/running.gif) | `running` | 6 | 0.82 s |
 | Result ready | [Head-back laugh](assets/preview/review.gif) | `review` | 6 | 1.03 s |
 
+**Why is MilkyFrog rubbing its belly while a task is running?** The times above cover one cycle. On Mac the desktop pet may play a few chin rubs and return to idle while work continues. Check the conversation for task status.
+
 ## Dot
 
 | Idle or starting a chat | Searching, generating or thinking |
@@ -146,6 +149,12 @@ C keeps the standing pose steady and uses small changes in the eyes and face to 
 | ![Body](assets/design/body-proportion-study.png) | ![Crawl](assets/design/crawl-side-study.png) | ![Laughter](assets/design/laugh-storyboard.png) |
 
 [Design notes](docs/design.md) · [Provenance](docs/provenance.md) · [Rebuild previews](docs/showcase.md) · [Swap tool](tools/equip.py) · [HD animation source](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/hd-assets/C-25fps/tools)
+
+### NaiWa-Verse
+
+Looking for an expression, a pose or a family story? [NaiWa-Verse](https://github.com/Nailong-Studio/NaiWa-Verse) is a public archive curated by fans. Press `⌘K` or `Ctrl+K` on the site to search, then save the entry number to find it again.
+
+[Browse the atlas](https://naiwa-verse.pages.dev/atlas.html) · [Meet the family](https://naiwa-verse.pages.dev/family.html) · [Video and GIF links](https://naiwa-verse.pages.dev/links.html) · [Sources and licenses](docs/provenance.md#naiwa-verse)
 
 ## Archive
 

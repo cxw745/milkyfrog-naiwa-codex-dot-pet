@@ -42,6 +42,7 @@ https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet
 | 选动作 | [默认九动作](#九种桌宠动作) · [可选动作库](#可选动作库) · [只换一个动作](#只换一个动作) · [两种笑](#俯笑和仰笑) |
 | 看触发效果 | [桌宠](#桌宠) · [Dot](#dot) · [16 个视线方向](#16-个视线方向) |
 | 做动图和视频 | [25 fps 演示](#高清动画) · [逐帧素材](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/hd-assets/C-25fps) · [设计和源码](#设计和源码) |
+| 找奶蛙资料 | [奶蛙宇宙](#奶蛙宇宙) · [搜素材](https://naiwa-verse.pages.dev/atlas.html) · [查出处](https://naiwa-verse.pages.dev/collect.html) |
 | 找旧版 | [四种待机](ARCHIVE.zh.md#统一配色与四种待机) · [动作变体](ARCHIVE.zh.md#挑一个你喜欢的奶蛙) · [历史归档](#历史归档) |
 
 ## 九种桌宠动作
@@ -112,6 +113,8 @@ https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet
 | 执行任务 | [托腮思考](assets/preview/running.gif) | `running` | 6 | 0.82 秒 |
 | 结果就绪 | [仰头大笑](assets/preview/review.gif) | `review` | 6 | 1.03 秒 |
 
+**工作时怎么又抱肚子了？** 表里写的是每个动作播一轮的时间。Mac 桌宠有时只托腮几轮就回到待机，此时任务可能仍在进行。看任务是否结束，请以对话里的状态为准。
+
 ## Dot
 
 | 空闲，等你开工 | 搜索、生成、思考 |
@@ -146,6 +149,12 @@ C 版站姿保持稳定，主要靠眼睛和脸部的小幅变化跟随鼠标。
 | ![体型](assets/design/body-proportion-study.png) | ![爬行](assets/design/crawl-side-study.png) | ![大笑](assets/design/laugh-storyboard.png) |
 
 [设计规范](docs/design.md) · [素材来源](docs/provenance.md) · [预览制作](docs/showcase.md) · [打包及换动作](tools/equip.py) · [高清动画源码](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/hd-assets/C-25fps/tools)
+
+### 奶蛙宇宙
+
+找表情、动作参考或奶家人的故事，可以逛逛 [NaiWa-Verse 奶蛙宇宙](https://github.com/Nailong-Studio/NaiWa-Verse)。这是同好整理的公开档案馆。按 `⌘K` 或 `Ctrl+K` 搜关键词，记下喜欢的条目编号，下次就能直接找回来。
+
+[星图搜图](https://naiwa-verse.pages.dev/atlas.html) · [奶家人](https://naiwa-verse.pages.dev/family.html) · [视频和动图线索](https://naiwa-verse.pages.dev/links.html) · [核对来源与许可](docs/provenance.md#naiwa-verse)
 
 ## 历史归档
 
