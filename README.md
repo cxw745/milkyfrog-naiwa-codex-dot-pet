@@ -16,6 +16,7 @@ Use [C.png](choices/C.png) for the desktop pet and [C-25fps](C-25fps/) for clips
 | 调整动作 / Edit a move | [关键帧 / Key poses](C-25fps/keys/) · [补帧和导出 / Build tools](C-25fps/tools/) |
 | 选待机与笑法 / Mix gestures | [四种待机 / Four idles](idle/) · [A / B / C](choices/) |
 | 找原画和旧版 / Find earlier art | [早期 13 张原画、关键姿势和动画 / Earlier artwork and loops](ARCHIVE.md) · [旧版 C / C archive](archive/) |
+| 查外部资料 / Find references | [奶蛙宇宙 / NaiWa-Verse](https://github.com/Nailong-Studio/NaiWa-Verse) · [星图 / Atlas](https://naiwa-verse.pages.dev/atlas.html) · [单项许可 / Item licenses](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/blob/main/docs/provenance.md#naiwa-verse) |
 
 ## 动作怎么换 / Swap one action
 
