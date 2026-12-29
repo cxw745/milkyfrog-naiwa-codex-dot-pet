@@ -8,9 +8,9 @@
 
 The rightmost option is the default C. Both hands start downward, tracing one small circle in 6.6 seconds.
 
-每个 PNG 都可以单独安装。这四套以 C 为基础，统一各动作的身体颜色，调整俯笑时小腿与脚踝的衔接。四套之间只改待机行的第 2 到第 5 格，其他动作和视线共用同一套素材。
+每个 PNG 都可以单独安装。默认向外版的闭眼时刻提前 0.66 秒，双手轨迹不变。四款只在待机行有区别，其他动作和视线共用同一套素材。[上一版 C](../archive/C-638569fb/C.png)
 
-Each PNG is a complete V2 sheet based on C with consistent body colors and a smoother calf-to-ankle transition during the forward laugh. Only idle cells 2–5 vary between these four sheets.
+Each PNG is a complete V2 sheet. The default outward edition closes its eyes 0.66 seconds earlier with unchanged hand motion. Only the idle row differs across the four editions. [Previous C](../archive/C-638569fb/C.png)
 
 [安装指令 / Install](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet#安装指令) · [SHA-256](SHA256SUMS) · [75 张透明帧 / 75 transparent frames](frames/) · [许可 / License](../LICENSE-ASSETS.md)
 

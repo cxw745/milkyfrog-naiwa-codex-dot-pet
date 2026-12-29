@@ -6,7 +6,7 @@
 
 ![三版对比 / Compare editions](choose-abc.gif)
 
-[九种动作总图 / All poses](all-abc.png) · [上一版 C / Previous C](../archive/C-132a5bf5/) · [早期 C / Early C](../archive/C-b2e02dd5/)
+[九种动作总图 / All poses](all-abc.png) · [上一版 C / Previous C](../archive/C-638569fb/) · [抱肚 C / Resting C](../archive/C-132a5bf5/) · [早期 C / Early C](../archive/C-b2e02dd5/)
 [选择与安装 / Choose and install](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/main#安装) · [连续对比 / All comparisons](compare.gif)
 
 每个动作独立选择，三列使用相同的 Mac 播放时序。C 使用统一配色与向外小圈待机。每屏 2.5 秒，完整待机请看第 1 行。

@@ -1,6 +1,6 @@
 # 奶蛙高清素材库 · MilkyFrog HD
 
-**[下载默认 C · 向外小圈 / Download C · Outward](choices/C.png)**　·　[安装 / Install](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet#安装指令)　·　[上一版 C / Previous C](archive/C-132a5bf5/)
+**[下载默认 C · 向外小圈 / Download C · Outward](choices/C.png)**　·　[安装 / Install](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet#安装指令)　·　[上一版 C / Previous C](archive/C-638569fb/)
 
 ## 四种待机 · Four idle options
 

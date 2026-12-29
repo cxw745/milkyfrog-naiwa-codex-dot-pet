@@ -100,6 +100,23 @@ Frame blink(const Frame& open,const Frame& closed,float amount) {
     return result;
 }
 
+// 只将向外版的眼睑提前一格，手掌、身体和透明轮廓沿用原帧。
+void advanceBlink(Frame& frame,const Frame& eyes) {
+    for (int y=165;y<234;++y) {
+        for (int x=280;x<411;++x) {
+            float edge=ease(165,179,y)*ease(234,224,y);
+            float mask=ease(316,309,x)+ease(335,347,x)*ease(411,397,x);
+            int k=y*width+x;
+            Color p=rgba(frame[k]);
+            Color eye=rgba(eyes[k]);
+            float weight=edge*mask*ease(20,240,eye.w);
+            Color mixed=p+(eye-p)*weight;
+            mixed.w=p.w;
+            frame[k]=__builtin_convertvector(mixed+.5f,Pixel);
+        }
+    }
+}
+
 int main() {
     vector<Frame> idle(6,Frame(width*height));
     ifstream input("1.rgba",ios::binary);
@@ -117,6 +134,7 @@ int main() {
         for (int i=0;i<6;i++) {
             auto frame=render(poses[i],beats[i],max(0.f,beats[i]-.025f),mode);
             if (i==5) frame=idle[i];
+            if (mode==2 && i<4) advanceBlink(frame,poses[i+1]);
             output.write((char*)frame.data(),width*height*4);
         }
     }
@@ -127,7 +145,10 @@ int main() {
         float closure=ease(2260,2360,t)*ease(2540,2400,t);
         auto animated=blink(idle[i==2 || i==3 ? 1 : i],idle[3],closure);
         vector<Frame> views;
-        for (int mode=0;mode<3;mode++) views.push_back(render(animated,phase,back,mode));
+        for (int mode=0;mode<2;mode++) views.push_back(render(animated,phase,back,mode));
+        float early=ease(1600,1700,t)*ease(1880,1740,t);
+        auto outward=blink(idle[i==2 || i==3 ? 1 : i],idle[3],early);
+        views.push_back(render(outward,phase,back,2));
         for (int y=40;y<832;y++) {
             for (auto& frame:views) fwrite(&frame[y*width+126],sizeof(Pixel),514,stdout);
         }

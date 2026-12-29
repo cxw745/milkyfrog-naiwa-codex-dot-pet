@@ -27,7 +27,9 @@ for row, count in enumerate(counts):
         y = row*208
         atlas.paste(cell,(x,y))
         if row == 0 and col == 0:
-            atlas.paste(cell,(6*192,0))
+            # 中性视线保持睁眼，独立于提前眨眼的第一帧。
+            with Image.open(source / "idle/frames/idle/01.png") as neutral:
+                atlas.paste(neutral.reduce(4),(6*192,0))
 
 atlas.save(assets / "milkyfrog-v2.png",optimize=True)
 (assets / "hd-frames.json").write_text(json.dumps(frames,ensure_ascii=False,indent=2)+"\n")
