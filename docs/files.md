@@ -15,7 +15,7 @@ For installation, use the [complete transparent sheet](../assets/milkyfrog-v2.pn
 | 选手势 / Idle | [四种待机 / Four idles](../assets/idle/) · [动图 / Preview](../assets/preview/idle-choices-a53feeeb.webp) | 抱肚、向内、交替、向外 / Hold, inward, alternating, outward |
 | 只换一行 / One move | [动作目录 / Moves](../community/actions/) · [索引 / JSON](../community/actions/index.json) · [示例 / Commands](install.md#单独换一个动作) | 先看动作名和状态，再取有效帧 / Pick a state and its active cells |
 | 旧版跳跃和笑 / Earlier variants | [四套整图 / Four sheets](../archive/variants/) · [清单 / Manifest](../archive/variants/manifest.json) | 可用 `--source classic-jump` 等只取一行 / Select one row by ID |
-| 其他客户端 / Other clients | [Petdex](petdex.md) · [规格 / Layout](design.md) | 先核对画幅、状态名和视线 / Check layout, states and gaze support |
+| 多个 Agent 共用奶蛙 / Share one pet | [Petdex 安装目录 / Pet folder](../assets/petdex/milkyfrog-naiwa/) · [连接指南 / Setup](petdex.md) | Mac 版使用同目录中的 `pet.json` 和 `spritesheet.webp` / Keep both files together on Mac |
 
 默认图、`assets/gallery/C.png` 和 `assets/idle/outward.png` 是同一份文件。只改一行动作时，建议以自己正在用的安装图为 `--base`，保留个人视线与其他选择。
 

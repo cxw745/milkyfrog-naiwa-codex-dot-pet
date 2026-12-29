@@ -2,6 +2,8 @@
 
 [中文首页](../README.md) · [English](#english) · [投稿目录](../community/actions/)
 
+在 Codex 里使用奶蛙，请按下文安装。要让 Claude Code 等多个 Agent 共用一只独立桌宠，请看 [Petdex 连接指南](petdex.md)。
+
 给支持自定义 Pets 的 Agent 使用。目标是安装用户指定的奶蛙，保留已有身份、其他宠物和客户端。此说明适用于个人非商业使用。
 
 ## 选择文件
@@ -48,6 +50,8 @@ python3 tools/equip.py --base C --source classic-jump --state jumping --out my-j
 - 适配到 Dot 时只选 `idle` 或 `running`。例如把原来的思考换掉时选 `running`。桌宠的悬停状态 ID 是 `jumping`，默认画面是捧腹笑。
 
 ## English
+
+Use the instructions below for Codex. To share a separate floating pet across agents, see the [Petdex guide](petdex.md#english).
 
 Use this guide with an agent that supports custom Pets. Preserve the existing identity, client and other pets. Use the selected edition, defaulting to C for “default” or “matched colors.” To help someone choose, show the [three editions](../archive/README.en.md#compare-the-three-editions) and [four idle options](../assets/preview/idle-choices-a53feeeb.webp). Resolve ambiguous pet or move names before proceeding.
 

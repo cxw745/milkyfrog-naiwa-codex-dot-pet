@@ -11,7 +11,7 @@ When the job is done, it laughs with its head tilted back. No deadlines, no spri
 
 <a id="contents"></a>
 
-**[Install](#installation-prompt) · [Desktop pet](#desktop-pet) · [Dot](#dot) · [Pick a move](#move-library) · [HD files](#hd-animation) · [Archive](archive/README.en.md) · [简体中文](README.md)**
+**[Install](#installation-prompt) · [Desktop pet](#desktop-pet) · [Dot](#dot) · [Multiple agents](#petdex) · [Pick a move](#move-library) · [HD files](#hd-animation) · [Archive](archive/README.en.md) · [简体中文](README.md)**
 
 </div>
 
@@ -29,7 +29,7 @@ Use C for desktop and Dot. Show me the animation and wait for my approval.
 
 For a single surface, say “desktop only” or “Dot only.” Replace `C` with `A` or `B` for another edition.
 
-[Download C](assets/milkyfrog-v2.png) · [Installation checks](docs/install.md#english) · [Other agents](docs/petdex.md#english) · [Contribute a move](community/actions/)
+[Download C](assets/milkyfrog-v2.png) · [Installation checks](docs/install.md#english) · [Connect multiple agents with Petdex](#petdex) · [Contribute a move](community/actions/)
 
 ### Two laughs
 
@@ -73,6 +73,32 @@ Click a move to watch it on its own. Give your agent the state name to change th
 | Searching, generating or thinking | Hand under chin | Row 8 · `running` |
 
 When both surfaces use the same pet, changing either of these rows affects both. Other clients may use different triggers.
+
+## Petdex
+
+<img src="docs/icons/petdex/petdex-mark.svg" width="24" height="24" alt="Petdex"> **One frog can follow several agents.** On Mac, [Petdex Desktop](https://github.com/crafter-station/petdex/releases/tag/desktop-v0.10.0) brings updates from the agents below to a single floating pet. Codex still manages Dot separately.
+
+<table align="center">
+<tr>
+<td align="center" width="20%"><a href="https://github.com/openai/codex"><img src="docs/icons/petdex/codex.png" width="36" height="36" alt="Codex icon"><br><b>Codex</b></a></td>
+<td align="center" width="20%"><a href="https://github.com/anthropics/claude-code"><img src="docs/icons/petdex/claude-code.png" width="36" height="36" alt="Claude Code icon"><br><b>Claude Code</b></a></td>
+<td align="center" width="20%"><a href="https://github.com/google-gemini/gemini-cli"><img src="docs/icons/petdex/gemini.png" width="36" height="36" alt="Gemini CLI icon"><br><b>Gemini CLI</b></a></td>
+<td align="center" width="20%"><a href="https://github.com/anomalyco/opencode"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/petdex/opencode-dark.png"><img src="docs/icons/petdex/opencode-light.png" width="36" height="36" alt="OpenCode icon"></picture><br><b>OpenCode</b></a></td>
+<td align="center" width="20%"><a href="https://github.com/NousResearch/hermes-agent"><img src="docs/icons/petdex/hermes.png" width="36" height="36" alt="Hermes icon"><br><b>Hermes</b></a></td>
+</tr>
+</table>
+
+While Gemini CLI is working, MilkyFrog [rests its chin on one hand](assets/preview/actions/running-f515af38.webp). If Claude Code asks for input, it [opens its palms](assets/preview/actions/waiting-111727c2.webp). From highest to lowest, priority is **waiting for input → failed → working → completed → idle**.
+
+```text
+Follow https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/blob/main/docs/petdex.md
+Set up one MilkyFrog for Codex and Claude Code in Petdex.
+Show the configuration changes and wait for my approval before connecting.
+```
+
+Replace the two example names with any combination above. [Get the C files](assets/petdex/milkyfrog-naiwa/) · [Setup and events by agent](docs/petdex.md#english)
+
+<sub>Checked against Petdex v0.10.0 for macOS. Its Codex connector sets up completion notifications only. The upstream loader read the files successfully. Live multi-agent sessions are untested.</sub>
 
 ## Move library
 

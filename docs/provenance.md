@@ -23,6 +23,10 @@ NaiWa-Verse is an external, fan-run reference archive. We link to it without imp
 
 ## 本项目的文件 / Project files
 
+[Petdex 文件](../assets/petdex/milkyfrog-naiwa/)沿用默认 C 的画面和许可。说明中的 [Petdex 与 Agent 图标](icons/petdex/)取自上游 v0.10.0，保留[上游版权和许可声明](icons/petdex/LICENSE)。各产品商标归各自权利人。[图标来源](petdex.md#依据与图标--sources-and-icons)
+
+The [Petdex files](../assets/petdex/milkyfrog-naiwa/) use the same art and terms as edition C. The [product icons](icons/petdex/) retain the [upstream notice](icons/petdex/LICENSE) and their owners' trademark rights. [Original files](petdex.md#依据与图标--sources-and-icons)
+
 | 文件 / Files | 来源与处理 / How they were made |
 |---|---|
 | [默认 C](../assets/milkyfrog-v2.png) · [清单 / Manifest](../assets/sprite-manifest.json) | 统一九动作配色，俯笑时脚掌固定，待机向外揉肚子。清单记录规格、Mac 播放时长和校验值。 / Matched colors, planted feet during laughter and outward circles. The manifest lists dimensions, timings and checksum. |

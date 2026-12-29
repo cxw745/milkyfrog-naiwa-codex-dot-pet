@@ -1,0 +1,9 @@
+{
+  "name": "MilkyFrog 奶蛙",
+  "frameWidth": 192,
+  "frameHeight": 208,
+  "grid": {
+    "cols": 8,
+    "rows": 11
+  }
+}
