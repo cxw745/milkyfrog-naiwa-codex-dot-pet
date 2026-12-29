@@ -59,6 +59,8 @@ https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet
 
 第一排是四种待机手势，后面是 11 个新动作。想让它完成任务后跳俄罗斯蹲踢，或者往左移动时来个闪身步？把仓库链接、动作名和触发时机发给 Agent 就行。点动图取单帧，点文件名取动作条，点 **25 fps** 看流畅版。
 
+[11 个动作同屏播放、391 张透明高清帧和对应的桌宠单格](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/hd-assets/optional-25fps)
+
 <!-- BEGIN ACTION GALLERY -->
 <table>
 <tr>
@@ -132,7 +134,7 @@ https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet
 | 执行任务 | [托腮思考](assets/preview/running.gif) | `running` | 6 | 0.82 秒 |
 | 结果就绪 | [仰头大笑](assets/preview/review.gif) | `review` | 6 | 1.03 秒 |
 
-**工作时怎么又抱肚子了？** 表里写的是每个动作播一轮的时间。部分 Mac 版本只托腮几轮就回到待机，眼睛也会重新看向鼠标。任务进度以对话为准。[查看托腮、待机和视线的区别](docs/design.md#工作时的托腮与视线)
+**工作时怎么又抱肚子了？** 在已核对的 Mac 版本中，桌宠默认托腮三轮，约 2.46 秒，然后回到待机。跟随光标时，奶蛙会先看向光标，双手抱着肚子。任务进度以对话为准。[查看托腮、待机和视线的区别](docs/design.md#工作时的托腮与视线)
 
 ## Dot
 

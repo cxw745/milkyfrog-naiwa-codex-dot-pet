@@ -63,13 +63,20 @@ Desktop timings are observed values for the current tested Mac version, not univ
 
 第 8 行六帧都托着下巴。单手只在下巴下方移动一点，缩小后可以看手的位置来判断播的是哪一行。这里的三幅图各自循环演示，实际播放次序由客户端决定。
 
-[Mac 用户在 Codex 问题区的记录](https://github.com/openai/codex/issues/28995#issuecomment-5553136964)提到，有些版本会在播放三轮工作动作后回到待机。按[每轮 0.82 秒](../assets/sprite-manifest.json)计算，三轮托腮约 2.46 秒。这个时间不能用来判断任务何时结束。如果从接到任务的第一秒起就没有托腮，单凭这份记录无法确定原因。更换图片也不能使桌宠持续播放某一行。
+Mac 版 Codex 26.1218.102019 的桌宠有两条播放规则，能解释为什么任务还在执行，奶蛙看起来却在抱肚子。
+
+- 空闲、工作或挥手时，如果桌宠正在跟随电脑操作光标或输入框里的光标，客户端优先显示对应方向的单张视线图。此时两手都在肚子上，视线目标不动时，画面也会停在那一格。
+- 常规工作动画默认播放三轮后回到待机。按[每轮 0.82 秒](../assets/sprite-manifest.json)计算，托腮约 2.46 秒。[相关用户记录](https://github.com/openai/codex/issues/28995#issuecomment-5553136964)也提到这一现象。Dot 的工作头像可以循环播放。
+
+这些是该版本的播放规则。要确定某次显示对应哪一条，需要结合当时的动作和光标位置。换图可以调整姿势，播放时长和优先顺序由客户端决定。
 
 ### Working, idle and cursor tracking
 
 Both hands rest on the belly during idle and cursor tracking. In all six work frames, one hand stays against the chin and moves slightly from side to side. Look for the hand position at small display sizes. The three examples above loop independently.
 
-A [Mac user report](https://github.com/openai/codex/issues/28995#issuecomment-5553136964) describes an automatic return to idle after three work cycles, about 2.46 seconds at 0.82 seconds per cycle. This behavior depends on the client version. It does not explain a work gesture that never starts. Changing the artwork alone cannot make the desktop player hold a state.
+On Codex for Mac 26.1218.102019, an active gaze target takes priority during idle, work and waving. When the pet follows the computer-use cursor or a text caret, it holds the corresponding pose with both hands on its belly. If the target stays in one direction, the pose can stay still.
+
+The desktop player normally runs three work cycles before returning to idle, about 2.46 seconds at 0.82 seconds per cycle. A [Mac user report](https://github.com/openai/codex/issues/28995#issuecomment-5553136964) describes the same transition. Dot can loop the work pose continuously. The app controls timing and priority. To identify which rule applied to a particular moment, check the gesture and cursor position together.
 
 ## Alternatives
 

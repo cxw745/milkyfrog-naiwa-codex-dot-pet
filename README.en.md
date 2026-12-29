@@ -59,6 +59,8 @@ The preview follows frame durations observed on Mac. The desktop pet and Dot sha
 
 The first row has four idle gestures. The next 11 moves include a squat kick for completed tasks and a side step for moving left. Give your agent the repository link, move name and trigger. Click an animation for its individual frames, a filename for the complete strip, or **25 fps** for a smooth loop.
 
+[Watch all 11 moves together or get the 391 transparent HD frames and matching desktop cells](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/hd-assets/optional-25fps)
+
 <!-- BEGIN ACTION GALLERY -->
 <table>
 <tr>
@@ -130,7 +132,7 @@ This 25 fps grid loops every 4.48 seconds. Every move completes at least one cyc
 | Working | [Chin rub](assets/preview/running.gif) | `running` | 6 | 0.82 s |
 | Result ready | [Head-back laugh](assets/preview/review.gif) | `review` | 6 | 1.03 s |
 
-**Why is MilkyFrog rubbing its belly while a task is running?** The times above cover one cycle. Some Mac versions return to idle and cursor tracking after a few chin rubs. Check the conversation for task status. [Compare the work, idle and gaze frames](docs/design.md#working-idle-and-cursor-tracking)
+**Why is MilkyFrog holding its belly while a task is running?** In the Mac build we checked, the desktop pet usually returns to idle after three chin rub cycles, about 2.46 seconds. While tracking a cursor it holds its belly and looks toward the target. Check the conversation for task status. [Compare the work, idle and gaze frames](docs/design.md#working-idle-and-cursor-tracking)
 
 ## Dot
 
