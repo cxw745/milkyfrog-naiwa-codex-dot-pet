@@ -98,6 +98,16 @@ A、B、C 分别用 gallery/A.png、gallery/B.png、gallery/C.png，核对 galle
 
 这些 GIF 按观察到的 Mac 客户端逐帧时长独立循环；它们是素材演示，而不是客户端实录。推荐版悬停俯身捧腹大笑，完成时持续仰笑；保留原有客户端触发规则，不修改客户端。
 
+### 九宫格流畅演示
+
+盯着正中间那只看。它笑弯了腰，右下角那只已经笑得仰过去了。
+
+<div align="center">
+<img src="assets/preview/smooth-grid-zh-25fps.webp" alt="奶蛙九种动作同步循环，25 帧每秒" width="680">
+</div>
+
+[打开高清动图](assets/preview/smooth-grid-zh-25fps.webp) · 每秒 25 帧，4.48 秒一轮。九格都能播完整套动作。安装后的节奏见上方客户端帧时演示。
+
 ## 动作对比
 
 [↑ 目录](#目录) · [安装](#安装指令) · [对比测试](#对比测试) · [总图 ↗](assets/gallery/all-abc.png)

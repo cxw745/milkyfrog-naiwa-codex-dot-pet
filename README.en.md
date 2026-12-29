@@ -96,6 +96,16 @@ Example first line: `My choice: B with C for the belly laugh and A for the head-
 
 Each GIF loops the artwork at the observed macOS frame timings for that row. These are asset previews, not a recording of the application. The recommended edition shows a forward belly laugh on hover and a reclined belly laugh on completion, retaining client state names and triggers.
 
+### Smooth nine-action preview
+
+Watch the middle frog double over laughing while the one at the bottom right throws its head back.
+
+<div align="center">
+<img src="assets/preview/smooth-grid-en-25fps.webp" alt="All nine MilkyFrog actions looping together at 25 fps" width="680">
+</div>
+
+[Open the HD animation](assets/preview/smooth-grid-en-25fps.webp) · Each action completes at least one cycle in this 4.48-second loop at 25 fps. The preview above shows the timing used by the desktop client.
+
 ## Action comparison
 
 [↑ Contents](#contents) · [Install](#installation-prompt) · [Measurements](#comparing-the-poses) · [All poses ↗](assets/gallery/all-abc.png)
