@@ -12,6 +12,7 @@ Use [C.png](choices/C.png) for the desktop pet and [C-25fps](C-25fps/) for clips
 |---|---|
 | 保持安装图的原始姿势 / Match the installed poses | [57 张透明原帧 · 768 × 832](client-keys/) |
 | 看高清成片 / Watch the loops | [Animated WebP](C-25fps/webp/) · [GIF](C-25fps/gif/) |
+| 换一个动作 / Swap a move | [11 个可选动作 · 391 张高清帧 / 11 optional moves and 391 frames](optional-25fps/) · [桌宠单格 / Pet cells](optional-25fps/cells/) |
 | 做视频 / Edit a video | [333 PNGs](C-25fps/frames/) · [时间表 / Timing](C-25fps/motion.csv) |
 | 调整动作 / Edit a move | [关键帧 / Key poses](C-25fps/keys/) · [补帧和导出 / Build tools](C-25fps/tools/) |
 | 选待机与笑法 / Mix gestures | [四种待机 / Four idles](idle/) · [A / B / C](choices/) |
