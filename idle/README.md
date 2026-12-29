@@ -36,7 +36,17 @@ The 25 fps study below shows two continuous circles. The installable sheets use 
 
 ![站立、原 C 与统一配色 / Idle, original C and matched](colors.gif)
 
-## 重新生成 / Rebuild
+## 当前安装图 / Current installable sheet
+
+当前 C 的 57 个姿势见 [client-keys](../client-keys/)，以 [C.png](../choices/C.png) 为校验参照。站在本分支根目录运行 `python3 choices/tools/pack_hd.py .`，可核对 57 个姿势并在 `choices/assets/` 重新输出安装图与清单。请在独立副本中运行。
+
+The 57 current poses are in [client-keys](../client-keys/). From the root of a separate checkout, run `python3 choices/tools/pack_hd.py .` to verify them against [C.png](../choices/C.png) and rebuild the sheet and file list in `choices/assets/`.
+
+## 早期手势工具 / Historical gesture tools
+
+以下流程保留早期制作方法。若要精确重建本版，请使用上一节的原帧。
+
+These steps document the earlier gesture study. Use the preceding procedure to reproduce this edition.
 
 在一个空目录运行下列命令。将 HD 指向本分支的本地目录，需要 C++17、Clang、FFmpeg、Python 3.11 和 Pillow。输出写入本分支的 idle 目录，建议使用独立副本。
 
