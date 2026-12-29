@@ -21,7 +21,7 @@
 - [2026-12-16 媒体报道](https://static.cdsb.com/micropub/Articles/202612/8d17eef29fd12c580d9efda424e91251.html)：报道载有奶龙 IP 方面发布的律师声明，区分商业化运营行为和网友个人非商业二创。
 - [奶蛙网站公司介绍](https://milkyfrog.com/company)：其公开页面表达对非商业二创的支持。
 
-这些公开说明不能替代对本项目具体素材与使用范围的许可，也不代表权利人确认了本项目。外部原始参考图未收录；详见 [资产来源](docs/provenance.md)。
+这些公开说明不能替代对本项目具体素材与使用范围的许可，也不代表权利人确认了本项目。外部原始参考图未收录，详见 [资产来源](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/blob/main/docs/provenance.md)。
 
 ---
 
@@ -37,4 +37,4 @@ This is an independent, unofficial noncommercial fan project, not a product endo
 
 The noncommercial condition is part of CC BY-NC-SA 4.0 itself. Commercial use of licensed contributions requires permission beyond this license, and underlying third-party rights may require separate authorization. The ancillary preview and gallery code is subject to the same noncommercial terms; it is not separately MIT-licensed. CC licenses are not recommended for software, and this repository is not described as OSI-defined open-source software.
 
-For context, a [December 16, 2026 report](https://static.cdsb.com/micropub/Articles/202612/8d17eef29fd12c580d9efda424e91251.html) describes a Nailong IP statement distinguishing commercial operations from personal noncommercial fan creations, and a [public MilkyFrog company page](https://milkyfrog.com/company) expresses support for noncommercial fan creations. Neither statement establishes a blanket license or endorsement for this repository. Source reference images are excluded; see [asset provenance](docs/provenance.md).
+For context, a [December 16, 2026 report](https://static.cdsb.com/micropub/Articles/202612/8d17eef29fd12c580d9efda424e91251.html) describes a Nailong IP statement distinguishing commercial operations from personal noncommercial fan creations, and a [public MilkyFrog company page](https://milkyfrog.com/company) expresses support for noncommercial fan creations. Neither statement establishes a blanket license or endorsement for this repository. Source reference images are excluded. See [asset provenance](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/blob/main/docs/provenance.md).
