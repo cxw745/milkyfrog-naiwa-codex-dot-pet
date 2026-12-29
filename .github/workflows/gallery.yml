@@ -6,7 +6,6 @@ on:
       - 'community/actions/**'
       - 'assets/sprite-manifest.json'
       - 'tools/action_gallery.py'
-      - 'tools/moves/catalog.tsv'
       - '.github/workflows/gallery.yml'
   workflow_dispatch:
 permissions:

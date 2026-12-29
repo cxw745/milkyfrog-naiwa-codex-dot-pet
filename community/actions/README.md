@@ -19,7 +19,7 @@ community/actions/momo/waving/peace-sign/
 
 把动作目录命名为英文字母、数字或短横线组合。说明文件首行写 `# 中文动作名 · English name`。可附与目录同名的横排 PNG，每格 192 × 208，按编号从左到右拼接，无间距。可附额外的 `smooth.webp` 作为每秒 25 帧的演示。
 
-合入 main 后，GitHub Actions 检查有效帧、透明度和动图，并在两个 README 里每行并排显示四项。没有动作条时，文件名链接指向首帧，点击动图可取全部帧。无需手改首页。用 `python tools/action_gallery.py` 在仓库根目录预览更新，需要 Pillow。示例见[双手比耶](cxw745/review/peace-squat/)。
+合入 main 后，GitHub Actions 检查有效帧、透明度和动图，并在两个 README 里每行并排显示四项。没有动作条时，文件名链接指向首帧，点击动图可取全部帧。无需手改首页。用 `python tools/action_gallery.py` 在仓库根目录预览更新，需要 Pillow。
 
 Use letters, digits and hyphens in the folder name. Begin the README with `# 中文动作名 · English name`. Optionally include a PNG named after the folder with all active cells side by side, no gaps, and a 25 fps `smooth.webp`. After merge to main, GitHub Actions validates entries, refreshes [index.json](index.json) and builds four columns in both READMEs. If no strip is present, the file link points to the first frame. Click the preview for the entire set. Run `python tools/action_gallery.py` with Pillow locally to preview the update.
 

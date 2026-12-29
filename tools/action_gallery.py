@@ -1,5 +1,4 @@
 import argparse
-import csv
 import html
 import json
 import re
@@ -58,6 +57,8 @@ def inspect_move(folder):
 
 
 def table(moves, lang):
+    if not moves:
+        return ""
     rows = ["<table>"]
     for index in range(0, len(moves), COLUMNS):
         rows.append("<tr>")
@@ -84,11 +85,7 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
-    with (ROOT / "tools/moves/catalog.tsv").open() as source:
-        order = {row[1]: int(row[0]) for row in csv.reader(source, delimiter="\t")}
     moves = [inspect_move(p) for p in sorted(LIBRARY.glob("*/*/*")) if p.is_dir()]
-    moves.sort(key=lambda m: order.get(m["name"], 999) if m["author"] == "cxw745" else 999)
-    require(moves, LIBRARY)
     files = {LIBRARY / "index.json": json.dumps(moves, ensure_ascii=False, indent=2) + "\n"}
     for lang, name in (("zh", "README.md"), ("en", "README.en.md")):
         path = ROOT / name
