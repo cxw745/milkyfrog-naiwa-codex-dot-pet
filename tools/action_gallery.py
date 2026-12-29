@@ -34,14 +34,30 @@ def inspect_strip(path,count):
         return parts
 
 
-def inspect_loop(path, smooth=False):
-    require(not path.is_symlink(),path)
+def inspect_loop(path, expected_ms=None):
+    require(not path.is_symlink(), path)
+    elapsed = 0
     with Image.open(path) as loop:
         require(loop.format in ("WEBP","GIF") and 2<=loop.n_frames<=300 and loop.info.get("loop")==0,path)
         for frame in ImageSequence.Iterator(loop):
             frame.load()
             ms = frame.info.get("duration",0)
-            require(ms==40 if smooth else ms>0,path)
+            require(ms == 40 if expected_ms is None else ms > 0, path)
+            elapsed += ms
+    if expected_ms is not None:
+        require(elapsed == expected_ms, f"{path} plays for {elapsed} ms, expected {expected_ms} ms")
+
+
+def move_labels(folder):
+    # 只读首行，不用逐个解码整个动作库，也可识别尚未生成索引的新投稿。
+    note = folder / "README.md"
+    require(folder.resolve() == folder and note.is_file() and not note.is_symlink(), note)
+    with note.open(encoding="utf-8-sig") as stream:
+        title = stream.readline().strip()
+    require(title.startswith("# ") and "<!--" not in title, note)
+    zh, _, en = title[2:].partition(" · ")
+    require(zh.strip() and en.strip(), note)
+    return zh.strip(), en.strip()
 
 
 def inspect_move(folder):
@@ -76,16 +92,11 @@ def inspect_move(folder):
         supported.add(amount)
     preview = next((folder / n for n in ("preview.webp", "preview.gif") if (folder / n).is_file()), None)
     require(preview, folder)
-    inspect_loop(preview)
+    inspect_loop(preview, sum(STATES[state]["frame_durations_ms_observed_mac"]))
     if (folder/"smooth.webp").is_file():
-        inspect_loop(folder/"smooth.webp",smooth=True)
-    require(not (folder/"README.md").is_symlink(),folder)
-    lines = (folder / "README.md").read_text().splitlines()
-    require(lines and lines[0].startswith("# "),folder)
-    heading = lines[0][2:]
-    zh, _, en = heading.partition(" · ")
-    require(zh.strip() and en.strip() and "<!--" not in heading,folder)
-    return {"author": author, "state": state, "name": slug, "zh": zh, "en": en or zh,
+        inspect_loop(folder/"smooth.webp")
+    zh, en = move_labels(folder)
+    return {"author": author, "state": state, "name": slug, "zh": zh, "en": en,
             "path": folder.relative_to(ROOT).as_posix(), "frames": count, "preview": preview.name,
             "frame_counts": sorted(supported),
             "file": strip.name if strip.exists() else names[0], "smooth": (folder / "smooth.webp").is_file()}

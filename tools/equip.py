@@ -5,7 +5,7 @@ from pathlib import Path
 
 from PIL import Image, ImageChops, ImageSequence
 
-from action_gallery import LIBRARY, ROOT, STATES, inspect_move, require
+from action_gallery import LIBRARY, ROOT, STATES, inspect_move, move_labels, require
 
 CELL = (192, 208)
 SHEET = (1536, 2288)
@@ -48,13 +48,21 @@ def check_cells(im):
                 require(not alpha.getbbox(), f"Unexpected content in cell {r+1}/{c+1}")
 
 
+def matches_name(folder, value):
+    # 中文名和英文名取自动作说明，与首页一致。带扩展名时只按动作条文件名查找。
+    if value.endswith(".png"):
+        return folder.name + ".png" == value
+    labels = (folder.name, *move_labels(folder))
+    return any(value.casefold() == name.casefold() for name in labels)
+
+
 def resolve_move(value):
-    # 根据唯一短名或精确目录选择。遇到重名时让使用者给出作者和目录。
+    value = value.strip()
     path = Path(value)
-    if len(path.parts)==1:
-        slug = value.removesuffix(".png")
-        matches = [d for d in LIBRARY.glob("*/*/*") if d.is_dir() and d.name==slug]
-        require(len(matches)==1, f"{len(matches)} matches for {slug}. Specify community/actions/author/state/slug.")
+    if len(path.parts) == 1:
+        matches = [folder for folder in LIBRARY.glob("*/*/*")
+                   if folder.is_dir() and matches_name(folder, value)]
+        require(len(matches) == 1, f"{len(matches)} matches for {value}. Specify community/actions/author/state/slug.")
         path = matches[0]
     elif not path.is_absolute():
         path = ROOT/path
@@ -118,7 +126,7 @@ def main():
     parser.add_argument("--base",default="C",help="A, B, C, an idle edition or a V2 sheet path")
     source=parser.add_mutually_exclusive_group(required=True)
     source.add_argument("--source",choices=EDITIONS)
-    source.add_argument("--action",help="Move name, file name or repository folder")
+    source.add_argument("--action",help="Chinese or English title, slug, strip file name or repository folder")
     parser.add_argument("--state",choices=sorted(STATES))
     parser.add_argument("--out",type=Path,required=True)
     args=parser.parse_args()

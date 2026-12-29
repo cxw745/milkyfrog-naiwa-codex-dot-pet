@@ -31,6 +31,15 @@ One state is enough. For reuse across states, optionally include `fits/4.png`, `
 
 [本地换动作示例 / Try a move locally](../../docs/install.md#单独换一个动作)
 
+首页的中英文名可直接用于 `--action`。检查工具会核对预览总时长与状态时长是否相同。投稿前用下面两条命令更新并复查索引。
+
+Both display names work with `--action`. The checker compares the duration of one preview loop with the duration of its assigned state. Refresh the index and verify it before submitting.
+
+```bash
+python3 tools/action_gallery.py
+python3 tools/action_gallery.py --check
+```
+
 ## 选一个状态 · Pick a state
 
 | 行 / Row | 目录名 / State | 默认动作 / Default | 帧数 / PNGs |
