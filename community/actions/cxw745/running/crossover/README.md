@@ -14,6 +14,6 @@ Sink into a wide stance and pass the bouncing ball between the legs.
 
 The first loop follows the observed Mac timing. The second runs at 25 fps. Use the strip matching the target row. The client sets each trigger and duration. For Dot choose `idle` or `running`.
 
-制作与署名 / Credit · @cxw745 · MilkyFrog C. 本项目的 AI 辅助二维原画与动画，使用 ImageGen、RIFE 和 Pillow 制作。未附外部原片、人物或音乐。仅对作者有权授权的部分采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)，既有角色与其他第三方权利除外。
+制作与署名 / Credit · @cxw745 · MilkyFrog C. 本项目的 AI 辅助二维原画与动画，使用 ImageGen、RIFE 和 Pillow 制作。未附外部原片、人物或音乐。可授权部分采用 [CC BY-NC 4.0](../../../../../LICENSE-ASSETS.md)。商用须另获相应权利人同意。
 
 AI-assisted 2D cels and animation made with ImageGen, RIFE and Pillow. No third-party footage, performers or soundtrack are included. The license covers only work the contributor can license and excludes underlying character rights.

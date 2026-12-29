@@ -1,9 +1,14 @@
-"""Render a four-panel, pure-white bilingual animation carousel from the chosen V2 sheet."""
-from pathlib import Path
-from PIL import Image, ImageDraw, ImageFont
+import argparse
 import json
-ROOT=Path(__file__).resolve().parents[1]
-OUT=ROOT/'assets/preview'
+from pathlib import Path
+
+from PIL import Image, ImageDraw, ImageFont
+
+parser = argparse.ArgumentParser(description="Render four legacy panels in a new directory.")
+parser.add_argument("destination", type=Path)
+OUT = parser.parse_args().destination
+OUT.mkdir(parents=True, exist_ok=False)
+ROOT = Path(__file__).resolve().parents[2]
 A=Image.open(ROOT/'assets/milkyfrog-v2.png').convert('RGBA')
 assert A.size==(1536,2288)
 M=json.loads((ROOT/'assets/sprite-manifest.json').read_text())

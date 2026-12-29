@@ -1,14 +1,16 @@
-"""Create consistent, compact GIF previews from the accepted sprite assets.
-
-Requires Pillow. No network calls, third-party reference artwork, or app changes.
-"""
+import argparse
+import hashlib
+import json
 from pathlib import Path
+
 from PIL import Image, ImageDraw, ImageFont
-import json, hashlib
-ROOT = Path(__file__).resolve().parents[1]
+
+parser = argparse.ArgumentParser(description="Build the legacy previews in a new directory.")
+parser.add_argument("destination", type=Path)
+DEST = parser.parse_args().destination
+DEST.mkdir(parents=True, exist_ok=False)
+ROOT = Path(__file__).resolve().parents[2]
 SRC = ROOT / 'assets/milkyfrog-v2.png'
-DEST = ROOT / 'assets/preview'
-DEST.mkdir(parents=True, exist_ok=True)
 A=Image.open(SRC).convert('RGBA')
 CELL=(192,208); CANVAS=(1536,2288)
 if A.size!=CANVAS: raise ValueError(f'Expected {CANVAS}, got {A.size}')
@@ -78,7 +80,7 @@ sheet.save(DEST/'character-views.png',optimize=True)
 m={'format':'V2','width':A.width,'height':A.height,'cell_width':192,'cell_height':208,'columns':8,'rows':11,
    'neutral_look_frame':{'row':1,'column':7},'gaze_directions':16,'sha256':hashlib.sha256(SRC.read_bytes()).hexdigest(),
    'states':[{'id':k,'artwork':l,'row':i+1,'frames':len(ds),'frame_durations_ms_observed_mac':ds} for i,(k,l,ds) in enumerate(SPEC)]}
-(ROOT/'assets/sprite-manifest.json').write_text(json.dumps(m,indent=2,ensure_ascii=False)+'\n')
+(DEST/'sprite-manifest.json').write_text(json.dumps(m,indent=2,ensure_ascii=False)+'\n')
 print('Preview generated; SHA-256:',m['sha256'])
 
 # White-background, bilingual 3×3 animated overview, avoiding GitHub's striped tables.
@@ -138,7 +140,7 @@ hero_banner('en')
 
 # Keep the original cream promotional animation as an archival source;
 # interleave it with the newer white preview. No visual copy is removed.
-classic=ROOT/'assets/history/hero-classic.gif'
+classic=ROOT/'archive/showcase/classic/early-carousel.gif'
 if classic.exists():
     def carousel_frames(path):
         im=Image.open(path);frames=[];durations=[]
@@ -149,8 +151,8 @@ if classic.exists():
             dst.paste(f,((1120-f.width)//2,(620-f.height)//2))
             frames.append(dst);durations.append(im.info.get('duration',120))
         return frames,durations
-    # The original file is also kept at its familiar public path.
-    (DEST/'hero.gif').write_bytes(classic.read_bytes())
+    # 两版分别保存，避免后一次导出覆盖刚生成的图。
+    (DEST/'early-carousel.gif').write_bytes(classic.read_bytes())
     for language in ('zh','en'):
         a,ad=carousel_frames(classic);b,bd=carousel_frames(DEST/f'hero-{language}.gif')
         gif(a+b,DEST/f'hero-carousel-{language}.gif',ad+bd)

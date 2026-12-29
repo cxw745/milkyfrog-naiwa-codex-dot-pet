@@ -1,4 +1,5 @@
 import argparse
+import hashlib
 import html
 import json
 import re
@@ -102,6 +103,25 @@ def inspect_move(folder):
             "file": strip.name if strip.exists() else names[0], "smooth": (folder / "smooth.webp").is_file()}
 
 
+def card_name(move):
+    # 只为本项目生成的展示图建立缓存键，动作帧或时序变化后不再使用旧图。
+    directory = ROOT / move["path"]
+    timing = STATES[move["state"]]["frame_durations_ms_observed_mac"]
+    digest = hashlib.sha256(json.dumps(timing).encode())
+    for index in range(1, move["frames"] + 1):
+        digest.update((directory / f"{index:02}.png").read_bytes())
+    return f"{move['name']}-{digest.hexdigest()[:8]}.webp"
+
+
+def display_image(move):
+    # 新投稿直接采用作者提供的循环图，贡献者无需安装 macOS 排版工具。
+    if move["author"] == "cxw745":
+        card = Path("assets/preview/cards") / card_name(move)
+        if (ROOT / card).is_file():
+            return card.as_posix()
+    return f"{move['path']}/{move['preview']}"
+
+
 def table(moves, lang):
     if not moves:
         return ""
@@ -113,14 +133,14 @@ def table(moves, lang):
             name = html.escape(move[lang])
             state = move["state"]
             filename = html.escape(move["file"])
-            extra = ""
-            if move["smooth"]:
-                extra = f' · <a href="{path}/smooth.webp">25 fps</a>'
+            image = quote(display_image(move))
+            extra = f' · <a href="{path}/smooth.webp">25 fps</a>' if move["smooth"] else ""
+            credit = "" if move["author"] == "cxw745" else f'<br><sub>@{html.escape(move["author"])}</sub>'
             rows.append(
-                f'<td align="center" width="25%"><a href="{path}/"><img src="{path}/{move["preview"]}" '
-                f'width="192" alt="{name}"></a><br><b>{name}</b><br>'
+                f'<td align="center" width="25%"><a href="{path}/"><img src="{image}" '
+                f'width="200" alt="{name}"></a><br><b>{name}</b><br>'
                 f'<a href="{path}/{quote(move["file"])}"><code>{filename}</code></a><br>'
-                f'<a href="{path}/">{state}</a>{extra}<br><sub>@{html.escape(move["author"])}</sub></td>'
+                f'<sub>{state}{extra}</sub>{credit}</td>'
             )
         rows.append("</tr>")
     rows.append("</table>")

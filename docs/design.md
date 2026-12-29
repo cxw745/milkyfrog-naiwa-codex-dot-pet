@@ -1,6 +1,6 @@
 # MilkyFrog 设计规范 / Design specification
 
-![角色比例与姿态](../assets/preview/character-views.png)
+![默认 C 的站姿与左右爬行 / Default C standing and crawling](../assets/preview/standing-and-crawl-db0ba93a.png)
 
 ## Identity / 角色识别
 
@@ -12,7 +12,7 @@ Use the [C source poses](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet
 
 Default C uses matched colors. The screen-right hand moves clockwise and the left counterclockwise, starting downward. The six-frame idle lasts 6.6 seconds. Column 7 holds the neutral gaze.
 
-奶黄色身体、浅米色圆腹、绿色眼睛、低饱和黄褐色手足以及柔和的曲面阴影；保持安静、略带呆萌的表情。风格是立体渲染观感的二维图像，而不是可调参数的三维模型。
+奶黄色身体、浅米色圆腹、绿色眼睛和黄褐色手足组成角色的基本配色。二维原画用柔和的阴影表现身体的弧度。
 
 比例参照体型探索图右上角的②号抱肚站姿。C 版从 A 的 57 张动作帧重制，待机、挥手、沮丧、摊手、托腮共用脚位。两种笑保留原有的起伏和表情。每张高清帧为 768×832，客户端使用 192×208 的格子。
 
@@ -58,7 +58,7 @@ Desktop timings are observed values for the current tested Mac version, not univ
 
 | 空闲 · 第 1 行 | 工作 · 第 8 行 | 跟随鼠标 · 最后两行 |
 |:---:|:---:|:---:|
-| ![揉肚](../assets/preview/idle.gif) | ![托腮](../assets/preview/running.gif) | ![视线](../assets/preview/gaze-directions-af66ca7d.gif) |
+| ![揉肚](../assets/preview/idle.gif) | ![托腮](../assets/preview/running.gif) | ![视线](../assets/preview/gaze-directions.gif) |
 | 两手在肚子上 | 一手托住下巴，另一手抱肚 | 双手抱肚，眼睛看向不同方向 |
 
 第 8 行六帧都托着下巴。单手只在下巴下方移动一点，缩小后可以看手的位置来判断播的是哪一行。这里的三幅图各自循环演示，实际播放次序由客户端决定。
@@ -85,8 +85,10 @@ The desktop player normally runs three work cycles before returning to idle, abo
 
 [Extended laugh concept (GIF)](../assets/design/long-laugh-concept.gif) was explored as an expressive longer loop. It is a separate concept preview, not an additional runtime state.
 
-## Current release comparison
+## 悬停与完成动作的演变 / Hover and result history
 
-![Swap frame comparison](../assets/history/swap-frame-comparison.png)
+![第 09 版的动作互换记录 / Revision 09](../archive/comparisons/hover-and-result.png)
+
+上图记录第 09 版的笑和跳。现在的 C 版在悬停时俯身捧腹笑，结果就绪时仰头笑。[看 A、B、C 两种笑的对比](../assets/preview/laughs-abc-5bb2e611.webp)
 
 Revision 09 swapped the hover and result artwork. It is archived. The current release replaces those two rows with separately animated forward and reclined laughter and uses the approved side-facing gaze set. Built-in state names/accepted cell counts are unchanged. No official client files are modified.

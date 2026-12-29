@@ -6,7 +6,9 @@
 
 ## 选择文件
 
-已指定版本就按指定版本准备。只说“默认”或“统一配色”时使用 C。用户想先挑选时，展示[三款和四种待机](../ARCHIVE.zh.md#安装)。用户指定的目标状态或宠物存在重名时，先确认具体对象。
+已指定版本就按指定版本准备。只说“默认”或“统一配色”时使用 C。用户想先挑选时，展示[三版动作对比](../archive/README.md#三个版本逐项比较)和下方四种待机。遇到同名宠物或动作，先确认具体对象。
+
+![站立抱肚、向内揉、交替揉和向外揉，最右是默认 C / Hold, inward, alternating and outward circles. Default C is on the right.](../assets/preview/idle-choices-a53feeeb.webp)
 
 相对路径从本仓库的 [assets](../assets/) 开始。按同一个 Git 提交获取素材和清单。默认只取一套安装图，混搭时再取额外动作。
 
@@ -35,17 +37,19 @@ python3 tools/equip.py --base C --source B --state review --out my-laugh.png
 python3 tools/equip.py --base C --action inward --state idle --out my-idle.png
 python3 tools/equip.py --base C --action 闪身步 --state running-left --out my-step.png
 python3 tools/equip.py --base C --action squat-kick --state review --out my-kick.png
+python3 tools/equip.py --base C --source classic-jump --state jumping --out my-jump.png
 ```
 
 - 第一条只换结果时的仰笑。第二条把向外揉换成向内揉。已有自选安装图时，`--base` 可以是它的本地路径。
 - 第三条把向左移动换成[闪身步](../community/actions/cxw745/running-left/flash-step/)。第四条选[俄罗斯蹲踢](../community/actions/cxw745/running/squat-kick/)的六格适配版，任务完成时播放。11 个新动作都提供 4、5、6、8 格四种长度。
+- 第五条从[历史变体](../archive/variants/)提取经典跳跃，只替换鼠标悬停时的动作。其他历史版本可用[清单](../archive/variants/manifest.json)里的 `id`，脚本会先核对对应安装图的校验值。
 - `--action` 接受[动作清单](../community/actions/index.json)中的中文名、英文名、短名、动作条文件名或完整目录。例如 `向内揉肚`、`"Inward circles"`、`inward` 和 `inward.png` 指向同一套手势。遇到重名请用完整目录。省略 `--state` 时沿用建议状态。
 - 只替换目标状态的有效格。不同状态需要的帧数不同时，取投稿目录中预先制作的 `fits/帧数.png`。缺少对应文件就先做适配预览，不能截掉动作或改变状态数。
 - 适配到 Dot 时只选 `idle` 或 `running`。例如把原来的思考换掉时选 `running`。桌宠的悬停状态 ID 是 `jumping`，默认画面是捧腹笑。
 
 ## English
 
-Use this guide with an agent that supports custom Pets. Preserve the existing identity, client and other pets. Use the selected edition, defaulting to C for “default” or “matched colors.” If the user wants to compare, show the [edition and idle previews](../ARCHIVE.en.md#installation). Resolve ambiguous pet names before proceeding.
+Use this guide with an agent that supports custom Pets. Preserve the existing identity, client and other pets. Use the selected edition, defaulting to C for “default” or “matched colors.” To help someone choose, show the [three editions](../archive/README.en.md#compare-the-three-editions) and [four idle options](../assets/preview/idle-choices-a53feeeb.webp). Resolve ambiguous pet or move names before proceeding.
 
 1. List pets with the official tools. Back up an existing MilkyFrog and record its ID and selection. Use the file table above to download the chosen sheet and its checksum from the same revision. Default C, `gallery/C.png` and `idle/outward.png` are identical.
 2. Check SHA-256, then validate the final transparent PNG with the official Pets validator. The sheet is 1536 × 2288 with 8 columns and 11 rows of 192 × 208 cells. The nine actions use 6, 8, 8, 4, 5, 8, 6, 6 and 6 cells. Preserve row 1 column 7 and the last sixteen gaze frames.
@@ -54,6 +58,8 @@ Use this guide with an agent that supports custom Pets. Preserve the existing id
 5. Check the ID and active selection. Compare decoded RGBA on readback if needed because a service may re-encode the PNG. Explain any unsupported steps and provide the sheet and preview. Report only the surfaces you verified.
 
 ### Swap a single move
+
+For an earlier jump or laugh, pass the ID from the [variant manifest](../archive/variants/manifest.json) to `--source`. The last example restores the classic jump on hover, checks the archived sheet and keeps C’s other actions and gaze poses.
 
 Run the [commands above](#单独换一个动作) from the repository root with Python 3.10+ and Pillow 11.3–13. They demonstrate the B result laugh, inward circles at rest, a [side step](../community/actions/cxw745/running-left/flash-step/) for left travel and a [squat kick](../community/actions/cxw745/running/squat-kick/) on completion. Each writes a new sheet and a WebP preview without contacting an account. A local sheet path also works for `--base`.
 

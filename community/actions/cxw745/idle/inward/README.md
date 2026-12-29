@@ -9,4 +9,4 @@ Both hands begin upward. The screen-right hand moves counterclockwise and the le
 
 [完整图 / Full sheet](../../../../../assets/idle/inward.png) · [动作条 / Strip](inward.png) · [逐格导出 / Export](../../../../../tools/export_idle.py)
 
-来源为本项目生成式二维原画与既有待机动画。Released from this project’s AI-assisted 2D art and idle animation. [CC BY-NC-SA 4.0 与权利范围 / Rights](../../../../../LICENSE-ASSETS.md)
+来源为本项目的 AI 辅助二维原画和待机手势。非商业分享时请署名。Commercial use needs separate permission. [CC BY-NC 4.0 与权利范围 / Rights](../../../../../LICENSE-ASSETS.md)

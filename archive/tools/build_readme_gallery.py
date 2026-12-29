@@ -1,17 +1,26 @@
-"""Build a white-background contact sheet and cache-safe README media from the current atlas."""
+import argparse
+import json
+import shutil
 from pathlib import Path
-from PIL import Image,ImageDraw,ImageFont
-import shutil,json
-ROOT=Path(__file__).resolve().parents[1]
-OUT=ROOT/'assets/preview'
+
+from PIL import Image, ImageDraw, ImageFont
+
+parser = argparse.ArgumentParser(description="Build a separate copy of the legacy gallery.")
+parser.add_argument("destination", type=Path)
+parser.add_argument("previews", type=Path)
+parser.add_argument("carousel", type=Path)
+args = parser.parse_args()
+ROOT = Path(__file__).resolve().parents[2]
+OUT = args.destination
+OUT.mkdir(parents=True, exist_ok=False)
 M=json.loads((ROOT/'assets/sprite-manifest.json').read_text())
 tag=M['sha256'][:8]
 a=Image.open(ROOT/'assets/milkyfrog-v2.png').convert('RGBA')
 bg=Image.new('RGB',a.size,'white');bg.paste(a,(0,0),a)
 bg.save(OUT/f'final-atlas-{tag}.png',optimize=True)
 for stem in ['hero-four-screen','actions-zh','actions-en','gaze-directions','failed']:
- src=OUT/(stem+'.gif')
- if src.exists():shutil.copy2(src,OUT/f'{stem}-{tag}.gif')
+ folder = args.carousel if stem == "hero-four-screen" else args.previews
+ shutil.copy2(folder / (stem + ".gif"), OUT / f"{stem}-{tag}.gif")
 # Original community-inspired infographic: use only project-owned character artwork and text.
 W,H=1200,620;im=Image.new('RGB',(W,H),'white');d=ImageDraw.Draw(im)
 def ft(sz):

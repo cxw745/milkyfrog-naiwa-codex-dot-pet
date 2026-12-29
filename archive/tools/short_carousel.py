@@ -1,4 +1,4 @@
-import sys
+import argparse
 from pathlib import Path
 
 from PIL import GifImagePlugin, Image, ImageSequence
@@ -23,9 +23,14 @@ def shorten(source, target):
                 delays.append(min(delay, 2500 - elapsed))
             clock += delay
         assert clock == 16000 and sum(delays) == 10000
-        frames[0].save(target, save_all=True, append_images=frames[1:], duration=delays,
-                       loop=0, optimize=False, disposal=1)
+        with target.open("xb") as output:
+            frames[0].save(output, format="GIF", save_all=True, append_images=frames[1:],
+                           duration=delays, loop=0, optimize=False, disposal=1)
 
 
 if __name__ == "__main__":
-    shorten(Path(sys.argv[1]), Path(sys.argv[2]))
+    parser = argparse.ArgumentParser(description="Shorten a four-slide 16 s GIF to 10 s.")
+    parser.add_argument("source", type=Path)
+    parser.add_argument("target", type=Path)
+    args = parser.parse_args()
+    shorten(args.source, args.target)

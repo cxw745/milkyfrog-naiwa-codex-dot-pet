@@ -1,6 +1,7 @@
 import argparse
 import hashlib
 from io import BytesIO
+import json
 from pathlib import Path
 
 from PIL import Image, ImageChops, ImageSequence
@@ -10,6 +11,25 @@ from action_gallery import LIBRARY, ROOT, STATES, inspect_move, move_labels, req
 CELL = (192, 208)
 SHEET = (1536, 2288)
 EDITIONS = ("A","B","C","hold","outward","inward","alternate")
+IDLE_EDITIONS = {"hold", "outward", "inward", "alternate"}
+
+
+def source_sheet(choice, state):
+    if choice in IDLE_EDITIONS:
+        require(state == "idle", "Idle editions may only replace idle")
+    if choice in EDITIONS:
+        return sheet(choice)
+
+    # 历史版只读取清单内的整图，并在取出指定动作之前核对原件。
+    folder = ROOT / "archive/variants"
+    variants = json.loads((folder / "manifest.json").read_text(encoding="utf-8"))
+    for item in variants:
+        path = folder / item["file"]
+        if choice in {item["id"], item["file"], path.relative_to(ROOT).as_posix()}:
+            require(path.resolve().parent == folder and not path.is_symlink(), path)
+            require(hashlib.sha256(path.read_bytes()).hexdigest() == item["sha256"], path)
+            return sheet(str(path))
+    raise ValueError(f"Unknown edition or archived variant: {choice}")
 
 
 def sheet_path(choice):
@@ -125,7 +145,7 @@ def main():
     parser=argparse.ArgumentParser(description="Preview one replacement row in a new V2 PNG. Never installs it.")
     parser.add_argument("--base",default="C",help="A, B, C, an idle edition or a V2 sheet path")
     source=parser.add_mutually_exclusive_group(required=True)
-    source.add_argument("--source",choices=EDITIONS)
+    source.add_argument("--source", help="A, B, C, an idle edition or a variant ID from archive/variants/manifest.json")
     source.add_argument("--action",help="Chinese or English title, slug, strip file name or repository folder")
     parser.add_argument("--state",choices=sorted(STATES))
     parser.add_argument("--out",type=Path,required=True)
@@ -142,10 +162,8 @@ def main():
     else:
         if not args.state:
             parser.error("--source requires --state")
-        if args.source not in {"A","B","C"} and args.state!="idle":
-            parser.error("Idle editions may only replace idle")
         state=STATES[args.state]
-        other=sheet(args.source)
+        other=source_sheet(args.source, args.state)
         frames=[other.crop(box(state["row"]-1,k)) for k in range(state["frames"])]
     png=assemble(base,frames,state)
     movie=preview(frames,state)

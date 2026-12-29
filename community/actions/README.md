@@ -61,9 +61,9 @@ Reuse an existing trigger. Dot uses only `idle` and `running`. Submit the active
 ## 预览和投稿 · Preview and submit
 
 1. 用上方清单中对应状态的 `frame_durations_ms_observed_mac` 制作循环 `preview.webp` 或 `preview.gif`。例如挥手四帧依次为 140、140、140、280 毫秒。按原尺寸看两轮，确认首尾连贯、身体配色和比例一致、脚掌支点稳定、没有裁切或穿模。
-2. 在动作目录的 `README.md` 写明作者和署名方式、基准版本、状态、动作说明、素材来源、制作工具与许可。只分享有权分发的内容。本人有权授权的贡献按 CC BY-NC-SA 4.0 分享，既有角色与第三方权利除外。
+2. 在动作目录的 `README.md` 写明作者、基准版本、触发状态、改动、来源、工具与许可。仅提交有权分发的内容。新增投稿中本人有权授权的部分采用 [CC BY-NC 4.0](../../LICENSE-ASSETS.md)，既有角色与其他第三方权利除外。请保留作者和来源。商用须另行取得相应权利人同意。
 3. 从自己的 Fork 向 `main` 提交 PR，附动图和检查结果。保留默认图和其他作者的目录。若另做安装测试，在副本中只换目标行，保留空格布局、中性格与 16 个视线格，用官方 Pets 工具验证整张 1536 × 2288 PNG。投稿无需提交整张图。
 
 1. Loop a `preview.webp` or `preview.gif` using the state's `frame_durations_ms_observed_mac` from the manifest. A wave uses 140, 140, 140 and 280 ms. Watch two cycles at native size. Check the seam, colors, proportions, foot contact, clipping and limb overlap.
-2. Credit the author in the move's `README.md`. Include the base edition, state, changes, sources, tools and license. Only submit work you may distribute. Share your own eligible contributions under CC BY-NC-SA 4.0. Existing character and third-party rights are excluded.
+2. Credit the author in the move's `README.md`. Include the base edition, state, changes, sources, tools and license. Submit only work you may distribute. License your eligible new contributions under [CC BY-NC 4.0](../../LICENSE-ASSETS.md). Existing character and third-party rights are excluded. Commercial use requires separate permission.
 3. Open a PR from your fork to `main` with the preview and checks. Preserve the default sheet and other contributors' folders. For optional installation tests, replace only the target row in a copy, preserve padding, neutral gaze and all 16 gaze cells, and validate the full 1536 × 2288 PNG with the official Pets tool. The full sheet is optional.
