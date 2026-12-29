@@ -141,7 +141,7 @@ def design(name,items):
     im = Image.new("RGB",(1680,760),"white")
     width = 1600//len(items)
     for index,(n,cn,en) in enumerate(items):
-        path, = (source/"stills").glob(f"NW_S{n:02d}_*.png")
+        path, = (source / "archive/early-hd/stills").glob(f"NW_S{n:02d}_*.png")
         x = 40+width*index+width//2
         place(im,path.relative_to(source),x,605,width-10,563,True)
         label(im,(x,661),cn,34,True,ink,"mm")

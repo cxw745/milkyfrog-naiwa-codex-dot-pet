@@ -1,40 +1,43 @@
-# CC BY-NC-SA 4.0 · 许可与权利边界
+# 奶蛙的使用与署名 / Using and crediting MilkyFrog
 
-本项目维护者选择 **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International（CC BY-NC-SA 4.0）**，适用于本项目中维护者确实有权授权的动画编排、生成式设计贡献、预览、文档及配套预览脚本。
+[许可摘要](https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hans) · [English](#english) · [正式法律文本](https://creativecommons.org/licenses/by-nc/4.0/legalcode.en)
 
-- [许可摘要（中文版）](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)
-- [许可摘要（英文版）](https://creativecommons.org/licenses/by-nc-sa/4.0/)
-- [完整法律文本](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.en)
+## 可以怎样用
 
-依照许可，可以为非商业目的共享或改编受许可的贡献；须适当署名、提供许可链接、标明改动，传播改编版本时遵循相同或兼容许可。具体条款以完整法律文本为准，不附加限制 CC 许可所允许行为的其他条件。
+当前版本中，维护者有权授权的动画编排、二维设计贡献、动图、文档和配套脚本按 **CC BY-NC 4.0** 分享。你可以在非商业范围内免费使用、复制、修改和分享这些内容。只在自己的设备上使用，无需公开项目。
 
-建议署名信息：**MilkyFrog 奶蛙 · Codex Dot & Pet**，来源 https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet ，CC BY-NC-SA 4.0；如有修改，请依照许可标明。此署名示例不是额外许可条款。
+| 场景 | 怎么做 |
+|---|---|
+| 装到自己的桌宠或 Dot | 可自行使用和调整动作 |
+| 公开分享原图、改版动作或制作教程 | 适当署名，保留已有的版权与许可信息，附来源和许可链接。如有修改，注明改动并保留已有的修改记录 |
+| 公开自己的改版 | 可为自己有权授权的新贡献选择许可。原有内容继续受其适用条款约束，不得限制接收者按原许可使用该内容。无需公开整个应用的源码 |
+| 商业使用 | **事先另行取得相应权利人的同意。** 署名、免费提供下载或公开源码都不会自动取得商用权 |
 
-## 权利边界
+### 可复制的署名
 
-这是独立、非官方的非商业同人项目，不是奶蛙、奶龙或 OpenAI 的授权或官方产品。授权仅覆盖维护者有权授权的项目贡献，不包含原角色形象、第三方商标或其他第三方知识产权；相关权利归各自权利人。本项目不声称拥有原角色 IP，也不能代替权利人授权。使用或分享角色形象所需的其他许可，须依实际权利和适用规则确定。
+> MilkyFrog 奶蛙 · Codex Dot & Pet，作者 cxw745。来源 https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet ，许可 CC BY-NC 4.0 https://creativecommons.org/licenses/by-nc/4.0/ 。改动说明：将向左移动换成闪身步。
 
-非商业限制来自 CC BY-NC-SA 4.0 许可本身。不能将本项目贡献用于商业目的而不取得额外许可；在需要第三方原角色或商标权利人的许可时，也须单独取得。独立预览和展示代码为配套材料，按本项目相同非商业许可分享；未单独采用 MIT 或其他允许商业使用的软件许可。CC 不推荐将其许可用于软件，本仓库不宣称为 OSI 定义的开源软件。
+按实际使用情况修改示例。使用社区作品时请写明对应作者和作品来源。展示 Logo 不能代替署名，署名也不表示原作者为改版背书。
 
-公开信息参考（截至 2026 年 12 月 28 日）：
+### 商业使用和其他权利
 
-- [2026-12-16 媒体报道](https://static.cdsb.com/micropub/Articles/202612/8d17eef29fd12c580d9efda424e91251.html)：报道载有奶龙 IP 方面发布的律师声明，区分商业化运营行为和网友个人非商业二创。
-- [奶蛙网站公司介绍](https://milkyfrog.com/company)：其公开页面表达对非商业二创的支持。
+商业性取决于具体用途，主要为了商业利益或金钱回报的使用不在本许可内。涉及本项目原创贡献时，可以先在[仓库 Issues](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/issues)说明计划使用的素材和用途，申请联系权利人。发出申请不等于获得同意，请勿在公开留言中提供隐私信息。
 
-这些公开说明不能替代对本项目具体素材与使用范围的许可，也不代表权利人确认了本项目。外部原始参考图未收录，详见 [资产来源](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/blob/main/docs/provenance.md)。
+本项目是非官方同人作品，与奶蛙、奶龙和 OpenAI 没有隶属或背书关系。原角色、商标、外部素材与第三方代码、模型保留各自权利。维护者不能代替第三方授权。使用相关形象或内容时，仍需按具体用途取得必要授权。[来源与第三方许可](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/blob/main/docs/provenance.md)
 
----
+### 版本范围
 
-## English notice
+本次调整仅涉及维护者有权许可的内容。原先已按 [CC BY-NC-SA 4.0](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/blob/af491665050ce9ea4d7ee2e48037ae3c2251d8e5/LICENSE-ASSETS.md)授予的权利继续有效。旧版可按取得时的许可使用。第三方另行标明的许可继续有效。配套脚本随本项目按非商业条件分享，未另行授予 MIT 权利。
 
-The maintainer applies **[CC BY-NC-SA 4.0 International](https://creativecommons.org/licenses/by-nc-sa/4.0/)** ([full legal code](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.en)) to project contributions that the maintainer is authorized to license, including animation arrangement, generated design contributions, previews, documentation and ancillary preview scripts. For covered contributions, the license permits noncommercial sharing and adaptation with appropriate attribution, a license link, indication of changes, and distribution of adaptations under the same or a compatible license. The legal code governs; this notice adds no restrictions to permitted uses.
+## English
 
-Suggested attribution: *MilkyFrog 奶蛙 · Codex Dot & Pet*, https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet, CC BY-NC-SA 4.0. Indicate modifications as the license requires. This example does not impose additional license terms.
+This release uses **[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)** for the animation arrangements, design contributions, previews, documentation and supporting scripts the maintainers have authority to license. You may use, copy, adapt and share these materials for noncommercial purposes.
 
-### Boundaries
+- When sharing, credit the author and source, retain applicable notices, link the license and indicate changes. Preserve earlier modification notices. Credit the contributor named in the move folder when using a community contribution.
+- You may choose terms for your own additions, provided they allow recipients to comply with the original license. There is no ShareAlike or source-disclosure requirement. A logo does not replace attribution or imply endorsement.
+- **Obtain separate permission from the relevant rights holders before commercial use.** Public source code and free distribution do not grant commercial rights. You can ask about the project's own contributions via [Issues](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/issues). A request alone does not grant permission.
+- This independent fan project cannot license the underlying character, trademarks, third-party works, code or models. Their own terms and rights continue to apply. Earlier grants under [CC BY-NC-SA 4.0](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/blob/af491665050ce9ea4d7ee2e48037ae3c2251d8e5/LICENSE-ASSETS.md) remain valid. The supporting scripts have no separate MIT grant.
 
-This is an independent, unofficial noncommercial fan project, not a product endorsed or licensed by the original MilkyFrog / Nailong rights holders or OpenAI. The license covers only rights that the maintainer is authorized to grant over the project's contributions. It does not grant rights over the underlying character, trademarks or any other third-party intellectual property, which remain with their respective rights holders. Additional permissions may be necessary for use or distribution.
+> MilkyFrog · Codex Dot & Pet by cxw745. Source https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet . CC BY-NC 4.0 https://creativecommons.org/licenses/by-nc/4.0/ . Changes include a new side step for leftward movement.
 
-The noncommercial condition is part of CC BY-NC-SA 4.0 itself. Commercial use of licensed contributions requires permission beyond this license, and underlying third-party rights may require separate authorization. The ancillary preview and gallery code is subject to the same noncommercial terms; it is not separately MIT-licensed. CC licenses are not recommended for software, and this repository is not described as OSI-defined open-source software.
-
-For context, a [December 16, 2026 report](https://static.cdsb.com/micropub/Articles/202612/8d17eef29fd12c580d9efda424e91251.html) describes a Nailong IP statement distinguishing commercial operations from personal noncommercial fan creations, and a [public MilkyFrog company page](https://milkyfrog.com/company) expresses support for noncommercial fan creations. Neither statement establishes a blanket license or endorsement for this repository. Source reference images are excluded. See [asset provenance](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/blob/main/docs/provenance.md).
+Adapt the credit to describe your own use. The [legal code](https://creativecommons.org/licenses/by-nc/4.0/legalcode.en) governs.

@@ -1,6 +1,6 @@
 # MilkyFrog 奶蛙 · 高清素材库
 
-[安装奶蛙 / Install](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/main#安装指令)　·　[默认 C / Default C](choices/C.png)　·　[25 fps 素材 / Motion files](C-25fps/)　·　[历史档案 / Archive](ARCHIVE.md)
+[安装奶蛙 / Install](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/main#安装指令)　·　[默认动作 / Default](C-25fps/)　·　[可选动作 / Extras](optional-25fps/)　·　[历史档案 / Archive](archive/)
 
 <img src="choices/assets/preview/showcase-372d78a2.webp" width="900" alt="奶蛙九个动作，每屏 2.5 秒 · Nine MilkyFrog actions, 2.5 seconds per slide">
 
@@ -16,7 +16,7 @@ Use [C.png](choices/C.png) for the desktop pet and [C-25fps](C-25fps/) for clips
 | 做视频 / Edit a video | [333 PNGs](C-25fps/frames/) · [时间表 / Timing](C-25fps/motion.csv) |
 | 调整动作 / Edit a move | [关键帧 / Key poses](C-25fps/keys/) · [补帧和导出 / Build tools](C-25fps/tools/) |
 | 选待机与笑法 / Mix gestures | [四种待机 / Four idles](idle/) · [A / B / C](choices/) |
-| 找原画和旧版 / Find earlier art | [早期 13 张原画、关键姿势和动画 / Earlier artwork and loops](ARCHIVE.md) · [旧版 C / C archive](archive/) |
+| 找原画和旧版 / Find earlier art | [早期 13 张原画、74 个关键姿势和 445 帧动画 / Earlier artwork and loops](archive/early-hd/) · [旧版 C / C archive](archive/) |
 | 查外部资料 / Find references | [奶蛙宇宙 / NaiWa-Verse](https://github.com/Nailong-Studio/NaiWa-Verse) · [星图 / Atlas](https://naiwa-verse.pages.dev/atlas.html) · [单项许可 / Item licenses](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/blob/main/docs/provenance.md#naiwa-verse) |
 
 ## 动作怎么换 / Swap one action
@@ -27,4 +27,6 @@ The installable sheet is a 1536 × 2288 transparent PNG with 192 × 208 cells. R
 
 [只替换一行 / Swap one row](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/blob/main/docs/install.md) · [投稿 / Contribute](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/main/community/actions) · [许可范围 / Rights](LICENSE-ASSETS.md)
 
-仅供非商业同人使用。许可仅覆盖作者有权授权的内容。Noncommercial fan work. The license applies only to contributions the authors may license.
+本项目可授权的贡献采用 [CC BY-NC 4.0](LICENSE.md)。非商业分享请署名、附许可链接并注明改动。商用须另行取得相应权利人同意。第三方权利和旧版许可保持有效。
+
+Eligible contributions are available under [CC BY-NC 4.0](LICENSE.md). Credit the author, link the license and mark changes when sharing. Commercial use needs separate permission. Third-party rights and earlier grants remain in effect.

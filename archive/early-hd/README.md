@@ -1,26 +1,10 @@
-# 早期高清原画和节奏 · Earlier MilkyFrog HD artwork
+# 早期高清原画与动画 / Early HD collection
 
-此页保留早期动作、设计原画与四种待机。当前 C 版的完整 25 fps 制作素材请看 [C-25fps](C-25fps/)。
+[高清素材库 / Home](../../README.md) · [历史版本 / Archive](../) · [现行 C / Current C](../../C-25fps/) · [可选动作 / Optional moves](../../optional-25fps/)
 
-This page preserves earlier animation and design studies. [Current C at 25 fps](C-25fps/) · [Home](README.md)
+这套早期素材包含 13 张原画、74 张关键帧和 445 张动画帧。编号 01–09 是九个动作，10 和 11 是额外的待机呼吸循环。当前桌宠用的九种动作见 [C 版制作目录](../../C-25fps/)。
 
-**[下载默认 C · 向外小圈 / Download C · Outward](choices/C.png)**　·　[安装 / Install](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet#安装指令)　·　[上一版 C / Previous C](archive/C-638569fb/)
-
-## 四种待机 · Four idle options
-
-![客户端六帧对比 · Six-frame comparison](idle/choices.gif)
-
-[抱肚 Hold](idle/hold.png) · [向内 Inward](idle/inward.png) · [交替 Alternate](idle/alternate.png) · [向外 Outward](idle/outward.png) · [手部特写、帧与源码 / Close-ups, frames and source](idle/)
-
-## 九个动作，逐项对比 · Compare each action
-
-![A 原定稿 · B 高清版 · C 高清重制](choices/choose-abc.gif)
-
-[九动作总图 · All poses](choices/all-abc.png) · [逐项对比 · Compare loops](choices/) · [C 的 57 帧 · HD frames](client-keys/) · [动作源码 · Motion source](choices/tools/) · [旧 C · Archive](archive/C-b2e02dd5/)
-
-每个动作都能单独选。A 是原定稿修订版，B 是高清版。默认 C 统一了九种动作的配色，待机时双手向外轻揉肚子，工作时托腮思考。
-
-Choose per action. A is the revised original. B is the earlier HD set. The default C matches colors across all nine actions, with small outward belly circles at rest and a chin rub while working.
+This collection contains 13 stills, 74 key poses and 445 animation frames. Loops 10 and 11 are alternate idle studies. Use the [current C library](../../C-25fps/) for the current nine moves.
 
 ## 25 fps 制作素材 · Production loops
 
@@ -52,4 +36,4 @@ A10 和 A11 是附赠的呼吸循环。安装图最后两行仍为 16 个视线�
 
 A10 and A11 are bonus breathing loops. The final two atlas rows retain the 16 gaze directions. The left crawl mirrors the right crawl. S06 is a separate pose study.
 
-仅供非商业同人使用。授权仅覆盖项目有权授予的贡献。Noncommercial fan use, subject to [license and third-party rights](LICENSE-ASSETS.md).
+仅供非商业同人使用。授权仅覆盖项目有权授予的贡献。Noncommercial fan use, subject to [license and third-party rights](../../LICENSE-ASSETS.md).
