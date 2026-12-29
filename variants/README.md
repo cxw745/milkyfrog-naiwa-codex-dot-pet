@@ -1,6 +1,6 @@
 # 选择你的奶蛙 / Choose your MilkyFrog
 
-**[默认 C · 双手向外揉肚 / Default outward circles](../assets/milkyfrog-v2.png)** · [抱肚 Hold](../assets/idle/hold.png) · [向内 Inward](../assets/idle/inward.png) · [交替 Alternate](../assets/idle/alternate.png) · [上一版 C / Previous C](../assets/history/C-132a5bf5.png)
+**[默认 C · 双手向外揉肚 / Default outward circles](../assets/milkyfrog-v2.png)** · [抱肚 Hold](../assets/idle/hold.png) · [向内 Inward](../assets/idle/inward.png) · [交替 Alternate](../assets/idle/alternate.png) · [上一版 C / Previous C](../assets/history/C-638569fb.png)
 
 ![四种待机，最右为默认版 / Four idle options, default on the right](../assets/idle/choices.gif)
 

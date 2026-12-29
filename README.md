@@ -8,7 +8,7 @@ AI 在干活，它在托腮；鼠标靠近，它就笑；<br>
 任务搞定，它笑得往后仰。<br>
 不催进度，只陪你把今天的事情慢慢做好。
 
-<img src="assets/preview/hero-four-screen-638569fb.gif" alt="默认 C 向外揉肚 · 九个动作总览、移动、互动与工作" width="900">
+<img src="assets/preview/hero-four-screen-af66ca7d.gif" alt="默认 C 向外揉肚 · 九个动作总览、移动、互动与工作" width="900">
 
 **[安装与选款](#安装)　·　[目录](#目录)　·　[九动作总图 ↗](assets/gallery/all-abc.png)　·　[English](README.en.md)**
 
@@ -35,7 +35,7 @@ AI 在干活，它在托腮；鼠标靠近，它就笑；<br>
 
 ### 统一配色与四种待机
 
-**最右侧的向外版就是默认 C。** 双手先下再上，轻轻画一个小圈，眨眼后回到抱肚站姿。四款只在待机动作上有区别，都以站立时的奶黄色为准，保留两种笑的表情和稳定的脚位。
+**最右侧的向外版就是默认 C。** 双手先下再上，轻轻画一个小圈。闭眼比上一版提前 0.66 秒，手势和 6.6 秒的循环时长保持不变。四款只在待机动作上有区别。
 
 ![抱肚、向内、交替、向外，按 Mac 客户端六帧时序播放](assets/idle/choices.gif)
 
@@ -91,10 +91,10 @@ A、B、C 分别用 gallery/A.png、gallery/B.png、gallery/C.png，核对 galle
 ## 九种桌宠动作
 
 <div align="center">
-<img src="assets/preview/actions-zh-638569fb.gif" alt="C 版九种动作" width="820">
+<img src="assets/preview/actions-zh-af66ca7d.gif" alt="C 版九种动作" width="820">
 </div>
 
-[单独查看九种动作总览动图](assets/preview/actions-zh-638569fb.gif) · [原版宣传动图](assets/preview/hero.gif)
+[单独查看九种动作总览动图](assets/preview/actions-zh-af66ca7d.gif) · [原版宣传动图](assets/preview/hero.gif)
 
 这些 GIF 按观察到的 Mac 客户端逐帧时长独立循环；它们是素材演示，而不是客户端实录。推荐版悬停俯身捧腹大笑，完成时持续仰笑；保留原有客户端触发规则，不修改客户端。
 
@@ -164,7 +164,7 @@ python mix.py BBBBCBBBA my-frog.png
 
 ### C · 高清重制
 
-![C 高清重制四屏轮播](assets/preview/hero-four-screen-638569fb.gif)
+![C 高清重制四屏轮播](assets/preview/hero-four-screen-af66ca7d.gif)
 
 ### 每秒 25 帧的制作素材
 
@@ -287,7 +287,7 @@ python mix.py BBBBCBBBA my-frog.png
 <div align="center">
 <img src="assets/preview/gaze-directions.png" alt="V2 十六视线方向" width="760">
 <br>
-<img src="assets/preview/gaze-directions-638569fb.gif" alt="视线方向循环演示" width="220">
+<img src="assets/preview/gaze-directions-af66ca7d.gif" alt="视线方向循环演示" width="220">
 </div>
 
 客户端切换到悬停等不使用视线帧的状态时，角色可能突然回正。这属于客户端状态切换限制，并非素材可以完全消除的问题；不需要修改客户端。
@@ -298,7 +298,7 @@ python mix.py BBBBCBBBA my-frog.png
 
 ### 最终精灵图（9动作与16个视线方向）
 
-<div align="center"><img src="assets/preview/final-atlas-638569fb.png" alt="当前 C 版安装图" width="820"></div>
+<div align="center"><img src="assets/preview/final-atlas-af66ca7d.png" alt="当前 C 版安装图" width="820"></div>
 
 [下载原始透明PNG](assets/milkyfrog-v2.png)
 
@@ -363,7 +363,8 @@ python mix.py BBBBCBBBA my-frog.png
 
 ### 历史版本
 
-上一版 C 保留了原配色与抱肚待机。[下载上一版](assets/history/C-132a5bf5.png) · [查看轮播](assets/preview/hero-four-screen-132a5bf5.gif) · [57 张高清原帧](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/hd-assets/archive/C-132a5bf5)
+- 向外小圈，原眨眼时机 · [上一版 C](assets/history/C-638569fb.png) · [轮播](assets/preview/hero-four-screen-638569fb.gif)
+- 原配色与抱肚待机 · [早期 C](assets/history/C-132a5bf5.png) · [轮播](assets/preview/hero-four-screen-132a5bf5.gif) · [57 张高清原帧](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/hd-assets/archive/C-132a5bf5)
 
 [↑ 目录](#目录) · [旧 C 安装图](assets/history/C-b2e02dd5.png) · [旧 C 轮播](assets/gallery/hero-four-screen-b2e02dd5-2500.gif) · [旧 C 逐帧素材与源码](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/hd-assets/archive/C-b2e02dd5) · [此前默认版](assets/history/default-b1946985.png)
 

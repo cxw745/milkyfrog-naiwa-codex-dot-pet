@@ -1,5 +1,11 @@
 # Design evolution / 版本迭代
 
+## C · 眨眼提前一帧 / Earlier blink
+
+向外版的闭眼时刻从 2.34 秒提前到 1.68 秒，六帧手部轨迹不变。[上一版安装图](assets/history/C-638569fb.png)
+
+The outward edition now closes its eyes at 1.68 seconds instead of 2.34 seconds. Hand motion is unchanged in all six frames. [Previous sheet](assets/history/C-638569fb.png)
+
 ## C · 向外小圈 / Outward belly circles
 
 [默认版](assets/milkyfrog-v2.png)与[向外版](assets/idle/outward.png)为同一张图。双手先下再上，轻揉一圈，同时自然眨眼。六帧共 6.6 秒。九种动作统一配色，俯笑时保持脚掌固定。Dot 空闲时使用第 1 行，工作时使用第 8 行。保留 [上一版 C](assets/history/C-132a5bf5.png) 和[其他待机选项](README.md#统一配色与四种待机)。
