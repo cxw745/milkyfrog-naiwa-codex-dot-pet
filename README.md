@@ -1,51 +1,28 @@
-# 奶蛙高清素材库 · MilkyFrog HD
+# MilkyFrog 奶蛙 · 高清素材库
 
-**[下载默认 C · 向外小圈 / Download C · Outward](choices/C.png)**　·　[安装 / Install](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet#安装指令)　·　[上一版 C / Previous C](archive/C-638569fb/)
+[安装奶蛙 / Install](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/main#安装指令)　·　[默认 C / Default C](choices/C.png)　·　[25 fps 素材 / Motion files](C-25fps/)　·　[历史档案 / Archive](ARCHIVE.md)
 
-## 四种待机 · Four idle options
+<img src="choices/assets/preview/showcase-372d78a2.webp" width="900" alt="奶蛙九个动作，每屏 2.5 秒 · Nine MilkyFrog actions, 2.5 seconds per slide">
 
-![客户端六帧对比 · Six-frame comparison](idle/choices.gif)
+**想装到桌面，取 [C.png](choices/C.png)。想剪视频、做贴纸或改动作，取 [C-25fps](C-25fps/)。** 所有文件均可单独下载。默认 C 双手向外揉肚子，工作时托腮，鼠标悬停时捧腹笑，完成时仰头笑。
 
-[抱肚 Hold](idle/hold.png) · [向内 Inward](idle/inward.png) · [交替 Alternate](idle/alternate.png) · [向外 Outward](idle/outward.png) · [手部特写、帧与源码 / Close-ups, frames and source](idle/)
+Use [C.png](choices/C.png) for the desktop pet and [C-25fps](C-25fps/) for clips, stickers and edits. The default C rubs its belly at rest, props up its chin while working, bends forward laughing on hover and throws its head back when a result is ready.
 
-## 九个动作，逐项对比 · Compare each action
+| 想做什么 / Goal | 取用位置 / Files |
+|---|---|
+| 保持安装图的原始姿势 / Match the installed poses | [57 张透明原帧 · 768 × 832](client-keys/) |
+| 看高清成片 / Watch the loops | [Animated WebP](C-25fps/webp/) · [GIF](C-25fps/gif/) |
+| 做视频 / Edit a video | [333 PNGs](C-25fps/frames/) · [时间表 / Timing](C-25fps/motion.csv) |
+| 调整动作 / Edit a move | [关键帧 / Key poses](C-25fps/keys/) · [补帧和导出 / Build tools](C-25fps/tools/) |
+| 选待机与笑法 / Mix gestures | [四种待机 / Four idles](idle/) · [A / B / C](choices/) |
+| 找原画和旧版 / Find earlier art | [早期 13 张原画、关键姿势和动画 / Earlier artwork and loops](ARCHIVE.md) · [旧版 C / C archive](archive/) |
 
-![A 原定稿 · B 高清版 · C 高清重制](choices/choose-abc.gif)
+## 动作怎么换 / Swap one action
 
-[九动作总图 · All poses](choices/all-abc.png) · [逐项对比 · Compare loops](choices/) · [C 的 57 帧 · HD frames](client-keys/) · [动作源码 · Motion source](choices/tools/) · [旧 C · Archive](archive/C-b2e02dd5/)
+安装图固定为 1536 × 2288 透明 PNG，每格 192 × 208。只换目标状态的有效帧，保留中性格和视线。高清演示使用独立节奏，桌宠与 Dot 的触发和时长由客户端决定。
 
-每个动作都能单独选。A 是原定稿修订版，B 是高清版。默认 C 统一了九种动作的配色，待机时双手向外轻揉肚子，工作时托腮思考。
+The installable sheet is a 1536 × 2288 transparent PNG with 192 × 208 cells. Replace only the active cells of the chosen state. Keep the neutral cell and gaze rows. The client controls playback timing and triggers. The HD loops use a separate timeline.
 
-Choose per action. A is the revised original. B is the earlier HD set. The default C matches colors across all nine actions, with small outward belly circles at rest and a chin rub while working.
+[只替换一行 / Swap one row](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/blob/main/docs/install.md) · [投稿 / Contribute](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/main/community/actions) · [许可范围 / Rights](LICENSE-ASSETS.md)
 
-## 25 fps 制作素材 · Production loops
-
-**[安装奶蛙 · Install MilkyFrog](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/main)**　·　[动作视频 · Showreel](preview.mp4)　·　[逐帧时序 · Timing](motion.csv)
-
-这里的素材可以按动作单独取用。站立画布为 1024 × 1536，爬行为 1536 × 1024。每秒 25 帧，每帧 40 毫秒。客户端另有固定的帧数和时序。
-
-Pick individual files below. The 25 fps loops use a 1024 × 1536 canvas for standing poses and 1536 × 1024 for crawling. The installable atlas uses the client's own timing.
-
-![74 张关键帧 · 74 key poses](keyframes.png)
-
-| 动作 · Motion | GIF | WebP | 关键帧 · Keys | 全帧 · Frames |
-|---|---|---|---|---|
-| 01 抱腹眨眼 · Idle | [GIF](gif/NW_A01_抱腹眨眼.gif) | [WebP](webp/NW_A01_抱腹眨眼.webp) | [7](keys/NW_A01_抱腹眨眼) | [40](frames/NW_A01_抱腹眨眼) |
-| 02 向右爬行 · Crawl right | [GIF](gif/NW_A02_向右爬行.gif) | [WebP](webp/NW_A02_向右爬行.webp) | [8](keys/NW_A02_向右爬行) | [32](frames/NW_A02_向右爬行) |
-| 03 向左爬行 · Crawl left | [GIF](gif/NW_A03_向左爬行.gif) | [WebP](webp/NW_A03_向左爬行.webp) | [8](keys/NW_A03_向左爬行) | [32](frames/NW_A03_向左爬行) |
-| 04 挥手 · Wave | [GIF](gif/NW_A04_挥手.gif) | [WebP](webp/NW_A04_挥手.webp) | [4](keys/NW_A04_挥手) | [28](frames/NW_A04_挥手) |
-| 05 弯腰笑 · Belly laugh | [GIF](gif/NW_A05_弯腰笑.gif) | [WebP](webp/NW_A05_弯腰笑.webp) | [5](keys/NW_A05_弯腰笑) | [29](frames/NW_A05_弯腰笑) |
-| 06 沮丧 · Head down | [GIF](gif/NW_A06_沮丧.gif) | [WebP](webp/NW_A06_沮丧.webp) | [8](keys/NW_A06_沮丧) | [56](frames/NW_A06_沮丧) |
-| 07 摊手 · Palms up | [GIF](gif/NW_A07_摊手.gif) | [WebP](webp/NW_A07_摊手.webp) | [6](keys/NW_A07_摊手) | [40](frames/NW_A07_摊手) |
-| 08 托腮 · Thinking | [GIF](gif/NW_A08_托腮眨眼.gif) | [WebP](webp/NW_A08_托腮眨眼.webp) | [6](keys/NW_A08_托腮眨眼) | [40](frames/NW_A08_托腮眨眼) |
-| 09 仰头笑 · Head-back laugh | [GIF](gif/NW_A09_仰头笑.gif) | [WebP](webp/NW_A09_仰头笑.webp) | [6](keys/NW_A09_仰头笑) | [36](frames/NW_A09_仰头笑) |
-| 10 待机 A · Idle A | [GIF](gif/NW_A10_抱腹待机A.gif) | [WebP](webp/NW_A10_抱腹待机A.webp) | [8](keys/NW_A10_抱腹待机A) | [48](frames/NW_A10_抱腹待机A) |
-| 11 待机 B · Idle B | [GIF](gif/NW_A11_抱腹待机B.gif) | [WebP](webp/NW_A11_抱腹待机B.webp) | [8](keys/NW_A11_抱腹待机B) | [64](frames/NW_A11_抱腹待机B) |
-
-[13 张透明静帧 · 13 transparent stills](stills)　·　[校验值 · SHA-256](stills.csv)
-
-A10 和 A11 是附赠的呼吸循环。安装图最后两行仍为 16 个视线方向。左爬动画使用右爬的镜像，S06 单独保留为左爬姿势参考。
-
-A10 and A11 are bonus breathing loops. The final two atlas rows retain the 16 gaze directions. The left crawl mirrors the right crawl. S06 is a separate pose study.
-
-仅供非商业同人使用。授权仅覆盖项目有权授予的贡献。Noncommercial fan use, subject to [license and third-party rights](LICENSE-ASSETS.md).
+仅供非商业同人使用。许可仅覆盖作者有权授权的内容。Noncommercial fan work. The license applies only to contributions the authors may license.

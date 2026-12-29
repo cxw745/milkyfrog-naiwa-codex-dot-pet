@@ -3,7 +3,7 @@ import json
 import sys
 from pathlib import Path
 
-from PIL import Image
+from PIL import Image, ImageChops
 
 root = Path(__file__).resolve().parents[1]
 assets = root / "assets"
@@ -31,6 +31,9 @@ for row, count in enumerate(counts):
             with Image.open(source / "idle/frames/idle/01.png") as neutral:
                 atlas.paste(neutral.reduce(4),(6*192,0))
 
+with Image.open(root / "C.png") as master:
+    if ImageChops.difference(master, atlas).getbbox(alpha_only=False):
+        raise ValueError("重新组装的画面与 C.png 不一致")
 atlas.save(assets / "milkyfrog-v2.png",optimize=True)
 (assets / "hd-frames.json").write_text(json.dumps(frames,ensure_ascii=False,indent=2)+"\n")
 assert hashlib.sha256((assets / "milkyfrog-v2.png").read_bytes()).digest() == hashlib.sha256((root / "C.png").read_bytes()).digest()

@@ -1,6 +1,8 @@
 # 奶蛙 · 九个动作分别选 / Mix nine actions
 
-<img src="assets/preview/hero-four-screen.gif" alt="C · 高清重制 / Remaster" width="900">
+<img src="assets/preview/showcase-372d78a2.webp" alt="C · 高清重制 / Remaster" width="900">
+
+[高清 GIF / Full GIF](assets/preview/showcase-6a463e39.gif) · [完整动画帧 / 25 fps](../C-25fps/) · [早期轮播 / Previous carousel](assets/preview/hero-four-screen.gif)
 
 **[A 原定稿 / Original](A.png)　·　[B 高清版 / HD](B.png)　·　[C 默认向外小圈 / Default outward](C.png)**
 
