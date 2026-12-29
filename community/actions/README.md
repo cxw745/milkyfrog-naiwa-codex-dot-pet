@@ -1,0 +1,44 @@
+# 奶蛙动作投稿指南 · Share a MilkyFrog move
+
+[中文首页](../../README.md) · [English home](../../README.en.md) · [帧数与时序 / Frame timing](../../assets/sprite-manifest.json) · [许可 / License](../../LICENSE-ASSETS.md)
+
+每个动作单独建目录。以下是一个比耶动作的文件布局示例，用户名和动作名请换成自己的。  
+Use one folder per move. Replace the example username and move name with your own.
+
+```text
+community/actions/momo/waving/peace-sign/
+├── 01.png
+├── 02.png
+├── 03.png
+├── 04.png
+├── preview.webp
+└── README.md
+```
+
+## 选一个状态 · Pick a state
+
+| 行 / Row | 目录名 / State | 默认动作 / Default | 帧数 / PNGs |
+|---|---|---|---:|
+| 1 | `idle` | 揉肚子 / Belly rub | 6 |
+| 2 | `running-right` | 向右爬 / Crawl right | 8 |
+| 3 | `running-left` | 向左爬 / Crawl left | 8 |
+| 4 | `waving` | 挥手 / Wave | 4 |
+| 5 | `jumping` | 俯身捧腹笑 / Belly laugh | 5 |
+| 6 | `failed` | 低头沮丧 / Feeling down | 8 |
+| 7 | `waiting` | 摊手 / Open palms | 6 |
+| 8 | `running` | 托腮 / Thinking | 6 |
+| 9 | `review` | 仰头笑 / Laugh out loud | 6 |
+
+新动作复用已有触发条件。Dot 只用 `idle` 和 `running`。每张图为 192 × 208 透明 RGBA PNG，按播放顺序从 `01.png` 编号，只交有效帧。可选 `hd/` 保存同名高清源帧，推荐 768 × 832。请直接提交文件，方便大家逐帧取用。
+
+Reuse an existing trigger. Dot uses only `idle` and `running`. Submit the active frames as transparent 192 × 208 RGBA PNGs numbered from `01.png` in playback order. Optional HD originals can use matching names in `hd/` at 768 × 832. Commit individual files so others can reuse them.
+
+## 预览和投稿 · Preview and submit
+
+1. 用上方清单中对应状态的 `frame_durations_ms_observed_mac` 制作循环 `preview.webp` 或 `preview.gif`。例如挥手四帧依次为 140、140、140、280 毫秒。按原尺寸看两轮，确认首尾连贯、身体配色和比例一致、脚掌支点稳定、没有裁切或穿模。
+2. 在动作目录的 `README.md` 写明作者和署名方式、基准版本、状态、动作说明、素材来源、制作工具与许可。只分享有权分发的内容。本人有权授权的贡献按 CC BY-NC-SA 4.0 分享，既有角色与第三方权利除外。
+3. 从自己的 Fork 向 `main` 提交 PR，附动图和检查结果。保留默认图和其他作者的目录。若另做安装测试，在副本中只换目标行，保留空格布局、中性格与 16 个视线格，用官方 Pets 工具验证整张 1536 × 2288 PNG。投稿无需提交整张图。
+
+1. Loop a `preview.webp` or `preview.gif` using the state's `frame_durations_ms_observed_mac` from the manifest. A wave uses 140, 140, 140 and 280 ms. Watch two cycles at native size. Check the seam, colors, proportions, foot contact, clipping and limb overlap.
+2. Credit the author in the move's `README.md`. Include the base edition, state, changes, sources, tools and license. Only submit work you may distribute. Share your own eligible contributions under CC BY-NC-SA 4.0. Existing character and third-party rights are excluded.
+3. Open a PR from your fork to `main` with the preview and checks. Preserve the default sheet and other contributors' folders. For optional installation tests, replace only the target row in a copy, preserve padding, neutral gaze and all 16 gaze cells, and validate the full 1536 × 2288 PNG with the official Pets tool. The full sheet is optional.

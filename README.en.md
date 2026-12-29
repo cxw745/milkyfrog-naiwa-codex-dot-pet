@@ -75,6 +75,16 @@ Verify the selection. If a step is unavailable, explain what remains and give me
 
 Example first line: `My choice: B with C for the belly laugh and A for the head-back laugh, on both desktop and Dot.` Dot uses only idle and thinking, so the two laughs appear on the desktop pet.
 
+## Share a new move
+
+What can your frog do? **One action is enough.** Try swapping the wave for a peace sign while keeping the other eight actions and all gaze directions.
+
+1. Fork the repository. Under [community/actions/](community/actions/), create `your-github-name/state/move-name/`, for example `momo/waving/peace-sign/`.
+2. Add transparent **192 × 208** PNG frames numbered from `01.png`, a looping `preview.webp` or `preview.gif`, and a `README.md` with your credit, sources, base edition and changes. Optional HD frames go in `hd/`.
+3. Open a pull request against `main` and show the animation. Keep existing files intact and use an existing state. A wave needs four frames. See the [frame counts and example](community/actions/) for all nine actions.
+
+**Copy to your Agent**　Read community/actions/README.md and prepare transparent frames, a looping preview and submission notes for my move. Check dimensions, frame count and the loop transition. Show me the preview first and keep the default frog intact.
+
 ## Contents
 
 | Looking for | Jump to |

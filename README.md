@@ -77,6 +77,16 @@ A、B、C 分别用 gallery/A.png、gallery/B.png、gallery/C.png，核对 galle
 
 例如，第一行写 `我的选择：以 B 为主，俯笑用 C，仰笑用 A，桌宠和 Dot 都启用`。Dot 只使用待机和托腮，两个笑的变化只在桌宠里可见。
 
+## 一起给奶蛙加动作
+
+奶家人，你家蛙还会啥？欢迎把自制动作分享给大家。**只做一个动作也能投稿**，比如把挥手换成比耶，其余八个动作和视线照旧。
+
+1. Fork 仓库，在 [community/actions/](community/actions/) 下新建 `你的GitHub用户名/状态名/动作名/`，例如 `momo/waving/peace-sign/`。
+2. 放入透明 PNG 单帧（每张 **192 × 208**，从 `01.png` 连续编号）、循环预览 `preview.webp` 或 `preview.gif`，再附一份 `README.md` 说明作者、来源、基于哪一版和改了什么。高清源帧可另放 `hd/`。
+3. 对 `main` 发起 Pull Request，贴上动图。保留原版文件，按现有状态提交。挥手需要 4 帧，其他动作见[九种动作帧数和投稿示例](community/actions/)。
+
+**复制给 Agent**　请读仓库的 community/actions/README.md，按我指定的动作准备透明逐帧图、循环预览和投稿说明。检查尺寸、帧数和循环衔接，先让我看效果，保留默认奶蛙。
+
 ## 目录
 
 | 想看什么 | 直接前往 |
