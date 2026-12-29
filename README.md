@@ -57,7 +57,7 @@ https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet
 
 ## 可选动作库
 
-下表中的动作可单独选用。点预览取单帧，点文件名取动作条。想换动作时，给 Agent 发仓库链接、动作名和目标状态就行。
+第一排是四种待机手势，后面是 11 个新动作。想让它完成任务后跳俄罗斯蹲踢，或者往左移动时来个闪身步？把仓库链接、动作名和触发时机发给 Agent 就行。点动图取单帧，点文件名取动作条，点 **25 fps** 看流畅版。
 
 <!-- BEGIN ACTION GALLERY -->
 <table>
@@ -67,6 +67,23 @@ https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet
 <td align="center" width="25%"><a href="community/actions/cxw745/idle/alternate/"><img src="community/actions/cxw745/idle/alternate/preview.webp" width="192" alt="交替揉肚"></a><br><b>交替揉肚</b><br><a href="community/actions/cxw745/idle/alternate/alternate.png"><code>alternate.png</code></a><br><a href="community/actions/cxw745/idle/alternate/">idle</a><br><sub>@cxw745</sub></td>
 <td align="center" width="25%"><a href="community/actions/cxw745/idle/outward/"><img src="community/actions/cxw745/idle/outward/preview.webp" width="192" alt="向外揉肚"></a><br><b>向外揉肚</b><br><a href="community/actions/cxw745/idle/outward/outward.png"><code>outward.png</code></a><br><a href="community/actions/cxw745/idle/outward/">idle</a><br><sub>@cxw745</sub></td>
 </tr>
+<tr>
+<td align="center" width="25%"><a href="community/actions/cxw745/idle/cat-groom/"><img src="community/actions/cxw745/idle/cat-groom/preview.webp" width="192" alt="猫式梳洗"></a><br><b>猫式梳洗</b><br><a href="community/actions/cxw745/idle/cat-groom/cat-groom.png"><code>cat-groom.png</code></a><br><a href="community/actions/cxw745/idle/cat-groom/">idle</a> · <a href="community/actions/cxw745/idle/cat-groom/smooth.webp">25 fps</a><br><sub>@cxw745</sub></td>
+<td align="center" width="25%"><a href="community/actions/cxw745/running-right/cross-step-kick/"><img src="community/actions/cxw745/running-right/cross-step-kick/preview.webp" width="192" alt="浪子踢球"></a><br><b>浪子踢球</b><br><a href="community/actions/cxw745/running-right/cross-step-kick/cross-step-kick.png"><code>cross-step-kick.png</code></a><br><a href="community/actions/cxw745/running-right/cross-step-kick/">running-right</a> · <a href="community/actions/cxw745/running-right/cross-step-kick/smooth.webp">25 fps</a><br><sub>@cxw745</sub></td>
+<td align="center" width="25%"><a href="community/actions/cxw745/running-left/flash-step/"><img src="community/actions/cxw745/running-left/flash-step/preview.webp" width="192" alt="闪身步"></a><br><b>闪身步</b><br><a href="community/actions/cxw745/running-left/flash-step/flash-step.png"><code>flash-step.png</code></a><br><a href="community/actions/cxw745/running-left/flash-step/">running-left</a> · <a href="community/actions/cxw745/running-left/flash-step/smooth.webp">25 fps</a><br><sub>@cxw745</sub></td>
+<td align="center" width="25%"><a href="community/actions/cxw745/waving/squat-peace/"><img src="community/actions/cxw745/waving/squat-peace/preview.webp" width="192" alt="M字蹲吐舌比耶"></a><br><b>M字蹲吐舌比耶</b><br><a href="community/actions/cxw745/waving/squat-peace/squat-peace.png"><code>squat-peace.png</code></a><br><a href="community/actions/cxw745/waving/squat-peace/">waving</a> · <a href="community/actions/cxw745/waving/squat-peace/smooth.webp">25 fps</a><br><sub>@cxw745</sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="community/actions/cxw745/jumping/one-foot-hop/"><img src="community/actions/cxw745/jumping/one-foot-hop/preview.webp" width="192" alt="虎哥单脚跳"></a><br><b>虎哥单脚跳</b><br><a href="community/actions/cxw745/jumping/one-foot-hop/one-foot-hop.png"><code>one-foot-hop.png</code></a><br><a href="community/actions/cxw745/jumping/one-foot-hop/">jumping</a> · <a href="community/actions/cxw745/jumping/one-foot-hop/smooth.webp">25 fps</a><br><sub>@cxw745</sub></td>
+<td align="center" width="25%"><a href="community/actions/cxw745/failed/gasp/"><img src="community/actions/cxw745/failed/gasp/preview.webp" width="192" alt="抱头惊讶"></a><br><b>抱头惊讶</b><br><a href="community/actions/cxw745/failed/gasp/gasp.png"><code>gasp.png</code></a><br><a href="community/actions/cxw745/failed/gasp/">failed</a> · <a href="community/actions/cxw745/failed/gasp/smooth.webp">25 fps</a><br><sub>@cxw745</sub></td>
+<td align="center" width="25%"><a href="community/actions/cxw745/waiting/bear-shake/"><img src="community/actions/cxw745/waiting/bear-shake/preview.webp" width="192" alt="狗熊哆嗦毛"></a><br><b>狗熊哆嗦毛</b><br><a href="community/actions/cxw745/waiting/bear-shake/bear-shake.png"><code>bear-shake.png</code></a><br><a href="community/actions/cxw745/waiting/bear-shake/">waiting</a> · <a href="community/actions/cxw745/waiting/bear-shake/smooth.webp">25 fps</a><br><sub>@cxw745</sub></td>
+<td align="center" width="25%"><a href="community/actions/cxw745/running/crossover/"><img src="community/actions/cxw745/running/crossover/preview.webp" width="192" alt="胯下运球"></a><br><b>胯下运球</b><br><a href="community/actions/cxw745/running/crossover/crossover.png"><code>crossover.png</code></a><br><a href="community/actions/cxw745/running/crossover/">running</a> · <a href="community/actions/cxw745/running/crossover/smooth.webp">25 fps</a><br><sub>@cxw745</sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="community/actions/cxw745/running/shadow-shuffle/"><img src="community/actions/cxw745/running/shadow-shuffle/preview.webp" width="192" alt="影流之主"></a><br><b>影流之主</b><br><a href="community/actions/cxw745/running/shadow-shuffle/shadow-shuffle.png"><code>shadow-shuffle.png</code></a><br><a href="community/actions/cxw745/running/shadow-shuffle/">running</a> · <a href="community/actions/cxw745/running/shadow-shuffle/smooth.webp">25 fps</a><br><sub>@cxw745</sub></td>
+<td align="center" width="25%"><a href="community/actions/cxw745/running/squat-kick/"><img src="community/actions/cxw745/running/squat-kick/preview.webp" width="192" alt="俄罗斯蹲踢"></a><br><b>俄罗斯蹲踢</b><br><a href="community/actions/cxw745/running/squat-kick/squat-kick.png"><code>squat-kick.png</code></a><br><a href="community/actions/cxw745/running/squat-kick/">running</a> · <a href="community/actions/cxw745/running/squat-kick/smooth.webp">25 fps</a><br><sub>@cxw745</sub></td>
+<td align="center" width="25%"><a href="community/actions/cxw745/review/shoulder-bump/"><img src="community/actions/cxw745/review/shoulder-bump/preview.webp" width="192" alt="铁山靠"></a><br><b>铁山靠</b><br><a href="community/actions/cxw745/review/shoulder-bump/shoulder-bump.png"><code>shoulder-bump.png</code></a><br><a href="community/actions/cxw745/review/shoulder-bump/">review</a> · <a href="community/actions/cxw745/review/shoulder-bump/smooth.webp">25 fps</a><br><sub>@cxw745</sub></td>
+</tr>
 </table>
 <!-- END ACTION GALLERY -->
 
@@ -75,6 +92,8 @@ https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet
 ### 只换一个动作
 
 > 保留 C 版的奶蛙，把任务完成时的仰笑换成 B 版。其他动作和视线别动，先给我看动图。
+
+> 用这个仓库的奶蛙，把向左移动换成「闪身步」，其他动作和视线不变。先发我动图，等我确认再安装。
 
 也可以说“把动作库里的某个动作换到托腮那一行”。有对应帧数的适配版时可以跨状态使用。每次都先输出一张新 PNG 和一份循环预览。[操作示例](docs/install.md#单独换一个动作)
 

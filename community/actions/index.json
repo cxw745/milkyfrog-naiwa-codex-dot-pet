@@ -58,5 +58,203 @@
     ],
     "file": "outward.png",
     "smooth": false
+  },
+  {
+    "author": "cxw745",
+    "state": "idle",
+    "name": "cat-groom",
+    "zh": "猫式梳洗",
+    "en": "Cat grooming",
+    "path": "community/actions/cxw745/idle/cat-groom",
+    "frames": 6,
+    "preview": "preview.webp",
+    "frame_counts": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "file": "cat-groom.png",
+    "smooth": true
+  },
+  {
+    "author": "cxw745",
+    "state": "running-right",
+    "name": "cross-step-kick",
+    "zh": "浪子踢球",
+    "en": "Cross-step kick",
+    "path": "community/actions/cxw745/running-right/cross-step-kick",
+    "frames": 8,
+    "preview": "preview.webp",
+    "frame_counts": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "file": "cross-step-kick.png",
+    "smooth": true
+  },
+  {
+    "author": "cxw745",
+    "state": "running-left",
+    "name": "flash-step",
+    "zh": "闪身步",
+    "en": "Side step",
+    "path": "community/actions/cxw745/running-left/flash-step",
+    "frames": 8,
+    "preview": "preview.webp",
+    "frame_counts": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "file": "flash-step.png",
+    "smooth": true
+  },
+  {
+    "author": "cxw745",
+    "state": "waving",
+    "name": "squat-peace",
+    "zh": "M字蹲吐舌比耶",
+    "en": "Squat and double peace",
+    "path": "community/actions/cxw745/waving/squat-peace",
+    "frames": 4,
+    "preview": "preview.webp",
+    "frame_counts": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "file": "squat-peace.png",
+    "smooth": true
+  },
+  {
+    "author": "cxw745",
+    "state": "jumping",
+    "name": "one-foot-hop",
+    "zh": "虎哥单脚跳",
+    "en": "One-foot hop",
+    "path": "community/actions/cxw745/jumping/one-foot-hop",
+    "frames": 5,
+    "preview": "preview.webp",
+    "frame_counts": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "file": "one-foot-hop.png",
+    "smooth": true
+  },
+  {
+    "author": "cxw745",
+    "state": "failed",
+    "name": "gasp",
+    "zh": "抱头惊讶",
+    "en": "Hands-on-head gasp",
+    "path": "community/actions/cxw745/failed/gasp",
+    "frames": 8,
+    "preview": "preview.webp",
+    "frame_counts": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "file": "gasp.png",
+    "smooth": true
+  },
+  {
+    "author": "cxw745",
+    "state": "waiting",
+    "name": "bear-shake",
+    "zh": "狗熊哆嗦毛",
+    "en": "Shoulder shake",
+    "path": "community/actions/cxw745/waiting/bear-shake",
+    "frames": 6,
+    "preview": "preview.webp",
+    "frame_counts": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "file": "bear-shake.png",
+    "smooth": true
+  },
+  {
+    "author": "cxw745",
+    "state": "running",
+    "name": "crossover",
+    "zh": "胯下运球",
+    "en": "Between-the-legs dribble",
+    "path": "community/actions/cxw745/running/crossover",
+    "frames": 6,
+    "preview": "preview.webp",
+    "frame_counts": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "file": "crossover.png",
+    "smooth": true
+  },
+  {
+    "author": "cxw745",
+    "state": "running",
+    "name": "shadow-shuffle",
+    "zh": "影流之主",
+    "en": "Side-to-side shuffle",
+    "path": "community/actions/cxw745/running/shadow-shuffle",
+    "frames": 6,
+    "preview": "preview.webp",
+    "frame_counts": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "file": "shadow-shuffle.png",
+    "smooth": true
+  },
+  {
+    "author": "cxw745",
+    "state": "running",
+    "name": "squat-kick",
+    "zh": "俄罗斯蹲踢",
+    "en": "Cossack squat kick",
+    "path": "community/actions/cxw745/running/squat-kick",
+    "frames": 6,
+    "preview": "preview.webp",
+    "frame_counts": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "file": "squat-kick.png",
+    "smooth": true
+  },
+  {
+    "author": "cxw745",
+    "state": "review",
+    "name": "shoulder-bump",
+    "zh": "铁山靠",
+    "en": "Shoulder bump",
+    "path": "community/actions/cxw745/review/shoulder-bump",
+    "frames": 6,
+    "preview": "preview.webp",
+    "frame_counts": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "file": "shoulder-bump.png",
+    "smooth": true
   }
 ]

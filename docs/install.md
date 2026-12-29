@@ -33,9 +33,12 @@
 ```bash
 python3 tools/equip.py --base C --source B --state review --out my-laugh.png
 python3 tools/equip.py --base C --action inward --state idle --out my-idle.png
+python3 tools/equip.py --base C --action 闪身步 --state running-left --out my-step.png
+python3 tools/equip.py --base C --action squat-kick --state review --out my-kick.png
 ```
 
 - 第一条只换结果时的仰笑。第二条把向外揉换成向内揉。已有自选安装图时，`--base` 可以是它的本地路径。
+- 第三条把向左移动换成[闪身步](../community/actions/cxw745/running-left/flash-step/)。第四条选[俄罗斯蹲踢](../community/actions/cxw745/running/squat-kick/)的六格适配版，任务完成时播放。11 个新动作都提供 4、5、6、8 格四种长度。
 - `--action` 接受[动作清单](../community/actions/index.json)中的中文名、英文名、短名、动作条文件名或完整目录。例如 `向内揉肚`、`"Inward circles"`、`inward` 和 `inward.png` 指向同一套手势。遇到重名请用完整目录。省略 `--state` 时沿用建议状态。
 - 只替换目标状态的有效格。不同状态需要的帧数不同时，取投稿目录中预先制作的 `fits/帧数.png`。缺少对应文件就先做适配预览，不能截掉动作或改变状态数。
 - 适配到 Dot 时只选 `idle` 或 `running`。例如把原来的思考换掉时选 `running`。桌宠的悬停状态 ID 是 `jumping`，默认画面是捧腹笑。
@@ -52,6 +55,6 @@ Use this guide with an agent that supports custom Pets. Preserve the existing id
 
 ### Swap a single move
 
-Run the [commands above](#单独换一个动作) from the repository root with Python 3.10+ and Pillow 11.3–13. The first borrows the B result laugh. The second changes the idle to inward circles. Both write a new sheet and a WebP preview without contacting an account. A local sheet path also works for `--base`.
+Run the [commands above](#单独换一个动作) from the repository root with Python 3.10+ and Pillow 11.3–13. They demonstrate the B result laugh, inward circles at rest, a [side step](../community/actions/cxw745/running-left/flash-step/) for left travel and a [squat kick](../community/actions/cxw745/running/squat-kick/) on completion. Each writes a new sheet and a WebP preview without contacting an account. A local sheet path also works for `--base`.
 
 Use a Chinese or English title, slug, strip filename or full directory from the [index](../community/actions/index.json) with `--action`. For example, `"Inward circles"`, `向内揉肚`, `inward` and `inward.png` select the same gesture. Specify a directory when names collide. Omit `--state` to keep the suggested state. A target with a different frame count needs an authored `fits/<count>.png` strip. Preserve all other cells. Validate the result with official Pets tools before installing. For Dot, target only `idle` or `running`.
