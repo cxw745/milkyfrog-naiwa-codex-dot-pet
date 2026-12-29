@@ -113,7 +113,7 @@ https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet
 | 执行任务 | [托腮思考](assets/preview/running.gif) | `running` | 6 | 0.82 秒 |
 | 结果就绪 | [仰头大笑](assets/preview/review.gif) | `review` | 6 | 1.03 秒 |
 
-**工作时怎么又抱肚子了？** 表里写的是每个动作播一轮的时间。Mac 桌宠有时只托腮几轮就回到待机，此时任务可能仍在进行。看任务是否结束，请以对话里的状态为准。
+**工作时怎么又抱肚子了？** 表里写的是每个动作播一轮的时间。部分 Mac 版本只托腮几轮就回到待机，眼睛也会重新看向鼠标。任务进度以对话为准。[查看托腮、待机和视线的区别](docs/design.md#工作时的托腮与视线)
 
 ## Dot
 

@@ -113,7 +113,7 @@ This 25 fps grid loops every 4.48 seconds. Every move completes at least one cyc
 | Working | [Chin rub](assets/preview/running.gif) | `running` | 6 | 0.82 s |
 | Result ready | [Head-back laugh](assets/preview/review.gif) | `review` | 6 | 1.03 s |
 
-**Why is MilkyFrog rubbing its belly while a task is running?** The times above cover one cycle. On Mac the desktop pet may play a few chin rubs and return to idle while work continues. Check the conversation for task status.
+**Why is MilkyFrog rubbing its belly while a task is running?** The times above cover one cycle. Some Mac versions return to idle and cursor tracking after a few chin rubs. Check the conversation for task status. [Compare the work, idle and gaze frames](docs/design.md#working-idle-and-cursor-tracking)
 
 ## Dot
 

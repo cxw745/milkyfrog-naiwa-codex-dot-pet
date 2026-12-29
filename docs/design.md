@@ -54,6 +54,23 @@ The state identifier selects an animation row. The artwork is replaceable indepe
 
 Desktop timings are observed values for the current tested Mac version, not universal platform guarantees. The GIF gallery loops each row independently to demonstrate the art. The live client can repeat non-idle animations a limited number of cycles then return to idle. The custom Dot avatar on the observed client continuously loops its working state. Mobile and web behavior remains unverified.
 
+### 工作时的托腮与视线
+
+| 空闲 · 第 1 行 | 工作 · 第 8 行 | 跟随鼠标 · 最后两行 |
+|:---:|:---:|:---:|
+| ![揉肚](../assets/preview/idle.gif) | ![托腮](../assets/preview/running.gif) | ![视线](../assets/preview/gaze-directions-af66ca7d.gif) |
+| 两手在肚子上 | 一手托住下巴，另一手抱肚 | 双手抱肚，眼睛看向不同方向 |
+
+第 8 行六帧都托着下巴。单手只在下巴下方移动一点，缩小后可以看手的位置来判断播的是哪一行。这里的三幅图各自循环演示，实际播放次序由客户端决定。
+
+[Mac 用户在 Codex 问题区的记录](https://github.com/openai/codex/issues/28995#issuecomment-5553136964)提到，有些版本会在播放三轮工作动作后回到待机。按[每轮 0.82 秒](../assets/sprite-manifest.json)计算，三轮托腮约 2.46 秒。这个时间不能用来判断任务何时结束。如果从接到任务的第一秒起就没有托腮，单凭这份记录无法确定原因。更换图片也不能使桌宠持续播放某一行。
+
+### Working, idle and cursor tracking
+
+Both hands rest on the belly during idle and cursor tracking. In all six work frames, one hand stays against the chin and moves slightly from side to side. Look for the hand position at small display sizes. The three examples above loop independently.
+
+A [Mac user report](https://github.com/openai/codex/issues/28995#issuecomment-5553136964) describes an automatic return to idle after three work cycles, about 2.46 seconds at 0.82 seconds per cycle. This behavior depends on the client version. It does not explain a work gesture that never starts. Changing the artwork alone cannot make the desktop player hold a state.
+
 ## Alternatives
 
 ![Five review alternatives](../assets/design/review-pose-options.png)
