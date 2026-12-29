@@ -8,7 +8,7 @@ When the AI is busy, MilkyFrog is thinking too. Move your cursor close and it bu
 
 <img src="assets/preview/hero-four-screen-af66ca7d.gif" alt="Default C with outward belly circles, movement, reactions and work" width="900">
 
-**[Choose and install](#installation) · [Contents](#contents) · [All nine poses ↗](assets/gallery/all-abc.png) · [简体中文](README.md)**
+**[Choose and install](#installation) · [Move library](#move-library) · [Contents](#contents) · [All nine poses ↗](assets/gallery/all-abc.png) · [简体中文](README.md)**
 
 **[Download C · Outward circles](assets/milkyfrog-v2.png)** · [Full idle loop](assets/preview/idle.gif) · [Noncommercial fan work and license](#attribution--license)
 
@@ -89,6 +89,7 @@ What can your frog do? **One action is enough.** Try swapping the wave for a pea
 
 | Looking for | Jump to |
 |---|---|
+| Change a move | [Default nine](#nine-desktop-pet-actions) · [Move library](#move-library) · [Contribute](#share-a-new-move) · [Index](community/actions/index.json) |
 | Installation | [Compare sets](#installation) · [All poses](assets/gallery/all-abc.png) · [Copy prompt](#installation-prompt) · [Default PNG](assets/milkyfrog-v2.png) |
 | Idle and color | [Four downloads](#four-color-matched-options) · [Hand, ankle and color comparisons](#idle-and-color-comparisons) |
 | Motion | [Nine actions](#nine-desktop-pet-actions) · [Compare loops](#action-comparison) · [Measurements and mixing](#comparing-the-poses) · [Desktop and Dot](#desktop-pet-versus-dot) · [Gaze](#sixteen-gaze-directions) |
@@ -115,6 +116,63 @@ Watch the middle frog double over laughing while the one at the bottom right thr
 </div>
 
 [Open the HD animation](assets/preview/smooth-grid-en-25fps.webp) · Each action completes at least one cycle in this 4.48-second loop at 25 fps. The preview above shows the timing used by the desktop client.
+
+## Move library
+
+Celebrate a finished task with a double peace sign or let your frog groom itself while it waits for input. Pick a loop and give its filename to your Agent.
+
+**Each tile is an optional move.** Click the animation for the frames, the filename for a transparent PNG, or 25 fps for a smooth demo. The first collection uses 2D adaptations of the HD front portrait. You can always return to default C.
+
+> Start with default C from cxw745/milkyfrog-naiwa-codex-dot-pet. Find peace-squat.png in community/actions/index.json. Use its state and assets/sprite-manifest.json to replace only the active frames. Keep the other actions, neutral cell and gaze directions. Validate the full PNG and show me the preview before asking to apply it.
+
+Pick one move per state and mix across states. Dot uses only `idle` and `running`. Merge strips or individual frames into the full sheet before installation. [Contribute](community/actions/) · [How the moves were made](tools/moves/) · [Earlier variants](#choose-your-favorite)
+
+<!-- BEGIN ACTION GALLERY -->
+<table>
+<tr>
+<td align="center" width="25%"><a href="community/actions/cxw745/review/peace-squat/"><img src="community/actions/cxw745/review/peace-squat/preview.webp" width="192" alt="Peace squat"></a><br><b>Peace squat</b><br><a href="community/actions/cxw745/review/peace-squat/peace-squat.png"><code>peace-squat.png</code></a><br><a href="community/actions/cxw745/review/peace-squat/">review</a> · <a href="community/actions/cxw745/review/peace-squat/smooth.webp">25 fps</a><br><sub>@cxw745</sub></td>
+<td align="center" width="25%"><a href="community/actions/cxw745/failed/shock/"><img src="community/actions/cxw745/failed/shock/preview.webp" width="192" alt="Double take"></a><br><b>Double take</b><br><a href="community/actions/cxw745/failed/shock/shock.png"><code>shock.png</code></a><br><a href="community/actions/cxw745/failed/shock/">failed</a> · <a href="community/actions/cxw745/failed/shock/smooth.webp">25 fps</a><br><sub>@cxw745</sub></td>
+<td align="center" width="25%"><a href="community/actions/cxw745/waiting/groom/"><img src="community/actions/cxw745/waiting/groom/preview.webp" width="192" alt="Cat grooming"></a><br><b>Cat grooming</b><br><a href="community/actions/cxw745/waiting/groom/groom.png"><code>groom.png</code></a><br><a href="community/actions/cxw745/waiting/groom/">waiting</a> · <a href="community/actions/cxw745/waiting/groom/smooth.webp">25 fps</a><br><sub>@cxw745</sub></td>
+<td align="center" width="25%"><a href="community/actions/cxw745/jumping/pogo/"><img src="community/actions/cxw745/jumping/pogo/preview.webp" width="192" alt="One-foot hop"></a><br><b>One-foot hop</b><br><a href="community/actions/cxw745/jumping/pogo/pogo.png"><code>pogo.png</code></a><br><a href="community/actions/cxw745/jumping/pogo/">jumping</a> · <a href="community/actions/cxw745/jumping/pogo/smooth.webp">25 fps</a><br><sub>@cxw745</sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="community/actions/cxw745/review/shadow/"><img src="community/actions/cxw745/review/shadow/preview.webp" width="192" alt="Shadow trio"></a><br><b>Shadow trio</b><br><a href="community/actions/cxw745/review/shadow/shadow.png"><code>shadow.png</code></a><br><a href="community/actions/cxw745/review/shadow/">review</a> · <a href="community/actions/cxw745/review/shadow/smooth.webp">25 fps</a><br><sub>@cxw745</sub></td>
+<td align="center" width="25%"><a href="community/actions/cxw745/running/dribble/"><img src="community/actions/cxw745/running/dribble/preview.webp" width="192" alt="Crossover"></a><br><b>Crossover</b><br><a href="community/actions/cxw745/running/dribble/dribble.png"><code>dribble.png</code></a><br><a href="community/actions/cxw745/running/dribble/">running</a> · <a href="community/actions/cxw745/running/dribble/smooth.webp">25 fps</a><br><sub>@cxw745</sub></td>
+<td align="center" width="25%"><a href="community/actions/cxw745/jumping/bump/"><img src="community/actions/cxw745/jumping/bump/preview.webp" width="192" alt="Shoulder bump"></a><br><b>Shoulder bump</b><br><a href="community/actions/cxw745/jumping/bump/bump.png"><code>bump.png</code></a><br><a href="community/actions/cxw745/jumping/bump/">jumping</a> · <a href="community/actions/cxw745/jumping/bump/smooth.webp">25 fps</a><br><sub>@cxw745</sub></td>
+<td align="center" width="25%"><a href="community/actions/cxw745/review/kick/"><img src="community/actions/cxw745/review/kick/preview.webp" width="192" alt="Swing kick"></a><br><b>Swing kick</b><br><a href="community/actions/cxw745/review/kick/kick.png"><code>kick.png</code></a><br><a href="community/actions/cxw745/review/kick/">review</a> · <a href="community/actions/cxw745/review/kick/smooth.webp">25 fps</a><br><sub>@cxw745</sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="community/actions/cxw745/failed/shake/"><img src="community/actions/cxw745/failed/shake/preview.webp" width="192" alt="Bear shake"></a><br><b>Bear shake</b><br><a href="community/actions/cxw745/failed/shake/shake.png"><code>shake.png</code></a><br><a href="community/actions/cxw745/failed/shake/">failed</a> · <a href="community/actions/cxw745/failed/shake/smooth.webp">25 fps</a><br><sub>@cxw745</sub></td>
+<td align="center" width="25%"><a href="community/actions/cxw745/waiting/dodge/"><img src="community/actions/cxw745/waiting/dodge/preview.webp" width="192" alt="Side dodge"></a><br><b>Side dodge</b><br><a href="community/actions/cxw745/waiting/dodge/dodge.png"><code>dodge.png</code></a><br><a href="community/actions/cxw745/waiting/dodge/">waiting</a> · <a href="community/actions/cxw745/waiting/dodge/smooth.webp">25 fps</a><br><sub>@cxw745</sub></td>
+<td align="center" width="25%"><a href="community/actions/cxw745/review/cossack/"><img src="community/actions/cxw745/review/cossack/preview.webp" width="192" alt="Squat kicks"></a><br><b>Squat kicks</b><br><a href="community/actions/cxw745/review/cossack/cossack.png"><code>cossack.png</code></a><br><a href="community/actions/cxw745/review/cossack/">review</a> · <a href="community/actions/cxw745/review/cossack/smooth.webp">25 fps</a><br><sub>@cxw745</sub></td>
+<td align="center" width="25%"><a href="community/actions/cxw745/review/sway/"><img src="community/actions/cxw745/review/sway/preview.webp" width="192" alt="Head sway"></a><br><b>Head sway</b><br><a href="community/actions/cxw745/review/sway/sway.png"><code>sway.png</code></a><br><a href="community/actions/cxw745/review/sway/">review</a> · <a href="community/actions/cxw745/review/sway/smooth.webp">25 fps</a><br><sub>@cxw745</sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="community/actions/cxw745/idle/tea/"><img src="community/actions/cxw745/idle/tea/preview.webp" width="192" alt="Tea break"></a><br><b>Tea break</b><br><a href="community/actions/cxw745/idle/tea/tea.png"><code>tea.png</code></a><br><a href="community/actions/cxw745/idle/tea/">idle</a> · <a href="community/actions/cxw745/idle/tea/smooth.webp">25 fps</a><br><sub>@cxw745</sub></td>
+<td align="center" width="25%"><a href="community/actions/cxw745/waiting/watch/"><img src="community/actions/cxw745/waiting/watch/preview.webp" width="192" alt="Clock check"></a><br><b>Clock check</b><br><a href="community/actions/cxw745/waiting/watch/watch.png"><code>watch.png</code></a><br><a href="community/actions/cxw745/waiting/watch/">waiting</a> · <a href="community/actions/cxw745/waiting/watch/smooth.webp">25 fps</a><br><sub>@cxw745</sub></td>
+<td align="center" width="25%"><a href="community/actions/cxw745/idle/stretch/"><img src="community/actions/cxw745/idle/stretch/preview.webp" width="192" alt="Big stretch"></a><br><b>Big stretch</b><br><a href="community/actions/cxw745/idle/stretch/stretch.png"><code>stretch.png</code></a><br><a href="community/actions/cxw745/idle/stretch/">idle</a> · <a href="community/actions/cxw745/idle/stretch/smooth.webp">25 fps</a><br><sub>@cxw745</sub></td>
+<td align="center" width="25%"><a href="community/actions/cxw745/running/type/"><img src="community/actions/cxw745/running/type/preview.webp" width="192" alt="Typing spree"></a><br><b>Typing spree</b><br><a href="community/actions/cxw745/running/type/type.png"><code>type.png</code></a><br><a href="community/actions/cxw745/running/type/">running</a> · <a href="community/actions/cxw745/running/type/smooth.webp">25 fps</a><br><sub>@cxw745</sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="community/actions/cxw745/running/phone/"><img src="community/actions/cxw745/running/phone/preview.webp" width="192" alt="Scrolling"></a><br><b>Scrolling</b><br><a href="community/actions/cxw745/running/phone/phone.png"><code>phone.png</code></a><br><a href="community/actions/cxw745/running/phone/">running</a> · <a href="community/actions/cxw745/running/phone/smooth.webp">25 fps</a><br><sub>@cxw745</sub></td>
+<td align="center" width="25%"><a href="community/actions/cxw745/review/clap/"><img src="community/actions/cxw745/review/clap/preview.webp" width="192" alt="Applause"></a><br><b>Applause</b><br><a href="community/actions/cxw745/review/clap/clap.png"><code>clap.png</code></a><br><a href="community/actions/cxw745/review/clap/">review</a> · <a href="community/actions/cxw745/review/clap/smooth.webp">25 fps</a><br><sub>@cxw745</sub></td>
+<td align="center" width="25%"><a href="community/actions/cxw745/waving/heart/"><img src="community/actions/cxw745/waving/heart/preview.webp" width="192" alt="Heart hands"></a><br><b>Heart hands</b><br><a href="community/actions/cxw745/waving/heart/heart.png"><code>heart.png</code></a><br><a href="community/actions/cxw745/waving/heart/">waving</a> · <a href="community/actions/cxw745/waving/heart/smooth.webp">25 fps</a><br><sub>@cxw745</sub></td>
+<td align="center" width="25%"><a href="community/actions/cxw745/failed/peek/"><img src="community/actions/cxw745/failed/peek/preview.webp" width="192" alt="Peekaboo"></a><br><b>Peekaboo</b><br><a href="community/actions/cxw745/failed/peek/peek.png"><code>peek.png</code></a><br><a href="community/actions/cxw745/failed/peek/">failed</a> · <a href="community/actions/cxw745/failed/peek/smooth.webp">25 fps</a><br><sub>@cxw745</sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="community/actions/cxw745/waving/point/"><img src="community/actions/cxw745/waving/point/preview.webp" width="192" alt="Bright idea"></a><br><b>Bright idea</b><br><a href="community/actions/cxw745/waving/point/point.png"><code>point.png</code></a><br><a href="community/actions/cxw745/waving/point/">waving</a> · <a href="community/actions/cxw745/waving/point/smooth.webp">25 fps</a><br><sub>@cxw745</sub></td>
+<td align="center" width="25%"><a href="community/actions/cxw745/running-left/glide/"><img src="community/actions/cxw745/running-left/glide/preview.webp" width="192" alt="Moonwalk"></a><br><b>Moonwalk</b><br><a href="community/actions/cxw745/running-left/glide/glide.png"><code>glide.png</code></a><br><a href="community/actions/cxw745/running-left/glide/">running-left</a> · <a href="community/actions/cxw745/running-left/glide/smooth.webp">25 fps</a><br><sub>@cxw745</sub></td>
+<td align="center" width="25%"><a href="community/actions/cxw745/waiting/signal/"><img src="community/actions/cxw745/waiting/signal/preview.webp" width="192" alt="Finding a signal"></a><br><b>Finding a signal</b><br><a href="community/actions/cxw745/waiting/signal/signal.png"><code>signal.png</code></a><br><a href="community/actions/cxw745/waiting/signal/">waiting</a> · <a href="community/actions/cxw745/waiting/signal/smooth.webp">25 fps</a><br><sub>@cxw745</sub></td>
+<td align="center" width="25%"><a href="community/actions/cxw745/failed/flag/"><img src="community/actions/cxw745/failed/flag/preview.webp" width="192" alt="White flag"></a><br><b>White flag</b><br><a href="community/actions/cxw745/failed/flag/flag.png"><code>flag.png</code></a><br><a href="community/actions/cxw745/failed/flag/">failed</a> · <a href="community/actions/cxw745/failed/flag/smooth.webp">25 fps</a><br><sub>@cxw745</sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="community/actions/cxw745/jumping/football/"><img src="community/actions/cxw745/jumping/football/preview.webp" width="192" alt="Goal kick"></a><br><b>Goal kick</b><br><a href="community/actions/cxw745/jumping/football/football.png"><code>football.png</code></a><br><a href="community/actions/cxw745/jumping/football/">jumping</a> · <a href="community/actions/cxw745/jumping/football/smooth.webp">25 fps</a><br><sub>@cxw745</sub></td>
+<td align="center" width="25%"><a href="community/actions/cxw745/running/headphones/"><img src="community/actions/cxw745/running/headphones/preview.webp" width="192" alt="Headphone groove"></a><br><b>Headphone groove</b><br><a href="community/actions/cxw745/running/headphones/headphones.png"><code>headphones.png</code></a><br><a href="community/actions/cxw745/running/headphones/">running</a> · <a href="community/actions/cxw745/running/headphones/smooth.webp">25 fps</a><br><sub>@cxw745</sub></td>
+<td align="center" width="25%"><a href="community/actions/cxw745/idle/nap/"><img src="community/actions/cxw745/idle/nap/preview.webp" width="192" alt="Desk nap"></a><br><b>Desk nap</b><br><a href="community/actions/cxw745/idle/nap/nap.png"><code>nap.png</code></a><br><a href="community/actions/cxw745/idle/nap/">idle</a> · <a href="community/actions/cxw745/idle/nap/smooth.webp">25 fps</a><br><sub>@cxw745</sub></td>
+<td align="center" width="25%"><a href="community/actions/cxw745/waving/salute/"><img src="community/actions/cxw745/waving/salute/preview.webp" width="192" alt="Salute"></a><br><b>Salute</b><br><a href="community/actions/cxw745/waving/salute/salute.png"><code>salute.png</code></a><br><a href="community/actions/cxw745/waving/salute/">waving</a> · <a href="community/actions/cxw745/waving/salute/smooth.webp">25 fps</a><br><sub>@cxw745</sub></td>
+</tr>
+</table>
+<!-- END ACTION GALLERY -->
 
 ## Action comparison
 
