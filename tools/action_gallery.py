@@ -20,6 +20,30 @@ def require(ok, path):
         raise ValueError(str(path))
 
 
+def inspect_strip(path,count):
+    require(path.is_file() and not path.is_symlink(),path)
+    with Image.open(path) as strip:
+        require(strip.format=="PNG" and not strip.is_animated and strip.mode=="RGBA",path)
+        require(strip.size==(192*count,208),path)
+        parts=[]
+        for i in range(count):
+            cell=strip.crop((192*i,0,192*(i+1),208))
+            require(cell.getbbox() and cell.getchannel("A").getextrema()[0]==0,path)
+            parts.append(cell.tobytes())
+        require(len(set(parts))>1,path)
+        return parts
+
+
+def inspect_loop(path, smooth=False):
+    require(not path.is_symlink(),path)
+    with Image.open(path) as loop:
+        require(loop.format in ("WEBP","GIF") and 2<=loop.n_frames<=300 and loop.info.get("loop")==0,path)
+        for frame in ImageSequence.Iterator(loop):
+            frame.load()
+            ms = frame.info.get("duration",0)
+            require(ms==40 if smooth else ms>0,path)
+
+
 def inspect_move(folder):
     author, state, slug = folder.relative_to(LIBRARY).parts
     require(state in STATES and folder.resolve() == folder, folder)
@@ -30,29 +54,40 @@ def inspect_move(folder):
     frames = []
     for name in names:
         path = folder / name
+        require(not path.is_symlink(), path)
         with Image.open(path) as image:
-            require(image.format == "PNG" and image.size == (192, 208) and image.mode == "RGBA", path)
+            require(image.format == "PNG" and not image.is_animated and image.size == (192, 208) and image.mode == "RGBA", path)
             require(image.getbbox() and image.getchannel("A").getextrema()[0] == 0, path)
             frames.append(image.tobytes())
     require(len(set(frames)) > 1, folder)
     strip = folder / (slug + ".png")
     if strip.exists():
-        with Image.open(strip) as image:
-            require(image.size == (192 * count, 208) and image.mode == "RGBA", strip)
-            for i, frame in enumerate(frames):
-                require(image.crop((192*i, 0, 192*(i+1), 208)).tobytes() == frame, strip)
+        require(inspect_strip(strip,count)==frames,strip)
+    # 只有作者提供了对应帧数，才能把这个动作改到另一种时长的状态。
+    fits=folder/"fits"
+    require(not fits.is_symlink(),fits)
+    supported={count}
+    for fit in sorted(fits.glob("*.png")):
+        require(fit.stem in {"4","5","6","8"}, fit)
+        amount=int(fit.stem)
+        parts=inspect_strip(fit,amount)
+        if amount==count:
+            require(parts==frames,fit)
+        supported.add(amount)
     preview = next((folder / n for n in ("preview.webp", "preview.gif") if (folder / n).is_file()), None)
     require(preview, folder)
-    with Image.open(preview) as loop:
-        require(loop.format in ("WEBP", "GIF") and 2 <= loop.n_frames <= 300 and loop.info.get("loop") == 0, preview)
-        for frame in ImageSequence.Iterator(loop):
-            frame.load()
-            require(frame.info.get("duration", 0) > 0, preview)
+    inspect_loop(preview)
+    if (folder/"smooth.webp").is_file():
+        inspect_loop(folder/"smooth.webp",smooth=True)
+    require(not (folder/"README.md").is_symlink(),folder)
     lines = (folder / "README.md").read_text().splitlines()
-    heading = next((line[2:] for line in lines if line.startswith("# ")), slug)
+    require(lines and lines[0].startswith("# "),folder)
+    heading = lines[0][2:]
     zh, _, en = heading.partition(" · ")
+    require(zh.strip() and en.strip() and "<!--" not in heading,folder)
     return {"author": author, "state": state, "name": slug, "zh": zh, "en": en or zh,
             "path": folder.relative_to(ROOT).as_posix(), "frames": count, "preview": preview.name,
+            "frame_counts": sorted(supported),
             "file": strip.name if strip.exists() else names[0], "smooth": (folder / "smooth.webp").is_file()}
 
 
@@ -86,6 +121,12 @@ def main():
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
     moves = [inspect_move(p) for p in sorted(LIBRARY.glob("*/*/*")) if p.is_dir()]
+    idle_order = ["hold","inward","alternate","outward"]
+    def placement(item):
+        if item["author"]=="cxw745" and item["state"]=="idle" and item["name"] in idle_order:
+            return (0,idle_order.index(item["name"]),item["path"])
+        return (1,STATES[item["state"]]["row"],item["path"])
+    moves.sort(key=placement)
     files = {LIBRARY / "index.json": json.dumps(moves, ensure_ascii=False, indent=2) + "\n"}
     for lang, name in (("zh", "README.md"), ("en", "README.en.md")):
         path = ROOT / name

@@ -7,7 +7,12 @@ Included visual files are curated project-created generated character artwork, c
 | `assets/milkyfrog-v2.png` | Default V2, identical to `assets/gallery/C.png` and `assets/idle/outward.png`. The remaster adds consistent colors across nine motions, a planted forward laugh, an eyelid transition and small outward circles. It preserves the 16 gaze directions. |
 | `assets/idle/` | Four complete sheets and comparison animations. The [HD branch](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/hd-assets/idle) contains the motion source and individual frames. |
 | `assets/sprite-manifest.json` | Project-generated metadata, dimensions, observed timings, checksums. |
-| `assets/preview/*.gif` | Generated from current V2 sprite using this repository's preview script. |
+| `assets/brand/` | The maintainer supplied the transparent eye mark from the project's generated eye art. The light and dark wordmarks set it as the letter o. |
+| `assets/preview/showcase-*` | Four 2.5-second slides rendered from the C movement files with the eye mark. See [build notes](showcase.md). |
+| `assets/preview/smooth-grid-*-25fps-*.webp` | A C-only grid of 25 fps motion, using full cycles over 4.48 seconds. |
+| `assets/preview/*.gif` | Client-timing previews derived from the corresponding sheet. Older checksummed files remain available in the archive. |
+| `community/actions/cxw745/idle/` | The active six frames of each existing C idle option, with exact PNG strips and lossless animated WebP previews. |
+| [C-25fps](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/hd-assets/C-25fps) | C poses, fixed framing and RIFE 4.26 frame interpolation. Model weights and third-party model code are separate dependencies. |
 | `assets/preview/gaze-directions.png`, `character-views.png` | Project-generated contact sheets of exact current cells; no new visual source. |
 | `assets/design/body-proportion-study.png` | Project-created generated four-choice body-form study, earlier revision 03; not a 3D mesh. |
 | `assets/design/crawl-side-study.png` | Earlier revision 04 project-created low-crawl posture comparison. |

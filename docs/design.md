@@ -4,6 +4,10 @@
 
 ## Identity / 角色识别
 
+使用 C 版的[单格高清原帧](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/hd-assets/client-keys)核对形象。眼睛睁开的站姿取第 1 行第 6 帧。半眨眼是待机动作里的过渡，新增动作的表情按动作需要选择。手臂可对照垂臂、抱肚和摊手三种姿势，核对肩、肘、腕和指尖。低头和蹲姿保持同一画布尺度。
+
+Use the [C source poses](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/hd-assets/client-keys) for identity. Frame 6 of row 1 is the open-eyed standing reference. The half-blink belongs to the idle sequence. Compare the shoulder, elbow, wrist and fingertips with the relaxed, belly-hold and open-palm examples. Keep the same scale for crouching and bending.
+
 默认 C 使用统一配色。待机时双手向外轻揉一圈，画面右手顺时针、左手逆时针。六帧共 6.6 秒，第 7 格保留中性视线。Dot 和桌宠共用一只奶蛙时，空闲动作相同。
 
 Default C uses matched colors. The screen-right hand moves clockwise and the left counterclockwise, starting downward. The six-frame idle lasts 6.6 seconds. Column 7 holds the neutral gaze.
@@ -38,7 +42,9 @@ Default C uses matched colors. The screen-right hand moves clockwise and the lef
 - Neutral look frame: row 1 / column 7 (one-based), outside idle animation's six frames
 - Rows 10–11: 16 gaze poses at 22.5° intervals; these describe directional look poses rather than full-body orthographic angles.
 - Remaining unused cells are transparent.
-- C remasters the 57 frames from A at 768×832 per frame. Five standing actions share foot placement. The five-frame forward laugh and six-frame head-back laugh retain their original timing. The sixteen gaze frames are unchanged. Earlier jump and laugh combinations remain selectable.
+- The 57 C poses measure 768 × 832 each. Five standing actions share foot placement. The five-frame forward laugh and six-frame head-back laugh retain their original timing. The public C sheet uses the restrained gaze set with the original standing pose. Earlier jump and laugh combinations remain selectable.
+
+The [25 fps edition](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/hd-assets/C-25fps) uses fixed crops and 333 exported frames for video and display. The installable sheet uses the original cells. The wordmark and four-screen layout are documented in [showcase.md](showcase.md).
 
 [Exact metadata and SHA-256](../assets/sprite-manifest.json)
 

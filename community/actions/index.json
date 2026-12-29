@@ -1,1 +1,62 @@
-[]
+[
+  {
+    "author": "cxw745",
+    "state": "idle",
+    "name": "hold",
+    "zh": "站立抱肚",
+    "en": "Belly hold",
+    "path": "community/actions/cxw745/idle/hold",
+    "frames": 6,
+    "preview": "preview.webp",
+    "frame_counts": [
+      6
+    ],
+    "file": "hold.png",
+    "smooth": false
+  },
+  {
+    "author": "cxw745",
+    "state": "idle",
+    "name": "inward",
+    "zh": "向内揉肚",
+    "en": "Inward circles",
+    "path": "community/actions/cxw745/idle/inward",
+    "frames": 6,
+    "preview": "preview.webp",
+    "frame_counts": [
+      6
+    ],
+    "file": "inward.png",
+    "smooth": false
+  },
+  {
+    "author": "cxw745",
+    "state": "idle",
+    "name": "alternate",
+    "zh": "交替揉肚",
+    "en": "Alternating rub",
+    "path": "community/actions/cxw745/idle/alternate",
+    "frames": 6,
+    "preview": "preview.webp",
+    "frame_counts": [
+      6
+    ],
+    "file": "alternate.png",
+    "smooth": false
+  },
+  {
+    "author": "cxw745",
+    "state": "idle",
+    "name": "outward",
+    "zh": "向外揉肚",
+    "en": "Outward circles",
+    "path": "community/actions/cxw745/idle/outward",
+    "frames": 6,
+    "preview": "preview.webp",
+    "frame_counts": [
+      6
+    ],
+    "file": "outward.png",
+    "smooth": false
+  }
+]

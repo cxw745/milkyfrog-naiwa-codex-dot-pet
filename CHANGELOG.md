@@ -1,5 +1,14 @@
 # Design evolution / 版本迭代
 
+## C · 奶眼标志与高清动作 / Eye logo and HD loops
+
+- 新版[四屏轮播](assets/preview/showcase-372d78a2.webp)把奶眼放进 MilkyFrog 的 o，四屏各 2.5 秒。安装指令缩至三行，完整检查和换动作方法见[安装指南](docs/install.md)。
+- C 版 57 个姿势制成 [333 张连续帧](https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/tree/hd-assets/C-25fps)。每个动作都有独立 PNG、GIF、WebP 和时序。
+- [动作库](community/actions/)收录四种已定稿的待机手势。换一个状态后可预览新图，保留其他格子。[早期展示与全部对比](ARCHIVE.zh.md)继续保留。
+- 这次只更新展示和素材工具，默认安装图仍是 `af66ca7d`。桌宠与 Dot 的触发逻辑保持原样。
+
+The four-slide carousel uses the MilkyFrog eye in the wordmark. The three-line prompt links to a full installation guide. All 57 C poses now have a 333-frame HD set, independent clips and timing data. Four established idle choices are indexed for single-row swaps. The default sheet still starts with `af66ca7d`. [Earlier gallery and full comparisons](ARCHIVE.en.md).
+
 ## C · 眨眼提前一帧 / Earlier blink
 
 向外版的闭眼时刻从 2.34 秒提前到 1.68 秒，六帧手部轨迹不变。[上一版安装图](assets/history/C-638569fb.png)
@@ -8,9 +17,9 @@ The outward edition now closes its eyes at 1.68 seconds instead of 2.34 seconds.
 
 ## C · 向外小圈 / Outward belly circles
 
-[默认版](assets/milkyfrog-v2.png)与[向外版](assets/idle/outward.png)为同一张图。双手先下再上，轻揉一圈，同时自然眨眼。六帧共 6.6 秒。九种动作统一配色，俯笑时保持脚掌固定。Dot 空闲时使用第 1 行，工作时使用第 8 行。保留 [上一版 C](assets/history/C-132a5bf5.png) 和[其他待机选项](README.md#统一配色与四种待机)。
+[默认版](assets/milkyfrog-v2.png)与[向外版](assets/idle/outward.png)为同一张图。双手先下再上，轻揉一圈，同时自然眨眼。六帧共 6.6 秒。九种动作统一配色，俯笑时保持脚掌固定。Dot 空闲时使用第 1 行，工作时使用第 8 行。保留 [上一版 C](assets/history/C-132a5bf5.png) 和[其他待机选项](ARCHIVE.zh.md#统一配色与四种待机)。
 
-The default C now uses matched colors, stable ankles during the forward laugh and a six-frame outward belly rub with a blink. One idle cycle lasts 6.6 seconds. Dot uses row 1 at rest and row 8 while working. [Previous C](assets/history/C-132a5bf5.png) · [Other idle options](README.en.md#four-color-matched-options)
+The default C now uses matched colors, stable ankles during the forward laugh and a six-frame outward belly rub with a blink. One idle cycle lasts 6.6 seconds. Dot uses row 1 at rest and row 8 while working. [Previous C](assets/history/C-132a5bf5.png) · [Other idle options](ARCHIVE.en.md#four-color-matched-options)
 
 ## 上一版 C · 高清重制 / Previous HD remaster
 

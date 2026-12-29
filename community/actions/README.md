@@ -23,6 +23,14 @@ community/actions/momo/waving/peace-sign/
 
 Use letters, digits and hyphens in the folder name. Begin the README with `# 中文动作名 · English name`. Optionally include a PNG named after the folder with all active cells side by side, no gaps, and a 25 fps `smooth.webp`. After merge to main, GitHub Actions validates entries, refreshes [index.json](index.json) and builds four columns in both READMEs. If no strip is present, the file link points to the first frame. Click the preview for the entire set. Run `python tools/action_gallery.py` with Pillow locally to preview the update.
 
+## 跨状态适配 · Fit another state
+
+只投稿一个状态即可。如果希望同一动作换进别的状态，可额外附上 `fits/4.png`、`fits/5.png`、`fits/6.png` 或 `fits/8.png`。每个文件是一条透明横图，宽度为 192 × 文件名中的帧数，高 208。按新节奏选关键姿势，别截掉动作的后半段。与默认帧数相同的条带要和单帧一致。可选 `smooth.webp` 逐帧时长为 40 毫秒。
+
+One state is enough. For reuse across states, optionally include `fits/4.png`, `fits/5.png`, `fits/6.png` or `fits/8.png`. Each transparent strip measures 192 times the frame count by 208 pixels. Choose poses that complete the action at the new cadence. If a strip matches the default count, its cells must match the numbered PNGs. Optional `smooth.webp` frames last 40 ms each.
+
+[本地换动作示例 / Try a move locally](../../docs/install.md#单独换一个动作)
+
 ## 选一个状态 · Pick a state
 
 | 行 / Row | 目录名 / State | 默认动作 / Default | 帧数 / PNGs |
