@@ -19,15 +19,16 @@ AI 在干活，它在托腮。鼠标靠近，它就笑。任务搞定，它笑�
 
 ## 安装指令
 
-把这三行复制给支持自定义 Pets 的 Agent。默认选 **C**，奶蛙会用双手向外揉肚子，偶尔眨一下眼。
+把这三行复制给你的 Agent。默认 **C 版**的奶蛙会用双手向外揉肚子，偶尔眨一下眼。
 
 ```text
-请按这个仓库的 docs/install.md 安装奶蛙
+请按这个仓库的说明帮我装 C 版奶蛙
 https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet
-选 C 版，桌宠和 Dot 都启用。先看动图，等我确认再装。
+先给我看动图，再让我选 Codex 桌宠、Dot 或 Petdex（多个 Agent 共用），确认后再装。
 ```
 
-只想用一处，把最后一行改成“只装桌宠”或“只换 Dot”。也可以把 `C` 换成 `A` 或 `B`。
+- [Codex 桌宠和 Dot](docs/install.md) 可以单独选，也可以一起用。想换版本，把 `C` 改成 `A` 或 `B`。
+- 在 Mac 上选 [Petdex](docs/petdex.md) 时，告诉它要连接哪些 Agent。确认配置改动后再连接。
 
 [直接下载 C 版 PNG](assets/milkyfrog-v2.png)　·　[安装与校验](docs/install.md)　·　[用 Petdex 连接多个 Agent](#petdex)　·　[贡献一个动作](community/actions/)
 

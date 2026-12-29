@@ -19,15 +19,16 @@ When the job is done, it laughs with its head tilted back. No deadlines, no spri
 
 ## Installation prompt
 
-Paste these three lines into an agent that supports custom Pets. Edition **C** rubs its belly in little outward circles with both hands, with an occasional blink.
+Paste these three lines into your agent. The default **C edition** rubs its belly in small outward circles with both hands and blinks occasionally.
 
 ```text
-Please use docs/install.md in this repository to install MilkyFrog
+Help me install MilkyFrog C using this repository’s instructions.
 https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet
-Use C for desktop and Dot. Show me the animation and wait for my approval.
+Show me a preview, then let me choose the Codex desktop pet, Dot or Petdex for multiple agents. Wait for my approval before installing.
 ```
 
-For a single surface, say “desktop only” or “Dot only.” Replace `C` with `A` or `B` for another edition.
+- Use the [Codex desktop pet and Dot](docs/install.md#english) separately or together. For another edition, replace `C` with `A` or `B`.
+- For [Petdex on Mac](docs/petdex.md#english), specify which agents to connect. Review and approve the configuration changes before connecting.
 
 [Download C](assets/milkyfrog-v2.png) · [Installation checks](docs/install.md#english) · [Connect multiple agents with Petdex](#petdex) · [Contribute a move](community/actions/)
 
