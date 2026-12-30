@@ -1,5 +1,12 @@
 <div align="center">
 
+<a id="contents"></a>
+🌐 [简体中文](README.md)　｜　**English**
+
+**[📥 Install](#installation-prompt)　[🔌 Multiple agents](#petdex)　[🐸 Desktop pet](#desktop-pet)　[💬 Dot](#dot)**<br>
+[🎭 Moves](#move-library)　[👀 Gaze](#sixteen-gaze-directions)　[🎞️ HD animation](#hd-animation)<br>
+[🎨 Design and source](#design-and-source)　[🗂️ File index](docs/files.md)　[🕰️ Archive](archive/README.en.md)　[📜 License](#attribution-and-license)
+
 # MilkyFrog 奶蛙 · Codex Dot & Pet
 
 **Nai family, meet your new desk buddy!**
@@ -8,11 +15,6 @@ When the AI is busy, MilkyFrog is thinking too. Move your cursor close and it bu
 When the job is done, it laughs with its head tilted back. No deadlines, no sprint meetings, just a little company while you get through the day.
 
 <img src="assets/preview/showcase-372d78a2.webp" width="940" alt="Nine moves, then three groups showing movement, reactions and work. Each slide lasts 2.5 seconds.">
-
-<a id="contents"></a>
-
-**[📥 Install](#installation-prompt)　[🔌 Multiple agents](#petdex)　[🐸 Desktop pet](#desktop-pet)　[💬 Dot](#dot)　[🎭 Moves](#move-library)　[👀 Gaze](#sixteen-gaze-directions)**<br>
-[🎞️ HD animation](#hd-animation)　[🎨 Design and source](#design-and-source)　[🗂️ File index](docs/files.md)　[🕰️ Archive](archive/README.en.md)　[📜 License](#attribution-and-license)　[🌐 简体中文](README.md)
 
 </div>
 
@@ -186,4 +188,4 @@ The **o** in MilkyFrog is the frog's eye. The top-right pose in the [proportion 
 
 This is an independent fan project. [CC BY-NC 4.0](LICENSE.md) covers the contributions we can license. Noncommercial use and adaptation are free. When sharing, credit the creators, link the license and describe changes. **Commercial use requires separate permission from the relevant rights holders.** Third-party character and trademark rights remain with their owners. [Credit example and scope](LICENSE-ASSETS.md#english)
 
-[↑ Contents](#contents) · [📥 Install](#installation-prompt) · [🌐 简体中文](README.md)
+[↑ Contents](#contents) · [📥 Install](#installation-prompt)
