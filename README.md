@@ -11,7 +11,8 @@ AI 在干活，它在托腮。鼠标靠近，它就笑。任务搞定，它笑�
 
 <a id="目录"></a>
 
-**[安装](#安装指令)　·　[桌宠](#桌宠)　·　[Dot](#dot)　·　[多 Agent](#petdex)　·　[挑动作](#可选动作库)　·　[高清素材](#高清动画)　·　[历史版本](archive/)　·　[English](README.en.md)**
+**[📥 安装](#安装指令)　[🔌 多 Agent](#petdex)　[🐸 桌宠](#桌宠)　[💬 Dot](#dot)　[🎭 动作库](#可选动作库)　[👀 视线](#16-个视线方向)**<br>
+[🎞️ 高清动画](#高清动画)　[🎨 设计和源码](#设计和源码)　[🗂️ 文件索引](docs/files.md)　[🕰️ 历史版本](archive/)　[📜 许可](#声明与许可)　[🌐 English](README.en.md)
 
 </div>
 
@@ -27,10 +28,9 @@ https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet
 先给我看动图，再让我选 Codex 桌宠、Dot 或 Petdex（多个 Agent 共用），确认后再装。
 ```
 
-- [Codex 桌宠和 Dot](docs/install.md) 可以单独选，也可以一起用。想换版本，把 `C` 改成 `A` 或 `B`。
-- 在 Mac 上选 [Petdex](docs/petdex.md) 时，告诉它要连接哪些 Agent。确认配置改动后再连接。
+Codex 桌宠和 Dot 可以单独选，也可以一起用。想换版本，把 `C` 改成 `A` 或 `B`。想让多个 Agent 共用奶蛙，见下方的 [Petdex 设置](#petdex)。
 
-[直接下载 C 版 PNG](assets/milkyfrog-v2.png)　·　[安装与校验](docs/install.md)　·　[用 Petdex 连接多个 Agent](#petdex)　·　[贡献一个动作](community/actions/)
+[⬇️ 下载 C 版 PNG](assets/milkyfrog-v2.png)　·　[📖 安装与校验](docs/install.md)　·　[✨ 贡献一个动作](community/actions/)
 
 ### 俯笑和仰笑
 
@@ -41,6 +41,33 @@ https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet
 </p>
 
 [九动作三版对比总图](archive/comparisons/editions/all-abc.png)　·　[逐项对比和旧版下载](archive/README.md#三个版本逐项比较)
+
+<a id="petdex"></a>
+
+### Petdex · 多 Agent 设置
+
+<img src="docs/icons/petdex/petdex-mark.svg" width="24" height="24" alt="Petdex"> **几个 Agent 同时开工，一只奶蛙就够了。** 在 Mac 上，[Petdex 桌面版](https://github.com/crafter-station/petdex/releases/tag/desktop-v0.10.0) 可以把下面这些 Agent 的消息汇集到同一只桌宠。Codex 里的 Dot 仍然单独工作。
+
+<table align="center">
+<tr>
+<td align="center" width="20%"><a href="https://github.com/openai/codex"><img src="docs/icons/petdex/codex.png" width="36" height="36" alt="Codex 图标"><br><b>Codex</b></a></td>
+<td align="center" width="20%"><a href="https://github.com/anthropics/claude-code"><img src="docs/icons/petdex/claude-code.png" width="36" height="36" alt="Claude Code 图标"><br><b>Claude Code</b></a></td>
+<td align="center" width="20%"><a href="https://github.com/google-gemini/gemini-cli"><img src="docs/icons/petdex/gemini.png" width="36" height="36" alt="Gemini CLI 图标"><br><b>Gemini CLI</b></a></td>
+<td align="center" width="20%"><a href="https://github.com/anomalyco/opencode"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/petdex/opencode-dark.png"><img src="docs/icons/petdex/opencode-light.png" width="36" height="36" alt="OpenCode 图标"></picture><br><b>OpenCode</b></a></td>
+<td align="center" width="20%"><a href="https://github.com/NousResearch/hermes-agent"><img src="docs/icons/petdex/hermes.png" width="36" height="36" alt="Hermes 图标"><br><b>Hermes</b></a></td>
+</tr>
+</table>
+
+比如 Gemini CLI 在工作，奶蛙就[托腮思考](assets/preview/actions/running-f515af38.webp)。这时 Claude Code 等你确认，它会先[摊手等你](assets/preview/actions/waiting-111727c2.webp)。多个状态同时出现时，优先级从高到低为 **等待输入 → 失败 → 工作中 → 已完成 → 空闲**。
+
+```text
+请按 https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/blob/main/docs/petdex.md
+用 Petdex 让 Codex 和 Claude Code 共用奶蛙。先列出要改的配置，等我确认再连接。
+```
+
+可把示例中的两个名字换成上表里的任意组合。[直接取用 C 版文件](assets/petdex/milkyfrog-naiwa/) · [安装和各 Agent 的通知范围](docs/petdex.md)
+
+<sub>按 macOS 版 Petdex v0.10.0 核对。该版的 Codex 连接只配置完成通知。已用原版读取器验证奶蛙文件，尚未测试多个 Agent 的实时联动。</sub>
 
 <a id="九种桌宠动作"></a>
 
@@ -74,31 +101,6 @@ https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet
 | 搜索、生成、思考 | 一手托腮 | 第 8 行 `running` |
 
 桌宠和 Dot 选中同一只奶蛙时共享素材。换这两行中的任意一行，两处都会变。其他客户端的触发方式可能不同。
-
-## Petdex
-
-<img src="docs/icons/petdex/petdex-mark.svg" width="24" height="24" alt="Petdex"> **几个 Agent 同时开工，一只奶蛙就够了。** 在 Mac 上，[Petdex 桌面版](https://github.com/crafter-station/petdex/releases/tag/desktop-v0.10.0) 可以把下面这些 Agent 的消息汇集到同一只桌宠。Codex 里的 Dot 仍然单独工作。
-
-<table align="center">
-<tr>
-<td align="center" width="20%"><a href="https://github.com/openai/codex"><img src="docs/icons/petdex/codex.png" width="36" height="36" alt="Codex 图标"><br><b>Codex</b></a></td>
-<td align="center" width="20%"><a href="https://github.com/anthropics/claude-code"><img src="docs/icons/petdex/claude-code.png" width="36" height="36" alt="Claude Code 图标"><br><b>Claude Code</b></a></td>
-<td align="center" width="20%"><a href="https://github.com/google-gemini/gemini-cli"><img src="docs/icons/petdex/gemini.png" width="36" height="36" alt="Gemini CLI 图标"><br><b>Gemini CLI</b></a></td>
-<td align="center" width="20%"><a href="https://github.com/anomalyco/opencode"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/petdex/opencode-dark.png"><img src="docs/icons/petdex/opencode-light.png" width="36" height="36" alt="OpenCode 图标"></picture><br><b>OpenCode</b></a></td>
-<td align="center" width="20%"><a href="https://github.com/NousResearch/hermes-agent"><img src="docs/icons/petdex/hermes.png" width="36" height="36" alt="Hermes 图标"><br><b>Hermes</b></a></td>
-</tr>
-</table>
-
-比如 Gemini CLI 在工作，奶蛙就[托腮思考](assets/preview/actions/running-f515af38.webp)。这时 Claude Code 等你确认，它会先[摊手等你](assets/preview/actions/waiting-111727c2.webp)。多个状态同时出现时，优先级从高到低为 **等待输入 → 失败 → 工作中 → 已完成 → 空闲**。
-
-```text
-请按 https://github.com/cxw745/milkyfrog-naiwa-codex-dot-pet/blob/main/docs/petdex.md
-用 Petdex 让 Codex 和 Claude Code 共用奶蛙。先列出要改的配置，等我确认再连接。
-```
-
-可把示例中的两个名字换成上表里的任意组合。[直接取用 C 版文件](assets/petdex/milkyfrog-naiwa/) · [安装和各 Agent 的通知范围](docs/petdex.md)
-
-<sub>按 macOS 版 Petdex v0.10.0 核对。该版的 Codex 连接只配置完成通知。已用原版读取器验证奶蛙文件，尚未测试多个 Agent 的实时联动。</sub>
 
 ## 可选动作库
 
@@ -183,4 +185,4 @@ MilkyFrog 里的 **o** 是奶蛙的一只眼睛。我们选了[体型探索图](
 
 本项目是非官方同人作品。可授权部分按 [CC BY-NC 4.0](LICENSE.md) 分享。非商业使用和改编免费，分享时请署名、附许可链接并注明改动。**商业使用须另行取得相应权利人同意。** 原角色、商标等第三方权利归各自权利人。[署名示例与权利范围](LICENSE-ASSETS.md)
 
-[回到安装指令 ↑](#安装指令)　·　[English](README.en.md)
+[↑ 回到目录](#目录)　·　[📥 安装指令](#安装指令)　·　[🌐 English](README.en.md)
